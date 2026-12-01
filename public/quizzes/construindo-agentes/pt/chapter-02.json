@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-02",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "No laço mínimo da Lista 2.1, qual é a condição que determina que o agente terminou?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "A lista de mensagens atingir `max_steps`."
+    },
+    {
+     "value": "B",
+     "text": "O modelo devolver uma mensagem sem chamadas de ferramenta."
+    },
+    {
+     "value": "C",
+     "text": "A ferramenta devolver uma string vazia."
+    },
+    {
+     "value": "D",
+     "text": "O histórico não crescer entre duas iterações."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Por que o resultado de uma ferramenta precisa carregar o `id` da chamada?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Para o harness saber quanto o resultado custou em tokens."
+    },
+    {
+     "value": "B",
+     "text": "Para o modelo associar cada resultado à chamada correspondente."
+    },
+    {
+     "value": "C",
+     "text": "Porque a API exige unicidade entre todas as mensagens."
+    },
+    {
+     "value": "D",
+     "text": "Para permitir que o resultado seja impresso em ordem alfabética."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "Um agente roda 40 passos em uma tarefa que normalmente leva 5. Qual é a primeira medida a tomar?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Aumentar `max_steps` para 100."
+    },
+    {
+     "value": "B",
+     "text": "Trocar para um modelo maior."
+    },
+    {
+     "value": "C",
+     "text": "Inspecionar o rastreamento para descobrir se uma ferramenta está devolvendo algo que o modelo interpreta como falha."
+    },
+    {
+     "value": "D",
+     "text": "Remover a ferramenta que está causando o problema."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "Sobre o modelo roteirizado usado como teste, marque a alternativa correta:",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Ele não testa nada, porque não é um modelo real."
+    },
+    {
+     "value": "B",
+     "text": "Ele permite validar o formato das mensagens e o comportamento do laço sem gastar dinheiro ou depender da rede."
+    },
+    {
+     "value": "C",
+     "text": "Ele deve ser removido antes da produção, sem deixar vestígio."
+    },
+    {
+     "value": "D",
+     "text": "Ele substitui a necessidade de testar com o modelo real."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "Se o modelo devolve texto e chamadas de ferramenta no mesmo turno, o que o laço deve fazer?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Devolver o texto ao usuário e encerrar."
+    },
+    {
+     "value": "B",
+     "text": "Ignorar as chamadas de ferramenta e responder com o texto."
+    },
+    {
+     "value": "C",
+     "text": "Executar as chamadas e continuar o laço; o texto é narração, não resposta final."
+    },
+    {
+     "value": "D",
+     "text": "Concatenar texto e resultados numa única mensagem."
+    }
+   ]
+  }
+ ]
+}

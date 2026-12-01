@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-09",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual é a defesa mais eficaz contra injeção de prompt?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Instruir o modelo no prompt de sistema a ignorar conteúdo malicioso."
+    },
+    {
+     "value": "B",
+     "text": "Delimitar o conteúdo externo como dado e validar as ações no código que executa."
+    },
+    {
+     "value": "C",
+     "text": "Usar um modelo mayor e mais confiável."
+    },
+    {
+     "value": "D",
+     "text": "Remover todas as ferramentas de leitura."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Por que separar as capacidades de leitura de dados e de acesso à rede?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Para reduzir o custo em tokens."
+    },
+    {
+     "value": "B",
+     "text": "Porque um agente que não pode enviar para fora não pode vazar dados."
+    },
+    {
+     "value": "C",
+     "text": "Porque a rede é mais lenta que o disco."
+    },
+    {
+     "value": "D",
+     "text": "Porque a API não permite as duas coisas ao mesmo tempo."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "Qual combinação de defesas é recomendada para ações destrutivas?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Apenas prompt de sistema."
+    },
+    {
+     "value": "B",
+     "text": "Apenas allowlist."
+    },
+    {
+     "value": "C",
+     "text": "Allowlist, confirmação humana e sandbox, em camadas."
+    },
+    {
+     "value": "D",
+     "text": "Apenas sandbox, dispensando as demais."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "Uma allowlist que permite `python` ainda é útil?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Não, porque `python` executa código arbitrário e anula a allowlist."
+    },
+    {
+     "value": "B",
+     "text": "Sim: reduz a superfície a um programa, ainda que não elimine o risco; deve ser combinada com sandbox."
+    },
+    {
+     "value": "C",
+     "text": "Sim, porque `python` não pode executar código externo."
+    },
+    {
+     "value": "D",
+     "text": "Não, porque `python` não está disponível em produção."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "Toda garantia real de segurança deve estar:",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "No prompt de sistema."
+    },
+    {
+     "value": "B",
+     "text": "No código que executa."
+    },
+    {
+     "value": "C",
+     "text": "Na documentação."
+    },
+    {
+     "value": "D",
+     "text": "Na política de uso aceitável."
+    }
+   ]
+  }
+ ]
+}

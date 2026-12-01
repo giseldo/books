@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-03",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What is the main function of a tool’s schema?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "To document the implementation for the team."
+    },
+    {
+     "value": "B",
+     "text": "To let the model decide whether to call the tool and how to fill in the arguments."
+    },
+    {
+     "value": "C",
+     "text": "To validate the tool’s output before returning it."
+    },
+    {
+     "value": "D",
+     "text": "To define the tool’s usage license."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Why should validation reject fields not declared in the schema?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Because the model API forbids extra fields."
+    },
+    {
+     "value": "B",
+     "text": "Because models invent plausible parameters that may turn into unwanted behavior."
+    },
+    {
+     "value": "C",
+     "text": "Because extra fields increase token cost."
+    },
+    {
+     "value": "D",
+     "text": "Because `pydantic` does not support extra fields."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "A tool raises `FileNotFoundError`. What should the harness do?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Let the exception propagate so the user sees the error."
+    },
+    {
+     "value": "B",
+     "text": "Return a serialized error result, so the model can try another approach."
+    },
+    {
+     "value": "C",
+     "text": "Re-run the tool three times and then stop."
+    },
+    {
+     "value": "D",
+     "text": "Mark the tool as permanently unavailable."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "Why is truncating output at the source better than truncating in the harness?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Because it is simpler to implement."
+    },
+    {
+     "value": "B",
+     "text": "Because it avoids allocating memory for the entire content and avoids paying for it in all subsequent steps."
+    },
+    {
+     "value": "C",
+     "text": "Because the model does not accept long outputs."
+    },
+    {
+     "value": "D",
+     "text": "Because truncation in the harness changes the tool’s result."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "A tool returns a report as a PDF. What is the best way to return the result to the agent?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Include the whole PDF as base64 in the text field."
+    },
+    {
+     "value": "B",
+     "text": "Return the file path plus a summary of the content, embedding the binary only if the model needs to process it."
+    },
+    {
+     "value": "C",
+     "text": "Return just “success” and let the model discover the content."
+    },
+    {
+     "value": "D",
+     "text": "Compress the PDF and return the compressed bytes."
+    }
+   ]
+  }
+ ]
+}

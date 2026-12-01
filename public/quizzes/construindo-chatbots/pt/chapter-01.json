@@ -1,0 +1,127 @@
+{
+ "courseKey": "construindo-chatbots",
+ "moduleKey": "chapter-01",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual é o objetivo principal de um chatbot?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Substituir completamente os seres humanos no atendimento ao cliente."
+    },
+    {
+     "value": "B",
+     "text": "Simular uma conversa humana para resolver problemas ou fornecer informações."
+    },
+    {
+     "value": "C",
+     "text": "Gerar textos literários complexos."
+    },
+    {
+     "value": "D",
+     "text": "Armazenar grandes quantidades de dados em tempo real."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Qual das seguintes opções descreve corretamente um benefício dos chatbots?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Eles nunca precisam ser atualizados."
+    },
+    {
+     "value": "B",
+     "text": "Eles podem operar 24 horas por dia, 7 dias por semana, sem intervenção humana."
+    },
+    {
+     "value": "C",
+     "text": "Eles sempre tomam decisões melhores do que humanos."
+    },
+    {
+     "value": "D",
+     "text": "Eles substituem completamente a necessidade de suporte técnico."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Qual das opções a seguir é uma técnica comum usada por chatbots para entender o que o usuário está perguntando?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Mineração de Dados"
+    },
+    {
+     "value": "B",
+     "text": "Tokenização"
+    },
+    {
+     "value": "C",
+     "text": "Compressão de Dados"
+    },
+    {
+     "value": "D",
+     "text": "Balanceamento de Carga"
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "4",
+   "prompt": "Qual é o papel dos embeddings de palavras em chatbots?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Converter palavras em vetores numéricos que capturam o significado semântico."
+    },
+    {
+     "value": "B",
+     "text": "Armazenar grandes quantidades de dados de conversação."
+    },
+    {
+     "value": "C",
+     "text": "Executar algoritmos de compressão de texto."
+    },
+    {
+     "value": "D",
+     "text": "Facilitar a tradução de texto entre diferentes idiomas."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "5",
+   "prompt": "Qual é a principal limitação dos chatbots baseados em regras?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Eles não conseguem operar em tempo real."
+    },
+    {
+     "value": "B",
+     "text": "Eles exigem grandes quantidades de dados para funcionar."
+    },
+    {
+     "value": "C",
+     "text": "Eles só podem responder a consultas específicas para as quais foram\n\nprogramados."
+    },
+    {
+     "value": "D",
+     "text": "Eles são incapazes de realizar tarefas repetitivas."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

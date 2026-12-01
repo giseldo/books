@@ -1,0 +1,271 @@
+{
+ "courseKey": "construindo-chatbots",
+ "moduleKey": "chapter-03",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "O que é vetorização de texto no contexto de processamento de linguagem natural?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A compressão de textos longos para reduzir o tamanho dos arquivos."
+    },
+    {
+     "value": "B",
+     "text": "A transformação de palavras ou documentos em representações numéricas."
+    },
+    {
+     "value": "C",
+     "text": "A categorização de textos em diferentes classes."
+    },
+    {
+     "value": "D",
+     "text": "A separação de um texto em frases ou parágrafos distintos."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Qual das seguintes técnicas de vetorização é baseada na frequência de termos em um documento?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Word2Vec"
+    },
+    {
+     "value": "B",
+     "text": "TF-IDF"
+    },
+    {
+     "value": "C",
+     "text": "Bag of Words (BoW)"
+    },
+    {
+     "value": "D",
+     "text": "Embeddings de Palavras"
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "O que é a técnica Bag of Words (BoW)?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Um método de combinar várias palavras em uma única representação vetorial."
+    },
+    {
+     "value": "B",
+     "text": "Um método de contar a frequência de palavras em um documento sem considerar a ordem das palavras."
+    },
+    {
+     "value": "C",
+     "text": "Um algoritmo de compressão de texto."
+    },
+    {
+     "value": "D",
+     "text": "Uma técnica para traduzir texto entre diferentes idiomas."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "4",
+   "prompt": "Qual das alternativas a seguir é uma desvantagem do modelo Bag of Words?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Ele não consegue capturar a ordem das palavras."
+    },
+    {
+     "value": "B",
+     "text": "Ele é muito difícil de implementar."
+    },
+    {
+     "value": "C",
+     "text": "Ele não suporta múltiplos idiomas."
+    },
+    {
+     "value": "D",
+     "text": "Ele exige uma grande quantidade de dados para funcionar."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "5",
+   "prompt": "O que é um embedding de palavras?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Uma matriz de números binários que representa a presença ou ausência de palavras em um texto."
+    },
+    {
+     "value": "B",
+     "text": "Um vetor de números que representa o significado semântico de uma palavra no contexto de um grande corpus de textos."
+    },
+    {
+     "value": "C",
+     "text": "Um conjunto de palavras agrupadas por temas semelhantes."
+    },
+    {
+     "value": "D",
+     "text": "Uma técnica para compactar arquivos de texto."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "6",
+   "prompt": "Qual é a principal diferença entre o modelo Word2Vec e a técnica TF-IDF?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Word2Vec captura relações semânticas entre palavras, enquanto TF-IDF mede a importância de uma palavra em um documento."
+    },
+    {
+     "value": "B",
+     "text": "TF-IDF é um modelo de aprendizado profundo, enquanto Word2Vec não é."
+    },
+    {
+     "value": "C",
+     "text": "Word2Vec utiliza a frequência de termos em um documento, enquanto TF-IDF utiliza redes neurais."
+    },
+    {
+     "value": "D",
+     "text": "Word2Vec é usado apenas para classificação de texto, enquanto TF-IDF é usado para tradução automática."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "7",
+   "prompt": "O que significa a sigla TF-IDF?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Term Frequency - Inverse Document Frequency"
+    },
+    {
+     "value": "B",
+     "text": "Term Frequency - Inverse Data Frequency"
+    },
+    {
+     "value": "C",
+     "text": "Total Frequency - Inverse Document Frequency"
+    },
+    {
+     "value": "D",
+     "text": "Text Frequency - Inverse Data Frequency"
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "8",
+   "prompt": "No contexto do Word2Vec, o que significa \"skip-gram\"?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Um método de usar uma palavra central para prever palavras de contexto ao seu redor."
+    },
+    {
+     "value": "B",
+     "text": "Um método de ignorar palavras raras em um texto."
+    },
+    {
+     "value": "C",
+     "text": "Um algoritmo para classificar palavras por frequência."
+    },
+    {
+     "value": "D",
+     "text": "Uma técnica para comprimir textos longos."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "9",
+   "prompt": "Qual é o principal objetivo do modelo TF-IDF?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Classificar documentos por sua relevância."
+    },
+    {
+     "value": "B",
+     "text": "Converter palavras em vetores numéricos que capturam seu significado semântico."
+    },
+    {
+     "value": "C",
+     "text": "Identificar as palavras mais importantes em um documento, levando em conta a frequência dessas palavras em um conjunto de documentos."
+    },
+    {
+     "value": "D",
+     "text": "Traduzir automaticamente textos entre diferentes idiomas."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "10",
+   "prompt": "Como o modelo Word2Vec aprende a representar palavras em um espaço vetorial?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Através da análise de frequência de palavras em um único documento."
+    },
+    {
+     "value": "B",
+     "text": "Usando a coocorrência de palavras em um grande corpus de textos, para aprender vetores que representam o significado semântico das palavras."
+    },
+    {
+     "value": "C",
+     "text": "Convertendo palavras em números aleatórios e ajustando-os conforme a necessidade."
+    },
+    {
+     "value": "D",
+     "text": "Usando apenas o contexto imediato de uma palavra em uma frase."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "11",
+   "prompt": "O que é ajuste fino (fine-tuning) de um modelo pré-treinado?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A criação de um novo modelo a partir do zero."
+    },
+    {
+     "value": "B",
+     "text": "A adaptação de um modelo pré-treinado para uma tarefa específica usando um conjunto de dados menor e específico."
+    },
+    {
+     "value": "C",
+     "text": "A otimização de hiperparâmetros de um modelo sem modificar seus pesos."
+    },
+    {
+     "value": "D",
+     "text": "O treinamento de um modelo exclusivamente em dados de alta qualidade."
+    }
+   ],
+   "correct": "B"
+  }
+ ]
+}

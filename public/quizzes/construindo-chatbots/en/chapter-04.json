@@ -1,0 +1,703 @@
+{
+ "courseKey": "construindo-chatbots",
+ "moduleKey": "chapter-04",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What is the main innovation introduced by Transformers compared to previous models?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "The use of convolutional neural networks for text processing."
+    },
+    {
+     "value": "B",
+     "text": "The ability to process sequences in parallel using attention mechanisms."
+    },
+    {
+     "value": "C",
+     "text": "The use of recurrent neural networks to maintain context across sequences."
+    },
+    {
+     "value": "D",
+     "text": "The introduction of word embeddings in neural networks."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "What is the \"attention mechanism\" in Transformers?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A mechanism that increases the frequency of the most common words."
+    },
+    {
+     "value": "B",
+     "text": "An algorithm that distributes focus equally among all words in a sequence."
+    },
+    {
+     "value": "C",
+     "text": "A method that allows the model to focus on specific parts of the input when generating output, weighting the importance of different parts of the sequence."
+    },
+    {
+     "value": "D",
+     "text": "A technique for ignoring irrelevant words in a text."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "What does the term \"self-attention\" mean in the context of Transformers?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "The model automatically adjusts its learning based on prediction error."
+    },
+    {
+     "value": "B",
+     "text": "The model assigns weights to different parts of the input sequence to determine which parts are most relevant when processing each word."
+    },
+    {
+     "value": "C",
+     "text": "The model decides which sequence of words is most likely based on previous examples."
+    },
+    {
+     "value": "D",
+     "text": "The model ignores all words except the target word."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "4",
+   "prompt": "What is the role of \"positional encoding\" in Transformers?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Helping the model understand the order of words in a sequence, since the Transformer processes all words in parallel."
+    },
+    {
+     "value": "B",
+     "text": "Replacing unknown words with synonyms."
+    },
+    {
+     "value": "C",
+     "text": "Compressing text representation to save storage space."
+    },
+    {
+     "value": "D",
+     "text": "Allowing the model to focus on specific words within a sentence."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "5",
+   "prompt": "Which of the following statements is true about the Transformer architecture?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Transformers use convolutional layers to process text."
+    },
+    {
+     "value": "B",
+     "text": "Transformers rely exclusively on recurrent neural networks to maintain context."
+    },
+    {
+     "value": "C",
+     "text": "Transformers eliminate the need to process sequences in order, thanks to the attention mechanism and parallelization."
+    },
+    {
+     "value": "D",
+     "text": "Transformers are not capable of handling long text sequences due to memory limitations."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "6",
+   "prompt": "What is the main characteristic of Large Language Models (LLMs) such as GPT and BERT?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "They are based exclusively on convolutional neural networks."
+    },
+    {
+     "value": "B",
+     "text": "They are trained on large volumes of textual data and are capable of performing NLP tasks without the need for specific retraining for each task."
+    },
+    {
+     "value": "C",
+     "text": "They rely exclusively on predefined dictionaries to generate responses."
+    },
+    {
+     "value": "D",
+     "text": "They use recurrent neural networks to predict the next word in a sequence."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "7",
+   "prompt": "What is the main difference between the GPT and BERT models?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "GPT uses a bidirectional attention mechanism, while BERT uses a unidirectional attention mechanism."
+    },
+    {
+     "value": "B",
+     "text": "GPT is an autoregressive model that generates text word by word, while BERT is a bidirectional pre-trained model for masked language modeling tasks."
+    },
+    {
+     "value": "C",
+     "text": "BERT is designed only for text generation, while GPT is designed only for text understanding."
+    },
+    {
+     "value": "D",
+     "text": "BERT uses supervised learning, while GPT uses unsupervised learning."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "8",
+   "prompt": "What is one of the main advantages of fine-tuning pre-trained models?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Reduces the need for specific training data for a new task."
+    },
+    {
+     "value": "B",
+     "text": "Guarantees that the model will not need to be trained again."
+    },
+    {
+     "value": "C",
+     "text": "Completely removes the need for cross-validation."
+    },
+    {
+     "value": "D",
+     "text": "Avoids any risk of overfitting."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "9",
+   "prompt": "In what type of task is fine-tuning particularly useful?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Tasks that require a large amount of unlabeled data."
+    },
+    {
+     "value": "B",
+     "text": "Specific tasks that require adapting a general model to a particular domain."
+    },
+    {
+     "value": "C",
+     "text": "Tasks that do not involve machine learning."
+    },
+    {
+     "value": "D",
+     "text": "Data compression tasks for efficient storage."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "10",
+   "prompt": "Which of the following approaches is recommended when performing fine-tuning to avoid overfitting?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Increase the learning rate to force the model to learn quickly."
+    },
+    {
+     "value": "B",
+     "text": "Freeze some layers of the pre-trained model and train only the upper layers."
+    },
+    {
+     "value": "C",
+     "text": "Drastically reduce the size of the training dataset."
+    },
+    {
+     "value": "D",
+     "text": "Use only a small subset of the pre-trained model."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "11",
+   "prompt": "Which of the following techniques can be used to improve fine-tuning on a pre-trained model?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Increase the batch size to improve training stability."
+    },
+    {
+     "value": "B",
+     "text": "Implement learning rate decay over the course of training."
+    },
+    {
+     "value": "C",
+     "text": "Train the model for only one epoch to avoid overfitting."
+    },
+    {
+     "value": "D",
+     "text": "Use batch normalization techniques to keep the mean and variance constant."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "12",
+   "prompt": "What is Retrieval-Augmented Generation (RAG)?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A technique that combines information retrieval with text generation to create more informed and contextual responses."
+    },
+    {
+     "value": "B",
+     "text": "A text compression method that reduces data size without losing information."
+    },
+    {
+     "value": "C",
+     "text": "An approach to train language models exclusively on unlabeled data."
+    },
+    {
+     "value": "D",
+     "text": "A technique for translating texts between different languages."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "13",
+   "prompt": "What is the main advantage of using RAG in chatbots?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "The ability to generate responses based on static data without the need for updates."
+    },
+    {
+     "value": "B",
+     "text": "The ability to integrate external and up-to-date information, allowing for more accurate and relevant responses."
+    },
+    {
+     "value": "C",
+     "text": "The elimination of the need for large language models."
+    },
+    {
+     "value": "D",
+     "text": "The reduction of model training costs."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "14",
+   "prompt": "In the RAG process, what is the role of the \"retrieval\" component?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Generate new information based on a provided text sequence."
+    },
+    {
+     "value": "B",
+     "text": "Retrieve relevant documents, passages, or data from a knowledge base to be used in generating a response."
+    },
+    {
+     "value": "C",
+     "text": "Execute text translation from one language to another."
+    },
+    {
+     "value": "D",
+     "text": "Classify texts into different categories."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "15",
+   "prompt": "Which of the following strategies is used to improve response accuracy in a RAG system?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Utilize a unidirectional language model."
+    },
+    {
+     "value": "B",
+     "text": "Combine information retrieval with text generation, where the retrieved information guides the generated response."
+    },
+    {
+     "value": "C",
+     "text": "Implement only text generation without information retrieval."
+    },
+    {
+     "value": "D",
+     "text": "Use exclusively convolutional neural networks for text processing."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "16",
+   "prompt": "Which of the following statements is true about the RAG architecture?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "RAG uses only retrieval models and does not depend on text generation models."
+    },
+    {
+     "value": "B",
+     "text": "RAG is efficient for generating real-time responses based on large volumes of external data."
+    },
+    {
+     "value": "C",
+     "text": "RAG is not capable of integrating external information into the context of a conversation."
+    },
+    {
+     "value": "D",
+     "text": "RAG is an exclusive approach for sentiment analysis in text."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "17",
+   "prompt": "What is the main objective of LLaMA (Large Language Model Meta AI)?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Create a massive and heavy language model for specific tasks."
+    },
+    {
+     "value": "B",
+     "text": "Offer a large and efficient language model that can be trained and deployed with lower computational cost."
+    },
+    {
+     "value": "C",
+     "text": "Develop a language model exclusively for automatic translation tasks."
+    },
+    {
+     "value": "D",
+     "text": "Implement a language model focused solely on speech recognition."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "18",
+   "prompt": "How does LLaMA differ from other Large Language Models (LLMs) such as GPT-3?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "LLaMA is a larger and more expensive model to train than GPT-3."
+    },
+    {
+     "value": "B",
+     "text": "LLaMA is designed to be lighter and more efficient, with different model sizes, while still offering high performance on NLP tasks."
+    },
+    {
+     "value": "C",
+     "text": "LLaMA can only be used for computer vision tasks."
+    },
+    {
+     "value": "D",
+     "text": "LLaMA relies on structured data while GPT-3 uses unstructured data."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "19",
+   "prompt": "In what context would LLaMA be especially advantageous to use?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "On devices with limited computational resources, where large models like GPT-3 cannot be executed efficiently."
+    },
+    {
+     "value": "B",
+     "text": "On high-performance servers that require extremely large models."
+    },
+    {
+     "value": "C",
+     "text": "In environments that do not require natural language processing."
+    },
+    {
+     "value": "D",
+     "text": "For operations that require only real-time speech recognition."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "20",
+   "prompt": "Which of the following statements is true about the LLaMA architecture?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "LLaMA is based on a convolutional neural network architecture."
+    },
+    {
+     "value": "B",
+     "text": "LLaMA uses the Transformer architecture, optimized for efficiency in terms of parameters and computational resources."
+    },
+    {
+     "value": "C",
+     "text": "LLaMA is not capable of performing text comprehension tasks."
+    },
+    {
+     "value": "D",
+     "text": "LLaMA was designed exclusively for computer vision tasks."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "21",
+   "prompt": "What is one of the main applications of LLaMA in chatbots?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Automatic translation of complex literary texts."
+    },
+    {
+     "value": "B",
+     "text": "Implementation of virtual assistants that need to operate on mobile devices with limited resources."
+    },
+    {
+     "value": "C",
+     "text": "Analysis of large volumes of images and videos."
+    },
+    {
+     "value": "D",
+     "text": "Classification of sounds in noisy environments."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "22",
+   "prompt": "In what task does BERT stand out compared to GPT?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Automatic translation"
+    },
+    {
+     "value": "B",
+     "text": "Creative text generation"
+    },
+    {
+     "value": "C",
+     "text": "Slot filling in a sentence (masked language modeling)"
+    },
+    {
+     "value": "D",
+     "text": "Creating images from textual descriptions"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "23",
+   "prompt": "Which of the following statements is true about the GPT model?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "GPT uses a bidirectional approach to understand the context around a word in a sentence."
+    },
+    {
+     "value": "B",
+     "text": "GPT is an autoregressive model that generates text based on the preceding words in the sequence."
+    },
+    {
+     "value": "C",
+     "text": "GPT is incapable of performing text comprehension tasks."
+    },
+    {
+     "value": "D",
+     "text": "GPT is trained only on small, highly specialized datasets."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "24",
+   "prompt": "What is one of the main uses of models like GPT and BERT in chatbots?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Automatic translation of large literary texts."
+    },
+    {
+     "value": "B",
+     "text": "Generation of natural and coherent responses in conversations with users, simulating a human interaction."
+    },
+    {
+     "value": "C",
+     "text": "Analysis of images and videos to identify objects."
+    },
+    {
+     "value": "D",
+     "text": "Classification of sounds and noises in different environments."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "25",
+   "prompt": "What is the primary goal when integrating advanced techniques such as RAG, Fine-Tuning, and LLaMA into chatbots?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "To create chatbots that operate exclusively on mobile devices."
+    },
+    {
+     "value": "B",
+     "text": "To improve the accuracy, relevance, and adaptability of chatbots across different scenarios."
+    },
+    {
+     "value": "C",
+     "text": "To reduce the model size to the absolute minimum."
+    },
+    {
+     "value": "D",
+     "text": "To avoid the use of artificial intelligence in chatbots."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "26",
+   "prompt": "How does the Retrieval-Augmented Generation (RAG) technique contribute to chatbot efficiency?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "By reducing the training time of models."
+    },
+    {
+     "value": "B",
+     "text": "By allowing the chatbot to access and utilize external information to generate more accurate and contextual responses."
+    },
+    {
+     "value": "C",
+     "text": "By completely replacing the fine-tuning process in large models."
+    },
+    {
+     "value": "D",
+     "text": "By facilitating the compression of text data into binary format."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "27",
+   "prompt": "What is the advantage of using Fine-Tuning on a model like LLaMA before integrating it into a chatbot?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "To reduce the development cost of the chatbot."
+    },
+    {
+     "value": "B",
+     "text": "To adapt the model to respond more effectively to specific queries within a particular domain."
+    },
+    {
+     "value": "C",
+     "text": "To ensure the model functions only in specific languages."
+    },
+    {
+     "value": "D",
+     "text": "To increase the number of model parameters to improve accuracy."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "28",
+   "prompt": "Why is it important to consider scalability when integrating advanced techniques into chatbots?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "To ensure the chatbot can be deployed in multiple languages without any modification."
+    },
+    {
+     "value": "B",
+     "text": "To ensure the chatbot can handle a large volume of simultaneous interactions without performance loss."
+    },
+    {
+     "value": "C",
+     "text": "To eliminate the need for data storage."
+    },
+    {
+     "value": "D",
+     "text": "To ensure the chatbot can operate without any internet connection."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "29",
+   "prompt": "Which of the following strategies can help improve chatbot response personalization using advanced techniques?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Implementing caching of common responses."
+    },
+    {
+     "value": "B",
+     "text": "Utilizing historical interaction data to adjust responses to user preferences."
+    },
+    {
+     "value": "C",
+     "text": "Reducing the number of layers in the model to improve efficiency."
+    },
+    {
+     "value": "D",
+     "text": "Avoiding the use of machine learning techniques to generate responses."
+    }
+   ],
+   "correct": "B"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "courseKey": "construindo-chatbots",
+ "moduleKey": "chapter-02",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Assinale a alternativa que melhor descreve a principal diferença entre um chatbot conversacional e um chatbot orientado a tarefas:",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "O chatbot conversacional utiliza apenas regras, enquanto o orientado a tarefas utiliza apenas redes neurais."
+    },
+    {
+     "value": "B",
+     "text": "O chatbot conversacional busca manter diálogo aberto, enquanto o orientado a tarefas segue fluxos específicos para executar ações."
+    },
+    {
+     "value": "C",
+     "text": "Chatbots orientados a tarefas não podem utilizar linguagem natural."
+    },
+    {
+     "value": "D",
+     "text": "Chatbots conversacionais não podem responder perguntas sobre assuntos gerais."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Sobre o ELIZA, marque a alternativa correta:",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Utilizava redes neurais profundas e mecanismos de autoatenção."
+    },
+    {
+     "value": "B",
+     "text": "Interpretava semanticamente as frases do usuário com compreensão profunda."
+    },
+    {
+     "value": "C",
+     "text": "Baseava-se em regras simples e padrões para reformular entradas do usuário."
+    },
+    {
+     "value": "D",
+     "text": "Possuía memória de longo prazo para manter contexto amplo de conversa."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "A arquitetura *Transformers*, introduzida em 2017, é caracterizada principalmente por:",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Utilizar sequências fixas de regras pré-programadas."
+    },
+    {
+     "value": "B",
+     "text": "Empregar mecanismos de autoatenção para avaliar relações entre palavras."
+    },
+    {
+     "value": "C",
+     "text": "Substituir completamente qualquer forma de treinamento com dados."
+    },
+    {
+     "value": "D",
+     "text": "Impedir o uso de modelos generativos em tarefas de diálogo."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "4",
+   "prompt": "Qual a definição de Artificial Intelligence Markup Language (ou AIML):",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Uma linguagem de marcação baseada em XML para construção de chatbots por correspondência de padrões."
+    },
+    {
+     "value": "B",
+     "text": "Um algoritmo estatístico baseado em cadeias de Markov."
+    },
+    {
+     "value": "C",
+     "text": "Uma técnica de aprendizado profundo utilizada em modelos generativos."
+    },
+    {
+     "value": "D",
+     "text": "Uma ferramenta exclusiva para chatbots multimodais."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "5",
+   "prompt": "De acordo com a discussão sobre agentes, qual das alternativas caracteriza corretamente um “agente” no contexto apresentado?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Um programa capaz apenas de gerar texto sem interagir com o ambiente."
+    },
+    {
+     "value": "B",
+     "text": "Uma entidade computacional que percebe seu ambiente e atua por meio de sensores e atuadores."
+    },
+    {
+     "value": "C",
+     "text": "Um sistema que realiza exclusivamente tarefas bancárias automatizadas."
+    },
+    {
+     "value": "D",
+     "text": "Qualquer modelo de linguagem de grande porte, independentemente de suas capacidades."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "6",
+   "prompt": "Explique em que sentido um chatbot pode ser entendido como uma instanciação específica de um agente. Em sua resposta, (a) apresente uma definição de chatbot, (b) apresente uma definição de agente e (c) discuta as diferenças e sobreposições entre esses conceitos, incluindo a distinção entre sistemas que apenas conversam e sistemas que também utilizam ferramentas externas (como navegação na Web, execução de código e interação com APIs).",
+   "type": "open"
+  },
+  {
+   "id": "7",
+   "prompt": "Compare os chatbots ELIZA e ChatGPT considerando pelo menos quatro aspectos: (a) período histórico e contexto de surgimento, (b) técnica ou abordagem principal utilizada para gerar respostas, (c) tipo de tarefa ou objetivo conversacional para o qual foram concebidos e (d) limitações em termos de compreensão de linguagem, contexto e emoções. Finalize discutindo por que ambos podem ser classificados como chatbots conversacionais.",
+   "type": "open"
+  },
+  {
+   "id": "8",
+   "prompt": "Diferencie chatbots conversacionais e chatbots orientados a tarefas, ilustrando sua resposta com exemplos. Em seguida, analise o papel do *fluxo conversacional* nesses sistemas: descreva como fluxos de diálogo (por exemplo, árvores de decisão e fluxos de perguntas e respostas) são empregados em chatbots orientados a tarefas, e comente sobre como esses fluxos se relacionam com conceitos da Análise da Conversação, como tópicos conversacionais e coerência entre turnos.",
+   "type": "open"
+  },
+  {
+   "id": "9",
+   "prompt": "Apresente e discuta a evolução das abordagens tecnológicas para a construção de chatbots, partindo de sistemas baseados em correspondência de padrões (como ELIZA e AIML/ALICE) até modelos neurais modernos baseados em *Transformers* e LLMs (como BERT, GPT e outros modelos recentes listados no capítulo). Em sua resposta, destaque: (a) a ideia central de cada abordagem, (b) vantagens e desvantagens principais e (c) impactos dessa evolução na qualidade das interações com os usuários.",
+   "type": "open"
+  },
+  {
+   "id": "10",
+   "prompt": "Desenvolva um texto em que você (a) explique por que um chatbot, mesmo avançado, não pode ser considerado pensante nos mesmos termos que um humano, (b) descreva problemas práticos de construção e manutenção de chatbots (por exemplo, complexidade de fluxos condicionais, atualização de conhecimento, dificuldade de visualização de diálogos complexos) e (c) discuta o papel de ferramentas de autoria *no-code* na tentativa de tornar o desenvolvimento de chatbots mais acessível a usuários sem formação em programação.",
+   "type": "open"
+  }
+ ]
+}

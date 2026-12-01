@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-04",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Why can’t the system prompt be treated as a security boundary?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Because large models do not read the system prompt."
+    },
+    {
+     "value": "B",
+     "text": "Because the model can be convinced to ignore it by content that enters the context."
+    },
+    {
+     "value": "C",
+     "text": "Because the system prompt is sent over the network in clear text."
+    },
+    {
+     "value": "D",
+     "text": "Because the cost of the system prompt is too high."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "A denylist is preferable to an allowlist when:",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "The system is in production with sensitive data."
+    },
+    {
+     "value": "B",
+     "text": "Never — an allowlist is always preferable in production, because denylists leak."
+    },
+    {
+     "value": "C",
+     "text": "The tool has no network access."
+    },
+    {
+     "value": "D",
+     "text": "The model is small and obeys better."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "What is the advantage of naming the stop reason (`stop_reason`)?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "It lets the model choose how to stop."
+    },
+    {
+     "value": "B",
+     "text": "It makes the behavior debuggable and the limit auditable."
+    },
+    {
+     "value": "C",
+     "text": "It reduces token cost."
+    },
+    {
+     "value": "D",
+     "text": "It prevents the tool from being called twice."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "An agent repeats the same tool call three times, getting the same internal bug error. What is the best countermeasure?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Increase the step budget."
+    },
+    {
+     "value": "B",
+     "text": "Switch to a larger model."
+    },
+    {
+     "value": "C",
+     "text": "Count identical attempts in the harness and return an explicit error saying not to repeat."
+    },
+    {
+     "value": "D",
+     "text": "Remove tracing to reduce latency."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "Why should the trace be append-only and in JSON Lines?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Because it is the format required by the model API."
+    },
+    {
+     "value": "B",
+     "text": "Because it does not get corrupted if the process dies midway and is easy to filter and analyze later."
+    },
+    {
+     "value": "C",
+     "text": "Because it takes less disk space than a database."
+    },
+    {
+     "value": "D",
+     "text": "Because it lets the model read its own trace."
+    }
+   ]
+  }
+ ]
+}

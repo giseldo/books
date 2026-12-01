@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-05",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Por que o custo de um agente cresce mais rápido que linearmente com o número de passos?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque o modelo cobra mais por chamadas posteriores."
+    },
+    {
+     "value": "B",
+     "text": "Porque cada passo reenvia o histórico acumulado inteiro."
+    },
+    {
+     "value": "C",
+     "text": "Porque o orçamento de tokens é cumulativo."
+    },
+    {
+     "value": "D",
+     "text": "Porque o rastreamento cresce a cada passo."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Uma compactação que empilha resumos tem qual defeito?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Perde informações importantes do começo da conversa."
+    },
+    {
+     "value": "B",
+     "text": "O contexto não converge: os resumos crescem sem limite."
+    },
+    {
+     "value": "C",
+     "text": "Aumenta o número de chamadas de ferramenta."
+    },
+    {
+     "value": "D",
+     "text": "Não funciona com modelos que não suportam mensagens de sistema."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "Qual combinação de medidas faz o contexto convergir de forma estável?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Janela deslizante apenas."
+    },
+    {
+     "value": "B",
+     "text": "Truncamento na origem das saídas de ferramenta e teto de tamanho no resumo."
+    },
+    {
+     "value": "C",
+     "text": "Sumarização hierárquica apenas."
+    },
+    {
+     "value": "D",
+     "text": "Aumentar a janela do modelo."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "Qual informação *não* deve ser compactada?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "O resultado da terceira chamada de ferramenta."
+    },
+    {
+     "value": "B",
+     "text": "O objetivo original, as restrições e o estado atual da tarefa."
+    },
+    {
+     "value": "C",
+     "text": "As mensagens de erro de ferramenta."
+    },
+    {
+     "value": "D",
+     "text": "O texto de narração do modelo."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "O que fazer quando não há tokenizador disponível e você precisa estimar?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Usar 4 caracteres por token e apresentar como medição."
+    },
+    {
+     "value": "B",
+     "text": "Usar uma estimativa explícita e rotulá-la como estimativa em qualquer relatório."
+    },
+    {
+     "value": "C",
+     "text": "Não medir nada."
+    },
+    {
+     "value": "D",
+     "text": "Contar palavras e multiplicar por um fator fixo."
+    }
+   ]
+  }
+ ]
+}

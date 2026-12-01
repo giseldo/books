@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-07",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What is the correct order of the MCP handshake?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "`tools/list` $\\rightarrow$ `initialize` $\\rightarrow$ `notifications/initialized`"
+    },
+    {
+     "value": "B",
+     "text": "`initialize` $\\rightarrow$ server response $\\rightarrow$ `notifications/initialized` $\\rightarrow$ `tools/list`"
+    },
+    {
+     "value": "C",
+     "text": "`initialize` $\\rightarrow$ `tools/call` $\\rightarrow$ `notifications/initialized`"
+    },
+    {
+     "value": "D",
+     "text": "`notifications/initialized` $\\rightarrow$ `initialize` $\\rightarrow$ `tools/list`"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Why is `sys.stdout.flush()` mandatory in the server?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "To ensure the response leaves the buffer and the client is not left waiting."
+    },
+    {
+     "value": "B",
+     "text": "To order the JSON messages."
+    },
+    {
+     "value": "C",
+     "text": "To avoid character encoding errors."
+    },
+    {
+     "value": "D",
+     "text": "Because the protocol requires one *flush* call per message."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "What does it mean when `readline()` returns an empty string in the client?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "That the server responded with an empty message."
+    },
+    {
+     "value": "B",
+     "text": "That the server died or closed *stdout*; it must be treated as an error."
+    },
+    {
+     "value": "C",
+     "text": "That the notification was received."
+    },
+    {
+     "value": "D",
+     "text": "That the handshake has not finished yet."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "What is the JSON-RPC error code for a nonexistent method?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "`-32700`"
+    },
+    {
+     "value": "B",
+     "text": "`-32601`"
+    },
+    {
+     "value": "C",
+     "text": "`-32600`"
+    },
+    {
+     "value": "D",
+     "text": "`-32000`"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "What is the structural benefit of MCP that you do not get just by writing Python functions?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Lower token consumption."
+    },
+    {
+     "value": "B",
+     "text": "Faster execution."
+    },
+    {
+     "value": "C",
+     "text": "Separation between agent, tool and process, each with its own permissions and life cycle."
+    },
+    {
+     "value": "D",
+     "text": "Automatic type validation."
+    }
+   ]
+  }
+ ]
+}

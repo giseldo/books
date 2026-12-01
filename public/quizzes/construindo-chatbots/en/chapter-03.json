@@ -1,0 +1,260 @@
+{
+ "courseKey": "construindo-chatbots",
+ "moduleKey": "chapter-03",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What is text vectorization?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Compressing text files."
+    },
+    {
+     "value": "B",
+     "text": "Converting words or documents to numerical representations."
+    },
+    {
+     "value": "C",
+     "text": "Assigning documents to categories."
+    },
+    {
+     "value": "D",
+     "text": "Splitting documents into sentences or paragraphs."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Which technique weights a term using both its frequency and how many documents contain it?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Word2Vec."
+    },
+    {
+     "value": "B",
+     "text": "TF-IDF."
+    },
+    {
+     "value": "C",
+     "text": "Raw bag-of-words counts."
+    },
+    {
+     "value": "D",
+     "text": "One-hot encoding."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "What does a basic bag-of-words model record?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "The order of the words."
+    },
+    {
+     "value": "B",
+     "text": "Word counts without their order."
+    },
+    {
+     "value": "C",
+     "text": "The document’s compressed size."
+    },
+    {
+     "value": "D",
+     "text": "Translations of each word."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "What is a limitation of basic bag of words?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "It loses word order."
+    },
+    {
+     "value": "B",
+     "text": "It is unusually difficult to implement."
+    },
+    {
+     "value": "C",
+     "text": "It works with only one language."
+    },
+    {
+     "value": "D",
+     "text": "It requires a large training corpus in every application."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "What is a word embedding?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "A binary matrix that records which words occur in a document."
+    },
+    {
+     "value": "B",
+     "text": "A numerical vector that can encode relationships learned from text."
+    },
+    {
+     "value": "C",
+     "text": "A set of words grouped by a person into topics."
+    },
+    {
+     "value": "D",
+     "text": "A technique for compressing text files."
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "prompt": "How do Word2Vec and TF-IDF differ?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Word2Vec learns word vectors from neighboring words. TF-IDF weights terms in documents."
+    },
+    {
+     "value": "B",
+     "text": "TF-IDF uses a deep network. Word2Vec counts terms in the current document."
+    },
+    {
+     "value": "C",
+     "text": "Word2Vec uses one-hot encoding as its final representation. TF-IDF produces contextual embeddings."
+    },
+    {
+     "value": "D",
+     "text": "Word2Vec works only for classification. TF-IDF works only for translation."
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "prompt": "What does TF-IDF stand for?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Term frequency–inverse document frequency."
+    },
+    {
+     "value": "B",
+     "text": "Term frequency–inverse data frequency."
+    },
+    {
+     "value": "C",
+     "text": "Total frequency–inverse document frequency."
+    },
+    {
+     "value": "D",
+     "text": "Text frequency–inverse data frequency."
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "prompt": "What does skip-gram predict from a target word?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Words in the surrounding context."
+    },
+    {
+     "value": "B",
+     "text": "Rare words to ignore."
+    },
+    {
+     "value": "C",
+     "text": "The frequency rank of the word."
+    },
+    {
+     "value": "D",
+     "text": "The length of the document."
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "prompt": "What is the purpose of TF-IDF weighting?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "To rank documents by date."
+    },
+    {
+     "value": "B",
+     "text": "To learn the meaning of each word."
+    },
+    {
+     "value": "C",
+     "text": "To emphasize terms that are distinctive in a document relative to the collection."
+    },
+    {
+     "value": "D",
+     "text": "To translate between languages."
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "prompt": "How does Word2Vec learn word vectors?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "By calculating frequencies in a single document."
+    },
+    {
+     "value": "B",
+     "text": "By training on patterns of neighboring words across a corpus."
+    },
+    {
+     "value": "C",
+     "text": "By assigning a fixed random vector to each word."
+    },
+    {
+     "value": "D",
+     "text": "By sorting all words alphabetically."
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "prompt": "What is fine-tuning?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Training a new model from scratch."
+    },
+    {
+     "value": "B",
+     "text": "Continuing to train a pretrained model or a subset of its parameters on data suited to a task or domain."
+    },
+    {
+     "value": "C",
+     "text": "Selecting hyperparameters without updating any trainable weights."
+    },
+    {
+     "value": "D",
+     "text": "Training exclusively on data of high quality."
+    }
+   ]
+  }
+ ]
+}

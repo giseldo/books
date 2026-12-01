@@ -1,0 +1,99 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-12",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Por que começar pelo modelo falso antes de conectar a API?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque o modelo falso é mais inteligente."
+    },
+    {
+     "value": "B",
+     "text": "Porque valida o formato das mensagens e o laço sem gastar dinheiro nem depender da rede."
+    },
+    {
+     "value": "C",
+     "text": "Porque a API não funciona sem o modelo falso."
+    },
+    {
+     "value": "D",
+     "text": "Porque o rastreamento exige um modelo determinístico."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Em que momento o rastreamento deve ser ligado?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Só em produção."
+    },
+    {
+     "value": "B",
+     "text": "Antes de depurar o primeiro comportamento estranho."
+    },
+    {
+     "value": "C",
+     "text": "Depois que a suíte de avaliação estiver pronta."
+    },
+    {
+     "value": "D",
+     "text": "Apenas quando o custo aumentar."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "Qual detalhe do `model_dump` evita rejeição por alguns provedores?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "`exclude_none=True`."
+    },
+    {
+     "value": "B",
+     "text": "`indent=2`."
+    },
+    {
+     "value": "C",
+     "text": "`ensure_ascii=True`."
+    },
+    {
+     "value": "D",
+     "text": "`default=str`."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "Uma ação destrutiva está no checklist. Qual combinação a cobre?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Apenas instrução no prompt de sistema."
+    },
+    {
+     "value": "B",
+     "text": "Allowlist ou confirmação, aplicadas no código."
+    },
+    {
+     "value": "C",
+     "text": "Rastreamento e avaliação."
+    },
+    {
+     "value": "D",
+     "text": "Modelo maior e mais confiável."
+    }
+   ]
+  }
+ ]
+}

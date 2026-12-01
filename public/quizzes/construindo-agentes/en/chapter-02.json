@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-02",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "In the minimal loop of Listing 2.1, which condition determines that the agent has finished?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "The message list reaching `max_steps`."
+    },
+    {
+     "value": "B",
+     "text": "The model returning a message without tool calls."
+    },
+    {
+     "value": "C",
+     "text": "The tool returning an empty string."
+    },
+    {
+     "value": "D",
+     "text": "The history not growing between two iterations."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Why does a tool result need to carry the `id` of the call?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "So the harness knows how much the result cost in tokens."
+    },
+    {
+     "value": "B",
+     "text": "So the model can associate each result with the corresponding call."
+    },
+    {
+     "value": "C",
+     "text": "Because the API requires uniqueness across all messages."
+    },
+    {
+     "value": "D",
+     "text": "To allow the result to be printed in alphabetical order."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "An agent runs 40 steps on a task that normally takes 5. What is the first measure to take?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Increase `max_steps` to 100."
+    },
+    {
+     "value": "B",
+     "text": "Switch to a larger model."
+    },
+    {
+     "value": "C",
+     "text": "Inspect the trace to find out whether a tool is returning something the model interprets as a failure."
+    },
+    {
+     "value": "D",
+     "text": "Remove the tool that is causing the problem."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "About the scripted model used as a test, select the correct option:",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "It tests nothing, because it is not a real model."
+    },
+    {
+     "value": "B",
+     "text": "It lets you validate the message format and the loop behavior without spending money or depending on the network."
+    },
+    {
+     "value": "C",
+     "text": "It must be removed before production, leaving no trace."
+    },
+    {
+     "value": "D",
+     "text": "It replaces the need to test with the real model."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "If the model returns text and tool calls in the same turn, what should the loop do?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Return the text to the user and stop."
+    },
+    {
+     "value": "B",
+     "text": "Ignore the tool calls and answer with the text."
+    },
+    {
+     "value": "C",
+     "text": "Execute the calls and continue the loop; the text is narration, not the final answer."
+    },
+    {
+     "value": "D",
+     "text": "Concatenate text and results into a single message."
+    }
+   ]
+  }
+ ]
+}

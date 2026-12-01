@@ -1,10 +1,16 @@
 Vlad Kulikov Open Courses
 Copyright 2026 Vlad Kulikov
 
-The software portions of this repository are licensed under the Apache
-License, Version 2.0. Course lecture text, course illustrations, course
-metadata, and author-written explanatory prose are licensed separately under
-Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
+The site software in this repository is derived from the software portions of
+Vlad Kulikov Open Courses and is licensed under the Apache License,
+Version 2.0.
+
+Modifications Copyright 2026 Giseldo Neo. The software was modified to publish
+books in Portuguese and English: the original courses, practice materials,
+branding and analytics were removed; routing, user interface, quizzes, build
+scripts and a book importer were changed or added.
+
+The book content is not covered by the Apache License. See LICENSE.md.
 
 This product includes third-party components. Their notices and licenses are
 described in THIRD_PARTY_NOTICES.md.

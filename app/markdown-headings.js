@@ -1,7 +1,7 @@
 /** @param {string} value */
 function slugify(value) {
   return value.toLowerCase().replace(/[`*_()[\]{}]/g, "")
-    .replace(/[^a-zа-яё0-9]+/gi, "-").replace(/^-|-$/g, "").slice(0, 80);
+    .replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "").slice(0, 80);
 }
 
 /**

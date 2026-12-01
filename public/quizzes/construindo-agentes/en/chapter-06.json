@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-06",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What is the central principle of progressive disclosure in skills?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Load all skills at the start of the session."
+    },
+    {
+     "value": "B",
+     "text": "Announce only metadata and load the body on demand."
+    },
+    {
+     "value": "C",
+     "text": "Compress the body of the skills before loading."
+    },
+    {
+     "value": "D",
+     "text": "Split each skill into several tool calls."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Which section of a skill has the highest return on writing effort?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "The title."
+    },
+    {
+     "value": "B",
+     "text": "The pitfalls section."
+    },
+    {
+     "value": "C",
+     "text": "The frontmatter."
+    },
+    {
+     "value": "D",
+     "text": "The list of authors."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "When should a piece of information become memory rather than a skill?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "When it is long and detailed."
+    },
+    {
+     "value": "B",
+     "text": "When it applies to every session, regardless of the task."
+    },
+    {
+     "value": "C",
+     "text": "When it involves code."
+    },
+    {
+     "value": "D",
+     "text": "When it changes often."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "The agent performs the task the generic way, ignoring an existing skill. Which is NOT a likely cause?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "The skill’s description is vague."
+    },
+    {
+     "value": "B",
+     "text": "The index was removed from the context by a compaction."
+    },
+    {
+     "value": "C",
+     "text": "The system instruction about skills is weak."
+    },
+    {
+     "value": "D",
+     "text": "The body of the skill is written in Markdown."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "Why does a script inside a skill cost less context than the same logic described in prose?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Because the script is compressed automatically."
+    },
+    {
+     "value": "B",
+     "text": "Because the script is executed by a tool and only the output returns to the context."
+    },
+    {
+     "value": "C",
+     "text": "Because the model cannot read Python."
+    },
+    {
+     "value": "D",
+     "text": "Because scripts do not count tokens."
+    }
+   ]
+  }
+ ]
+}

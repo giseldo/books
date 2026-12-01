@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-11",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual é, tipicamente, o maior fator de custo de um agente com muitos passos?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "O tamanho do prompt de sistema."
+    },
+    {
+     "value": "B",
+     "text": "O reenvio do histórico acumulado a cada passo."
+    },
+    {
+     "value": "C",
+     "text": "O preço do modelo por token de saída."
+    },
+    {
+     "value": "D",
+     "text": "A latência da rede."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Qual alavanca tem melhor retorno sobre o esforço?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Paralelizar subagentes."
+    },
+    {
+     "value": "B",
+     "text": "Truncar a saída de ferramentas na origem."
+    },
+    {
+     "value": "C",
+     "text": "Trocar de provedor."
+    },
+    {
+     "value": "D",
+     "text": "Aumentar o orçamento de passos."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "Como reduzir latência sem reduzir custo?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Truncando o histórico."
+    },
+    {
+     "value": "B",
+     "text": "Rodando subagentes independentes em paralelo."
+    },
+    {
+     "value": "C",
+     "text": "Trocando para um modelo menor."
+    },
+    {
+     "value": "D",
+     "text": "Removendo o rastreamento."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "Qual métrica deve ser otimizada prioritariamente?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Tokens por passo."
+    },
+    {
+     "value": "B",
+     "text": "Custo por tarefa concluída."
+    },
+    {
+     "value": "C",
+     "text": "Número de ferramentas disponíveis."
+    },
+    {
+     "value": "D",
+     "text": "Tamanho do rastreamento."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "Por que reduzir demais o contexto pode aumentar o custo?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque o modelo passa a cobrar por consultas extras."
+    },
+    {
+     "value": "B",
+     "text": "Porque o agente pode esquecer o objetivo e gastar mais passos, ou desistir."
+    },
+    {
+     "value": "C",
+     "text": "Porque o rastreamento fica maior."
+    },
+    {
+     "value": "D",
+     "text": "Porque a compactação consome tokens."
+    }
+   ]
+  }
+ ]
+}

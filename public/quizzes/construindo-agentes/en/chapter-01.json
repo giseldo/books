@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-01",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Select the option that best describes the central difference between a *request–response* chatbot and an agent:",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "The chatbot uses rules; the agent uses neural networks."
+    },
+    {
+     "value": "B",
+     "text": "The chatbot returns an answer; the agent decides which actions to execute until it reaches a goal."
+    },
+    {
+     "value": "C",
+     "text": "The agent does not need a language model, only tools."
+    },
+    {
+     "value": "D",
+     "text": "The chatbot is cheaper because it uses fewer parameters."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "About the operational definition of agent used in this book, select the correct option:",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "An agent needs to learn from experience to be considered an agent."
+    },
+    {
+     "value": "B",
+     "text": "An agent is any program that uses a language model."
+    },
+    {
+     "value": "C",
+     "text": "An agent is a loop that executes actions requested by the model and repeats until the model finishes or an external limit interrupts it."
+    },
+    {
+     "value": "D",
+     "text": "An agent needs long-term memory in a database."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "Which of the statements below about the cost of an agent is true?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Cost grows linearly with the number of steps, because each step is one call."
+    },
+    {
+     "value": "B",
+     "text": "Cost is fixed per session, regardless of the number of steps."
+    },
+    {
+     "value": "C",
+     "text": "Cost grows faster than the number of steps, because each step resends the accumulated history."
+    },
+    {
+     "value": "D",
+     "text": "Cost depends only on the chosen model, not on the number of steps."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "A team delivers an agent that works in 95% of cases. What is the most appropriate engineering attitude?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Consider it done, since 95% is a high rate."
+    },
+    {
+     "value": "B",
+     "text": "Increase the number of allowed steps to cover the remaining 5%."
+    },
+    {
+     "value": "C",
+     "text": "Investigate the 5% to find out whether they are tool, policy or model behavior failures, and cover those cases in the evaluation."
+    },
+    {
+     "value": "D",
+     "text": "Switch to a framework that promises a higher success rate."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "Select the option that correctly describes the role of the *harness*:",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "To run the language model on the GPU."
+    },
+    {
+     "value": "B",
+     "text": "To provide a ready-to-use loop, removing the need to implement it."
+    },
+    {
+     "value": "C",
+     "text": "To surround the loop with tools, policies, limits and tracing, making it safe to use."
+    },
+    {
+     "value": "D",
+     "text": "To replace the language model with rules when it fails."
+    }
+   ]
+  }
+ ]
+}

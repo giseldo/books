@@ -1,0 +1,147 @@
+{
+ "courseKey": "construindo-chatbots",
+ "moduleKey": "chapter-02",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What is the main difference between conversational and task-oriented chatbots?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Conversational chatbots use only rules, and task-oriented chatbots use only neural networks."
+    },
+    {
+     "value": "B",
+     "text": "Conversational chatbots sustain open-ended dialogue, and task-oriented chatbots follow flows to complete actions."
+    },
+    {
+     "value": "C",
+     "text": "Task-oriented chatbots cannot use natural language."
+    },
+    {
+     "value": "D",
+     "text": "Conversational chatbots cannot answer questions about general topics."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Which statement about ELIZA is correct?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "It used deep neural networks and self-attention."
+    },
+    {
+     "value": "B",
+     "text": "It interpreted the user’s sentences with deep semantic understanding."
+    },
+    {
+     "value": "C",
+     "text": "It used simple rules and patterns to reformulate the user’s input."
+    },
+    {
+     "value": "D",
+     "text": "It had long-term memory that retained a broad conversation context."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "What is a defining feature of the Transformer architecture introduced in 2017?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Fixed sequences of hand-written rules."
+    },
+    {
+     "value": "B",
+     "text": "Self-attention that models relationships between tokens."
+    },
+    {
+     "value": "C",
+     "text": "Elimination of the need for training data."
+    },
+    {
+     "value": "D",
+     "text": "Exclusion of generative models from dialogue tasks."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "What is AIML?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "An XML-based markup language for building pattern-matching chatbots."
+    },
+    {
+     "value": "B",
+     "text": "A statistical algorithm based on Markov chains."
+    },
+    {
+     "value": "C",
+     "text": "A deep learning technique for generative models."
+    },
+    {
+     "value": "D",
+     "text": "A tool exclusively for multimodal chatbots."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "Which statement describes an agent in the sense used in this book?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "A program that can only generate text."
+    },
+    {
+     "value": "B",
+     "text": "A computational entity that perceives its environment through sensors and acts through actuators."
+    },
+    {
+     "value": "C",
+     "text": "A system that performs only automated banking tasks."
+    },
+    {
+     "value": "D",
+     "text": "Any large language model, regardless of its capabilities."
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "prompt": "Define *chatbot* and *agent*. Explain how their purposes overlap and how access to tools such as a browser, code interpreter, or API changes what a system can do.",
+   "type": "open"
+  },
+  {
+   "id": "7",
+   "prompt": "Compare ELIZA and ChatGPT in terms of when they were introduced, how they produce replies, what they were designed to do, and how they handle language, context, and emotion. Explain why both count as conversational chatbots.",
+   "type": "open"
+  },
+  {
+   "id": "8",
+   "prompt": "Give an example of a conversational chatbot and a task-oriented chatbot. Explain how decision trees or question-and-answer flows guide task completion, and relate these flows to conversational topics and coherence across turns.",
+   "type": "open"
+  },
+  {
+   "id": "9",
+   "prompt": "Trace the development from ELIZA and AIML/ALICE to Transformer models such as BERT and GPT. Explain each approach, identify its main advantages and disadvantages, and describe how it affects the quality of an interaction.",
+   "type": "open"
+  },
+  {
+   "id": "10",
+   "prompt": "Discuss what it means to say that a chatbot thinks. Describe practical problems such as branching dialogue, updating a knowledge base, and visualizing complex flows. Explain how no-code tools can help people without programming experience build chatbots.",
+   "type": "open"
+  }
+ ]
+}

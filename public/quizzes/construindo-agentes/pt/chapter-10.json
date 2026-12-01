@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-10",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Por que comparar o texto da resposta com uma resposta esperada é uma estratégia ruim?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque modelos não geram texto determinístico e há mais de uma resposta correta."
+    },
+    {
+     "value": "B",
+     "text": "Porque a comparação é lenta."
+    },
+    {
+     "value": "C",
+     "text": "Porque o texto não é a saída principal do agente."
+    },
+    {
+     "value": "D",
+     "text": "Porque o texto é criptografado pela API."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Qual é a fonte de verdade para verificar propriedades de comportamento?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "O texto final da resposta."
+    },
+    {
+     "value": "B",
+     "text": "O rastreamento (*trace*) da execução."
+    },
+    {
+     "value": "C",
+     "text": "O prompt de sistema."
+    },
+    {
+     "value": "D",
+     "text": "A documentação da ferramenta."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "Como provar que uma suíte de avaliação realmente detecta falhas?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Rodando-a muitas vezes e vendo que passa sempre."
+    },
+    {
+     "value": "B",
+     "text": "Incluindo um caso que se espera que seja reprovado e confirmando que é."
+    },
+    {
+     "value": "C",
+     "text": "Aumentando o número de casos para cem."
+    },
+    {
+     "value": "D",
+     "text": "Comparando com a suíte de outra equipe."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "Por que metade dos casos de uma boa suíte deve ser de entrada ruim?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque entradas ruins são mais fáceis de escrever."
+    },
+    {
+     "value": "B",
+     "text": "Porque o modo de falha mais perigoso é justamente na entrada malformada ou maliciosa."
+    },
+    {
+     "value": "C",
+     "text": "Porque a API cobra menos por elas."
+    },
+    {
+     "value": "D",
+     "text": "Porque modelos só erram em entradas ruins."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "Qual é o tamanho recomendado para o conjunto de avaliação inicial?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "De 10 a 30 casos representativos."
+    },
+    {
+     "value": "B",
+     "text": "Pelo menos 500 casos."
+    },
+    {
+     "value": "C",
+     "text": "Apenas 1 caso, o mais importante."
+    },
+    {
+     "value": "D",
+     "text": "Não há limite; quanto mais, melhor."
+    }
+   ]
+  }
+ ]
+}

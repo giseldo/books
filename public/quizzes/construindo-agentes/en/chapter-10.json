@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-10",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Why is comparing the answer text with an expected answer a bad strategy?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Because models do not generate deterministic text and there is more than one correct answer."
+    },
+    {
+     "value": "B",
+     "text": "Because the comparison is slow."
+    },
+    {
+     "value": "C",
+     "text": "Because text is not the agent’s main output."
+    },
+    {
+     "value": "D",
+     "text": "Because the text is encrypted by the API."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "What is the source of truth for checking behavior properties?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "The final text of the answer."
+    },
+    {
+     "value": "B",
+     "text": "The *trace* of the execution."
+    },
+    {
+     "value": "C",
+     "text": "The system prompt."
+    },
+    {
+     "value": "D",
+     "text": "The tool’s documentation."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "How do you prove that an evaluation suite really detects failures?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "By running it many times and seeing that it always passes."
+    },
+    {
+     "value": "B",
+     "text": "By including a case that is expected to fail and confirming that it does."
+    },
+    {
+     "value": "C",
+     "text": "By increasing the number of cases to one hundred."
+    },
+    {
+     "value": "D",
+     "text": "By comparing it with another team’s suite."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "Why should half of the cases in a good suite be bad input?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Because bad inputs are easier to write."
+    },
+    {
+     "value": "B",
+     "text": "Because the most dangerous failure mode is precisely on malformed or malicious input."
+    },
+    {
+     "value": "C",
+     "text": "Because the API charges less for them."
+    },
+    {
+     "value": "D",
+     "text": "Because models only fail on bad input."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "What is the recommended size for the initial evaluation set?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "From 10 to 30 representative cases."
+    },
+    {
+     "value": "B",
+     "text": "At least 500 cases."
+    },
+    {
+     "value": "C",
+     "text": "Just 1 case, the most important one."
+    },
+    {
+     "value": "D",
+     "text": "There is no limit; the more, the better."
+    }
+   ]
+  }
+ ]
+}

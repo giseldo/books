@@ -1,0 +1,847 @@
+{
+ "courseKey": "construindo-chatbots",
+ "moduleKey": "chapter-05",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Por que é importante considerar a ética no desenvolvimento de chatbots?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Para garantir que o chatbot opere de forma eficiente em todos os idiomas."
+    },
+    {
+     "value": "B",
+     "text": "Para evitar que o chatbot cause danos sociais, respeitando a privacidade e evitando vieses."
+    },
+    {
+     "value": "C",
+     "text": "Para aumentar a taxa de resposta do chatbot."
+    },
+    {
+     "value": "D",
+     "text": "Para garantir que o chatbot possa operar em ambientes sem conexão com a internet."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Qual é uma prática recomendada para proteger a privacidade dos usuários ao interagir com um chatbot?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Coletar todos os dados possíveis do usuário, independentemente de seu consentimento."
+    },
+    {
+     "value": "B",
+     "text": "Implementar criptografia de ponta a ponta e obter consentimento explícito antes de coletar informações pessoais."
+    },
+    {
+     "value": "C",
+     "text": "Evitar qualquer tipo de monitoramento de interações do usuário."
+    },
+    {
+     "value": "D",
+     "text": "Limitar o uso do chatbot a conversas triviais para evitar questões de privacidade."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Como o viés algorítmico pode afetar a interação de um chatbot com os usuários?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "O viés pode levar a respostas imprecisas, discriminatórias ou injustas, prejudicando a experiência do usuário."
+    },
+    {
+     "value": "B",
+     "text": "O viés melhora a capacidade do chatbot de aprender rapidamente."
+    },
+    {
+     "value": "C",
+     "text": "O viés reduz o tempo de resposta do chatbot, tornando-o mais eficiente."
+    },
+    {
+     "value": "D",
+     "text": "O viés ajuda a personalizar as respostas do chatbot para cada usuário."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "4",
+   "prompt": "Qual das seguintes práticas pode ajudar a mitigar o viés em modelos de chatbot?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Treinar o modelo exclusivamente com dados provenientes de uma única fonte."
+    },
+    {
+     "value": "B",
+     "text": "Diversificar os dados de treinamento e realizar auditorias regulares para identificar e corrigir vieses."
+    },
+    {
+     "value": "C",
+     "text": "Aumentar o tamanho do modelo para incluir mais parâmetros."
+    },
+    {
+     "value": "D",
+     "text": "Manter o modelo desconectado de qualquer base de dados externa."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "Por que é essencial garantir a transparência e a explicabilidade em chatbots avançados?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Para permitir que os desenvolvedores controlem todas as interações do chatbot manualmente."
+    },
+    {
+     "value": "B",
+     "text": "Para que os usuários compreendam como o chatbot toma decisões, aumentando a confiança e a aceitação."
+    },
+    {
+     "value": "C",
+     "text": "Para reduzir o custo de desenvolvimento do chatbot."
+    },
+    {
+     "value": "D",
+     "text": "Para eliminar a necessidade de manutenção contínua do chatbot."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "6",
+   "prompt": "Qual é o principal objetivo de analisar casos de estudo em chatbots avançados?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Demonstrar como as técnicas teóricas discutidas podem ser aplicadas na prática para resolver problemas reais."
+    },
+    {
+     "value": "B",
+     "text": "Descrever os processos de instalação de chatbots em dispositivos móveis."
+    },
+    {
+     "value": "C",
+     "text": "Explicar como criar um chatbot sem conhecimento técnico prévio."
+    },
+    {
+     "value": "D",
+     "text": "Comparar o desempenho de diferentes assistentes virtuais."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "7",
+   "prompt": "Em um caso de estudo, qual foi a principal vantagem observada ao integrar um chatbot em uma plataforma de e-learning para o aprendizado de idiomas?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Redução dos custos operacionais da plataforma."
+    },
+    {
+     "value": "B",
+     "text": "elhoria na fluência e confiança dos alunos ao praticar conversação em tempo real com correções imediatas."
+    },
+    {
+     "value": "C",
+     "text": "Substituição completa dos professores humanos por chatbots."
+    },
+    {
+     "value": "D",
+     "text": "Aumento do tempo de carga das páginas da plataforma."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "8",
+   "prompt": "Qual foi um dos desafios enfrentados ao implementar um chatbot de suporte ao cliente para uma empresa de telecomunicações?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Manter o contexto em longas conversas para fornecer respostas coerentes."
+    },
+    {
+     "value": "B",
+     "text": "Reduzir o tempo de resposta para menos de 1 milissegundo."
+    },
+    {
+     "value": "C",
+     "text": "Treinar o chatbot para realizar diagnósticos médicos."
+    },
+    {
+     "value": "D",
+     "text": "Implementar o chatbot em dispositivos sem conexão à internet."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "9",
+   "prompt": "Por que a empatia é uma característica importante em chatbots voltados para a saúde mental, conforme discutido em um dos casos de estudo?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque ela substitui completamente a necessidade de intervenção humana."
+    },
+    {
+     "value": "B",
+     "text": "Porque ela ajuda a criar uma conexão mais forte com os usuários, oferecendo suporte emocional adequado."
+    },
+    {
+     "value": "C",
+     "text": "Porque ela permite que o chatbot responda mais rapidamente às consultas dos usuários."
+    },
+    {
+     "value": "D",
+     "text": "Porque ela elimina a necessidade de coleta de dados dos usuários."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "10",
+   "prompt": "Qual foi uma das lições aprendidas ao implementar chatbots avançados em diferentes indústrias, conforme os casos de estudo discutidos?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A importância de personalizar o chatbot para o contexto específico da aplicação, garantindo relevância e eficácia."
+    },
+    {
+     "value": "B",
+     "text": "A necessidade de substituir completamente os sistemas de suporte tradicionais por chatbots."
+    },
+    {
+     "value": "C",
+     "text": "A impossibilidade de usar chatbots em plataformas online devido à falta de tecnologia."
+    },
+    {
+     "value": "D",
+     "text": "A dificuldade de integrar chatbots em plataformas de redes sociais."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "11",
+   "prompt": "Por que é importante realizar a manutenção contínua de um chatbot em produção?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Para garantir que o chatbot permaneça atualizado, relevante e capaz de lidar com mudanças no ambiente ou nas necessidades dos usuários."
+    },
+    {
+     "value": "B",
+     "text": "Para reduzir o número de interações que o chatbot pode realizar por dia."
+    },
+    {
+     "value": "C",
+     "text": "Para garantir que o chatbot funcione apenas em horários comerciais."
+    },
+    {
+     "value": "D",
+     "text": "Para desativar temporariamente o chatbot e evitar o desgaste de hardware."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "12",
+   "prompt": "Qual das seguintes métricas é essencial para monitorar o desempenho de um chatbot em produção?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Taxa de compressão de dados."
+    },
+    {
+     "value": "B",
+     "text": "Tempo de resposta do chatbot."
+    },
+    {
+     "value": "C",
+     "text": "Tamanho do código-fonte do chatbot."
+    },
+    {
+     "value": "D",
+     "text": "Número de desenvolvedores envolvidos no projeto."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "13",
+   "prompt": "Como o feedback dos usuários pode ser utilizado para melhorar um chatbot?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Ignorando o feedback dos usuários para manter a consistência das respostas."
+    },
+    {
+     "value": "B",
+     "text": "Ajustando as respostas do chatbot e atualizando o modelo com base nas sugestões e críticas dos usuários."
+    },
+    {
+     "value": "C",
+     "text": "Reduzindo o tempo de atividade do chatbot para evitar problemas relatados."
+    },
+    {
+     "value": "D",
+     "text": "Mantendo as respostas do chatbot sem alterações, independentemente do feedback."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "14",
+   "prompt": "Qual das seguintes práticas ajuda a prevenir a deterioração do desempenho de um chatbot ao longo do tempo?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Realizar avaliações regulares do modelo e implementar monitoramento de drift para detectar quando o desempenho começa a decair."
+    },
+    {
+     "value": "B",
+     "text": "Aumentar a complexidade do modelo constantemente sem revisões periódicas."
+    },
+    {
+     "value": "C",
+     "text": "Desativar o chatbot durante horários de pico para evitar sobrecarga."
+    },
+    {
+     "value": "D",
+     "text": "Evitar atualizações para manter a estabilidade do sistema."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "15",
+   "prompt": "Qual das seguintes abordagens é crucial para garantir a segurança contínua dos chatbots em produção?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Aplicar patches de segurança regularmente e garantir a conformidade com regulamentos de proteção de dados."
+    },
+    {
+     "value": "B",
+     "text": "Reduzir o uso de autenticação para facilitar o acesso dos usuários."
+    },
+    {
+     "value": "C",
+     "text": "Manter o código do chatbot desatualizado para evitar incompatibilidades."
+    },
+    {
+     "value": "D",
+     "text": "Evitar o uso de criptografia para melhorar o desempenho."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "16",
+   "prompt": "Por que é importante considerar as implicações éticas ao desenvolver chatbots?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Para garantir que o chatbot funcione corretamente em diferentes dispositivos."
+    },
+    {
+     "value": "B",
+     "text": "Para evitar consequências negativas, como viés, discriminação e invasão de privacidade."
+    },
+    {
+     "value": "C",
+     "text": "Para reduzir o custo de desenvolvimento do chatbot."
+    },
+    {
+     "value": "D",
+     "text": "Para garantir que o chatbot responda mais rapidamente às consultas dos usuários."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "17",
+   "prompt": "Qual das seguintes práticas ajuda a garantir a transparência em um chatbot?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Manter o código do chatbot fechado e inacessível ao público."
+    },
+    {
+     "value": "B",
+     "text": "Fornecer explicações claras sobre como o chatbot toma decisões e responde às consultas dos usuários."
+    },
+    {
+     "value": "C",
+     "text": "Reduzir o número de interações com o usuário para evitar mal-entendidos."
+    },
+    {
+     "value": "D",
+     "text": "Implementar o chatbot apenas em plataformas limitadas."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "18",
+   "prompt": "Como o viés algorítmico pode afetar negativamente as interações com um chatbot?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "O viés algorítmico pode levar o chatbot a fornecer respostas que são injustas ou discriminatórias, afetando negativamente a experiência do usuário."
+    },
+    {
+     "value": "B",
+     "text": "O viés algorítmico ajuda a personalizar a experiência do usuário, garantindo respostas mais precisas."
+    },
+    {
+     "value": "C",
+     "text": "O viés algorítmico melhora a velocidade do chatbot em responder a perguntas."
+    },
+    {
+     "value": "D",
+     "text": "O viés algorítmico reduz a necessidade de treinamento contínuo do chatbot."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "19",
+   "prompt": "Qual das seguintes abordagens pode ajudar a mitigar o viés nos modelos de chatbot?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Usar apenas dados históricos, sem realizar atualizações nos modelos."
+    },
+    {
+     "value": "B",
+     "text": "Diversificar os dados de treinamento e implementar auditorias de viés regularmente."
+    },
+    {
+     "value": "C",
+     "text": "Reduzir a quantidade de dados usados no treinamento para evitar sobrecarga de informações."
+    },
+    {
+     "value": "D",
+     "text": "Confiar em uma única fonte de dados para garantir consistência."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "20",
+   "prompt": "Por que a proteção de dados é crucial ao desenvolver e implantar chatbots?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Para garantir que o chatbot funcione corretamente em diferentes idiomas."
+    },
+    {
+     "value": "B",
+     "text": "Para proteger a privacidade dos usuários e garantir a conformidade com regulamentações como o GDPR."
+    },
+    {
+     "value": "C",
+     "text": "Para reduzir o custo de desenvolvimento e manutenção do chatbot."
+    },
+    {
+     "value": "D",
+     "text": "Para aumentar a velocidade das respostas do chatbot."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "21",
+   "prompt": "Qual é uma das principais áreas de pesquisa futura mencionada no Capítulo 17 para o avanço dos chatbots?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A substituição completa dos assistentes virtuais por agentes humanos."
+    },
+    {
+     "value": "B",
+     "text": "O desenvolvimento de chatbots capazes de integrar multimodalidade, como texto, áudio e vídeo em interações."
+    },
+    {
+     "value": "C",
+     "text": "foco exclusivo em interações de texto simples e baseadas em regras."
+    },
+    {
+     "value": "D",
+     "text": "A eliminação de machine learning em favor de processamento de linguagem baseado em regras."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "22",
+   "prompt": "Por que a personalização avançada é uma tendência importante para o futuro dos chatbots?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque elimina a necessidade de treinamento adicional dos modelos."
+    },
+    {
+     "value": "B",
+     "text": "Porque permite que os chatbots adaptem suas respostas com base no histórico e preferências dos usuários, melhorando a experiência de interação."
+    },
+    {
+     "value": "C",
+     "text": "Porque acelera o tempo de resposta do chatbot para qualquer consulta."
+    },
+    {
+     "value": "D",
+     "text": "Porque substitui completamente os modelos de linguagem por modelos baseados em lógica."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "23",
+   "prompt": "Como os modelos de linguagem contínuos podem contribuir para a inovação no desenvolvimento de chatbots?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Permitindo que os chatbots realizem tarefas sem a necessidade de dados de entrada."
+    },
+    {
+     "value": "B",
+     "text": "Permitindo que os chatbots se adaptem em tempo real a novas informações, sem a necessidade de re-treinamento completo."
+    },
+    {
+     "value": "C",
+     "text": "Reduzindo a necessidade de machine learning em chatbots."
+    },
+    {
+     "value": "D",
+     "text": "Substituindo a compreensão de linguagem natural por regras fixas."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "24",
+   "prompt": "Por que a integração de ética na pesquisa e inovação de chatbots é essencial?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Para garantir que os chatbots sejam eficientes no uso de dados de treinamento."
+    },
+    {
+     "value": "B",
+     "text": "Para garantir que os chatbots operem de forma justa e responsável, respeitando a privacidade e evitando discriminação."
+    },
+    {
+     "value": "C",
+     "text": "Para garantir que os chatbots possam ser usados em todos os idiomas."
+    },
+    {
+     "value": "D",
+     "text": "Para melhorar a velocidade de resposta dos chatbots."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "25",
+   "prompt": "Qual é o papel da colaboração interdisciplinar no futuro dos chatbots?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Garantir que os chatbots possam operar sem a necessidade de manutenção contínua."
+    },
+    {
+     "value": "B",
+     "text": "Facilitar a integração de diferentes áreas de conhecimento, como IA, psicologia, linguística e ética, para criar chatbots mais eficazes e responsáveis."
+    },
+    {
+     "value": "C",
+     "text": "Reduzir o custo de desenvolvimento de chatbots em larga escala."
+    },
+    {
+     "value": "D",
+     "text": "Eliminar a necessidade de monitoramento e atualização de chatbots."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "26",
+   "prompt": "Qual é a principal consideração ao escolher uma plataforma de implantação para um chatbot?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "O tamanho do modelo de linguagem usado."
+    },
+    {
+     "value": "B",
+     "text": "O público-alvo e os requisitos específicos de interação do chatbot."
+    },
+    {
+     "value": "C",
+     "text": "A capacidade do chatbot de realizar tarefas em tempo real."
+    },
+    {
+     "value": "D",
+     "text": "O idioma principal em que o chatbot foi treinado."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "27",
+   "prompt": "Por que é importante realizar a otimização do modelo antes da implantação de um chatbot em produção?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Para garantir que o chatbot funcione sem a necessidade de atualizações futuras."
+    },
+    {
+     "value": "B",
+     "text": "Para reduzir o uso de recursos computacionais e melhorar o tempo de resposta em produção."
+    },
+    {
+     "value": "C",
+     "text": "Para eliminar a necessidade de monitoramento contínuo."
+    },
+    {
+     "value": "D",
+     "text": "Para permitir que o chatbot funcione apenas em um único idioma."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "28",
+   "prompt": "Qual das seguintes práticas pode ajudar a garantir a segurança de um chatbot implantado?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Desativar todos os logs de interação do usuário."
+    },
+    {
+     "value": "B",
+     "text": "Implementar criptografia de dados e controles de acesso rigorosos."
+    },
+    {
+     "value": "C",
+     "text": "Evitar o uso de autenticação para acelerar as interações."
+    },
+    {
+     "value": "D",
+     "text": "Manter o código-fonte do chatbot em plataformas abertas."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "29",
+   "prompt": "Qual é a vantagem de usar containers e orquestração na implantação de chatbots?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Permitir que o chatbot seja executado exclusivamente em dispositivos móveis."
+    },
+    {
+     "value": "B",
+     "text": "Facilitar o gerenciamento, escalabilidade e atualização do chatbot em ambientes de produção."
+    },
+    {
+     "value": "C",
+     "text": "Aumentar a complexidade do processo de implantação."
+    },
+    {
+     "value": "D",
+     "text": "arantir que o chatbot opere apenas em redes locais."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "30",
+   "prompt": "Como a integração com aplicativos de mensagens, como WhatsApp ou Slack, pode beneficiar um chatbot?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Permite que o chatbot interaja diretamente com os usuários em plataformas onde eles já estão ativos, melhorando o alcance e a conveniência."
+    },
+    {
+     "value": "B",
+     "text": "Garante que o chatbot funcione apenas em horários comerciais."
+    },
+    {
+     "value": "C",
+     "text": "Elimina a necessidade de monitoramento e manutenção do chatbot."
+    },
+    {
+     "value": "D",
+     "text": "Limita as funcionalidades do chatbot para apenas responder a perguntas básicas."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "31",
+   "prompt": "Por que é importante realizar a manutenção contínua de um chatbot em produção?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "ara garantir que o chatbot permaneça atualizado, relevante e capaz de lidar com mudanças no ambiente ou nas necessidades dos usuários."
+    },
+    {
+     "value": "B",
+     "text": "Para reduzir o número de interações que o chatbot pode realizar por dia."
+    },
+    {
+     "value": "C",
+     "text": "Para garantir que o chatbot funcione apenas em horários comerciais."
+    },
+    {
+     "value": "D",
+     "text": "Para desativar temporariamente o chatbot e evitar o desgaste de hardware."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "32",
+   "prompt": "Qual das seguintes métricas é essencial para monitorar o desempenho de um chatbot em produção?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Taxa de compressão de dados."
+    },
+    {
+     "value": "B",
+     "text": "Tempo de resposta do chatbot."
+    },
+    {
+     "value": "C",
+     "text": "Tamanho do código-fonte do chatbot."
+    },
+    {
+     "value": "D",
+     "text": "Número de desenvolvedores envolvidos no projeto."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "33",
+   "prompt": "Como o feedback dos usuários pode ser utilizado para melhorar um chatbot?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Ignorando o feedback dos usuários para manter a consistência das respostas."
+    },
+    {
+     "value": "B",
+     "text": "Ajustando as respostas do chatbot e atualizando o modelo com base nas sugestões e críticas dos usuários."
+    },
+    {
+     "value": "C",
+     "text": "Reduzindo o tempo de atividade do chatbot para evitar problemas relatados."
+    },
+    {
+     "value": "D",
+     "text": "Mantendo as respostas do chatbot sem alterações, independentemente do feedback."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "34",
+   "prompt": "Qual das seguintes práticas ajuda a prevenir a deterioração do desempenho de um chatbot ao longo do tempo?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Realizar avaliações regulares do modelo e implementar monitoramento de drift para detectar quando o desempenho começa a decair."
+    },
+    {
+     "value": "B",
+     "text": "Aumentar a complexidade do modelo constantemente sem revisões periódicas."
+    },
+    {
+     "value": "C",
+     "text": "Desativar o chatbot durante horários de pico para evitar sobrecarga."
+    },
+    {
+     "value": "D",
+     "text": "Evitar atualizações para manter a estabilidade do sistema."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "35",
+   "prompt": "Qual das seguintes abordagens é crucial para garantir a segurança contínua dos chatbots em produção?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Aplicar patches de segurança regularmente e garantir a conformidade com regulamentos de proteção de dados."
+    },
+    {
+     "value": "B",
+     "text": "Reduzir o uso de autenticação para facilitar o acesso dos usuários."
+    },
+    {
+     "value": "C",
+     "text": "Manter o código do chatbot desatualizado para evitar incompatibilidades."
+    },
+    {
+     "value": "D",
+     "text": "Evitar o uso de criptografia para melhorar o desempenho."
+    }
+   ],
+   "correct": "A"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-05",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Why does an agent’s cost grow faster than linearly with the number of steps?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Because the model charges more for later calls."
+    },
+    {
+     "value": "B",
+     "text": "Because each step resends the entire accumulated history."
+    },
+    {
+     "value": "C",
+     "text": "Because the token budget is cumulative."
+    },
+    {
+     "value": "D",
+     "text": "Because the trace grows at each step."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "What is the flaw of a compaction that stacks summaries?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "It loses important information from the beginning of the conversation."
+    },
+    {
+     "value": "B",
+     "text": "The context does not converge: the summaries grow without limit."
+    },
+    {
+     "value": "C",
+     "text": "It increases the number of tool calls."
+    },
+    {
+     "value": "D",
+     "text": "It does not work with models that do not support system messages."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "Which combination of measures makes the context converge stably?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "A sliding window only."
+    },
+    {
+     "value": "B",
+     "text": "Truncating tool outputs at the source and capping the size of the summary."
+    },
+    {
+     "value": "C",
+     "text": "Hierarchical summarization only."
+    },
+    {
+     "value": "D",
+     "text": "Increasing the model’s window."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "Which information should *not* be compacted?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "The result of the third tool call."
+    },
+    {
+     "value": "B",
+     "text": "The original goal, the constraints and the current state of the task."
+    },
+    {
+     "value": "C",
+     "text": "Tool error messages."
+    },
+    {
+     "value": "D",
+     "text": "The model’s narration text."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "What should you do when no tokenizer is available and you need to estimate?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Use 4 characters per token and present it as a measurement."
+    },
+    {
+     "value": "B",
+     "text": "Use an explicit estimate and label it as an estimate in any report."
+    },
+    {
+     "value": "C",
+     "text": "Measure nothing."
+    },
+    {
+     "value": "D",
+     "text": "Count words and multiply by a fixed factor."
+    }
+   ]
+  }
+ ]
+}

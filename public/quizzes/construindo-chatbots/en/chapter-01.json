@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-chatbots",
+ "moduleKey": "chapter-01",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What is the primary purpose of a chatbot?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "To replace human customer service staff entirely."
+    },
+    {
+     "value": "B",
+     "text": "To simulate human conversation to solve problems or provide information."
+    },
+    {
+     "value": "C",
+     "text": "To produce complex literary texts."
+    },
+    {
+     "value": "D",
+     "text": "To store large amounts of data in real time."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Which of the following is a benefit of chatbots?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "They never need updates."
+    },
+    {
+     "value": "B",
+     "text": "They can operate around the clock without human intervention."
+    },
+    {
+     "value": "C",
+     "text": "They always make better decisions than humans."
+    },
+    {
+     "value": "D",
+     "text": "They eliminate the need for technical support."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "Which technique is commonly used to prepare a user’s input for language processing?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Data mining."
+    },
+    {
+     "value": "B",
+     "text": "Tokenization."
+    },
+    {
+     "value": "C",
+     "text": "Data compression."
+    },
+    {
+     "value": "D",
+     "text": "Load balancing."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "What role do word embeddings play in chatbots?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "They represent words as numerical vectors that capture aspects of meaning."
+    },
+    {
+     "value": "B",
+     "text": "They store large amounts of conversation data."
+    },
+    {
+     "value": "C",
+     "text": "They run text-compression algorithms."
+    },
+    {
+     "value": "D",
+     "text": "They translate text between languages."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "What is a main limitation of rule-based chatbots?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "They cannot operate in real time."
+    },
+    {
+     "value": "B",
+     "text": "They need large amounts of data to work."
+    },
+    {
+     "value": "C",
+     "text": "They can handle only inputs covered by their rules."
+    },
+    {
+     "value": "D",
+     "text": "They cannot perform repetitive tasks."
+    }
+   ]
+  }
+ ]
+}

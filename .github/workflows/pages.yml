@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   build:
-    if: github.repository == 'VladGKulikov/VladGKulikov.github.io'
+    if: github.repository == 'giseldo/books'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -26,13 +26,9 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run lint
-      - run: npm run typecheck:pages
-      - run: npm run test:analytics
-      - run: npm run check:markup
-      - run: npm run check:practice-markup
-      - run: npm run check:quiz-markup
-      - run: npm run check:publication
-      - run: npm run build:pages
+      - run: npm run typecheck
+      # O conteúdo importado é versionado; o deploy não precisa de pandoc.
+      - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist-pages

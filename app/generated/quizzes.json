@@ -1,1218 +1,556 @@
 {
-  "modules": [
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-01",
-      "language": "ru",
-      "file": "modern-llms/ru/module-01.json",
-      "hash": "002983f8cf36d43bd0d8414f30eff295e812ed6207dbdf15deed41024c597eee",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "54b00a69828c0872"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-02",
-      "language": "ru",
-      "file": "modern-llms/ru/module-02.json",
-      "hash": "758b3acc379ee97401dbd3495497e4430f3a20e886b43fb5643a92ada6c6f0a5",
-      "count": 16,
-      "kinds": {
-        "single": 16
-      },
-      "revision": "e49060183304b7f3"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-03",
-      "language": "ru",
-      "file": "modern-llms/ru/module-03.json",
-      "hash": "ef4e5f92d5a1cb9df2969a9d528b4857c230aefa8771d532eff21ac62ee5c311",
-      "count": 46,
-      "kinds": {
-        "single": 46
-      },
-      "revision": "da14867978c85da2"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-04",
-      "language": "ru",
-      "file": "modern-llms/ru/module-04.json",
-      "hash": "f6df520c4e7fd5b2d22b9472a12eb615549a2b77b5e5bf34b84405b83d899073",
-      "count": 23,
-      "kinds": {
-        "single": 23
-      },
-      "revision": "45780d7b4dfa5353"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-05",
-      "language": "ru",
-      "file": "modern-llms/ru/module-05.json",
-      "hash": "b328421af3c54ffd9dce975efb74011a1cce818e3798c68279ac1e2154ea4864",
-      "count": 23,
-      "kinds": {
-        "single": 23
-      },
-      "revision": "464abd7806a24419"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-06",
-      "language": "ru",
-      "file": "modern-llms/ru/module-06.json",
-      "hash": "cd5741a817c1b7bcc0ee3d60e1540a677a734d28805d4deef1d766d4514411fd",
-      "count": 22,
-      "kinds": {
-        "single": 22
-      },
-      "revision": "d1f6d05ac26a91ee"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-07",
-      "language": "ru",
-      "file": "modern-llms/ru/module-07.json",
-      "hash": "7df07adbeadd338a26b7e851af739015d2bcdf0009eb4d327af2acbd080a452a",
-      "count": 21,
-      "kinds": {
-        "single": 21
-      },
-      "revision": "9e83a79c75dc6626"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-08",
-      "language": "ru",
-      "file": "modern-llms/ru/module-08.json",
-      "hash": "2032ab6350e662d142bde6dec50e8ff0b189edc490d90b8b9373bddea1472c8a",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "eccc7a7f093f6941"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-09",
-      "language": "ru",
-      "file": "modern-llms/ru/module-09.json",
-      "hash": "8df9d7f84098645ace18e11fb5c24d3340aec123d6e2017348c59a0573cca609",
-      "count": 18,
-      "kinds": {
-        "single": 18
-      },
-      "revision": "e6a35b76d3a9976d"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-10",
-      "language": "ru",
-      "file": "modern-llms/ru/module-10.json",
-      "hash": "75180a0b22c93d88b1cf9274545131ecb0243bd80d491cecf2199768de269349",
-      "count": 20,
-      "kinds": {
-        "single": 20
-      },
-      "revision": "08feeca547a1878c"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-11",
-      "language": "ru",
-      "file": "modern-llms/ru/module-11.json",
-      "hash": "8cad42d4e65182db59f26eed97e605669e420be7ded6e88f0c7462c24ffdaa26",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "702c4f86f93727d2"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-12",
-      "language": "ru",
-      "file": "modern-llms/ru/module-12.json",
-      "hash": "f698002d68cd4baaadb0106947674168bbf9bd3bbe156af7e2701b37b9ce4287",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "fb909f86159f9a09"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-13",
-      "language": "ru",
-      "file": "modern-llms/ru/module-13.json",
-      "hash": "1ef24cc241679323fec013c6e4d1701f14a13efb01bd7561ea19bdce54167a85",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "ae2cf640774c817c"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-14",
-      "language": "ru",
-      "file": "modern-llms/ru/module-14.json",
-      "hash": "d3f20ec6ec42098c864c109e1f448f34e948d6f31855c6313a6466d5e3e943f2",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "9b52b988cfa235bb"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-15",
-      "language": "ru",
-      "file": "modern-llms/ru/module-15.json",
-      "hash": "0198486ff75b4e4c34e33316384e28a780b543fa4986482c3113b4a00dd562da",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "fd86eeb50d678b5a"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-16",
-      "language": "ru",
-      "file": "modern-llms/ru/module-16.json",
-      "hash": "48a854f488f9bb5fdc4be9ceb9fde9105c822d263c3d380df0fcc697ee51d52b",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "f790e7ea8423d4c5"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-17",
-      "language": "ru",
-      "file": "modern-llms/ru/module-17.json",
-      "hash": "5e860cc92956bb2cde77bbbc0f58b095809478d55c2e29b83472e812f8d173a5",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "977f091673a82a2e"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-18",
-      "language": "ru",
-      "file": "modern-llms/ru/module-18.json",
-      "hash": "4ce511edfa2ae177e18685d2bc0ea2a29b6cea23a7831d39f783115765349434",
-      "count": 20,
-      "kinds": {
-        "single": 20
-      },
-      "revision": "5ad7a5507f971229"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-19",
-      "language": "ru",
-      "file": "modern-llms/ru/module-19.json",
-      "hash": "b86fa5b2d965df7fe21eb3637d8d22de50a66f0cb77042371aa5ddb31f5ef4a1",
-      "count": 20,
-      "kinds": {
-        "single": 20
-      },
-      "revision": "deb378be61d755ed"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-20",
-      "language": "ru",
-      "file": "modern-llms/ru/module-20.json",
-      "hash": "56d521513c8f01956f3bd91166be833f276999b9c3b4afccef0b35e5078383bd",
-      "count": 15,
-      "kinds": {
-        "single": 15
-      },
-      "revision": "cced8ac77bad4bc6"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-01",
-      "language": "en",
-      "file": "modern-llms/en/module-01.json",
-      "hash": "f2e57e7621a3e4a6c08048c585159b8898e1b7a2a2deae1704702e8e40653b0b",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "54b00a69828c0872"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-02",
-      "language": "en",
-      "file": "modern-llms/en/module-02.json",
-      "hash": "7653d5dbb959b8ef36c1f868b6265f6f99b44d6208959e1ad77cb6c2def4cc51",
-      "count": 16,
-      "kinds": {
-        "single": 16
-      },
-      "revision": "e49060183304b7f3"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-03",
-      "language": "en",
-      "file": "modern-llms/en/module-03.json",
-      "hash": "0bf313e87e606277ef0c5258d19da883c31c374e567b3b79830d61b1099a8595",
-      "count": 46,
-      "kinds": {
-        "single": 46
-      },
-      "revision": "da14867978c85da2"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-04",
-      "language": "en",
-      "file": "modern-llms/en/module-04.json",
-      "hash": "d2af7edab5ac0f3df15abe14f56fffd2abeb6565e92f084e6d611db415023cd2",
-      "count": 23,
-      "kinds": {
-        "single": 23
-      },
-      "revision": "45780d7b4dfa5353"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-05",
-      "language": "en",
-      "file": "modern-llms/en/module-05.json",
-      "hash": "55692a83b124082fc79ba4b26af904f926b09c1800016196600900c87c2350af",
-      "count": 23,
-      "kinds": {
-        "single": 23
-      },
-      "revision": "464abd7806a24419"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-06",
-      "language": "en",
-      "file": "modern-llms/en/module-06.json",
-      "hash": "e3c8e3796bc385c92a07b3a760e44cf98cd62e6c5e09ddb0ffb330c37b6fd326",
-      "count": 22,
-      "kinds": {
-        "single": 22
-      },
-      "revision": "d1f6d05ac26a91ee"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-07",
-      "language": "en",
-      "file": "modern-llms/en/module-07.json",
-      "hash": "2210045bb958cfe9c2730d7af5d90d849210a1cfb442a6ba633113a53f51aec0",
-      "count": 21,
-      "kinds": {
-        "single": 21
-      },
-      "revision": "9e83a79c75dc6626"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-08",
-      "language": "en",
-      "file": "modern-llms/en/module-08.json",
-      "hash": "1e8d5dae6163a7018a70978e9e1d164ab5cd589f1175f76af7fecd0dba0d9508",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "eccc7a7f093f6941"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-09",
-      "language": "en",
-      "file": "modern-llms/en/module-09.json",
-      "hash": "98e65b1edc67ae04155b119fdf437d649a039c4c1c75b06525b5b3e56cece088",
-      "count": 18,
-      "kinds": {
-        "single": 18
-      },
-      "revision": "e6a35b76d3a9976d"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-10",
-      "language": "en",
-      "file": "modern-llms/en/module-10.json",
-      "hash": "0a0a2e0550131e4d1e7cdc6b9db4366827ad27a9a7e6305abae707c02e1368d3",
-      "count": 20,
-      "kinds": {
-        "single": 20
-      },
-      "revision": "08feeca547a1878c"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-11",
-      "language": "en",
-      "file": "modern-llms/en/module-11.json",
-      "hash": "42894c2c66e45c03a8493a8e1f83708773a1c0759e01026817eda034442e87bd",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "702c4f86f93727d2"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-12",
-      "language": "en",
-      "file": "modern-llms/en/module-12.json",
-      "hash": "c1e5a4fce009b1cb73c8f8f8885e0a9c1d13f51de6e9f6e09c38d13dc97514db",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "fb909f86159f9a09"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-13",
-      "language": "en",
-      "file": "modern-llms/en/module-13.json",
-      "hash": "3b1d3cb67ac06c511e9820aeb4a5a53728a67df18c3a38b6c880d2da759b18ed",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "ae2cf640774c817c"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-14",
-      "language": "en",
-      "file": "modern-llms/en/module-14.json",
-      "hash": "d129b825416d738c1055202e0d1d797672f57c46ddd1b7a139b08e40a739df4d",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "9b52b988cfa235bb"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-15",
-      "language": "en",
-      "file": "modern-llms/en/module-15.json",
-      "hash": "86dd7a25465a2a577e4b4a026e90df0560456bc1dd5c6202a01dcb135f2a613b",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "fd86eeb50d678b5a"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-16",
-      "language": "en",
-      "file": "modern-llms/en/module-16.json",
-      "hash": "3c2ff2a8082cdfaa0705bdeabbd2c4dc59fa6393ab9d0db9b24f3b0e179ddec5",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "f790e7ea8423d4c5"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-17",
-      "language": "en",
-      "file": "modern-llms/en/module-17.json",
-      "hash": "3fecb2f4c36edb0c3c8c837d8ff0a30332dc2136ee8da7e2c89ae6f8c551f95e",
-      "count": 19,
-      "kinds": {
-        "single": 19
-      },
-      "revision": "977f091673a82a2e"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-18",
-      "language": "en",
-      "file": "modern-llms/en/module-18.json",
-      "hash": "80bafc8cc9fbb98f6d38ab0e9a06f62058d65b8dfdccf37a8a18a8d8d6fdccbe",
-      "count": 20,
-      "kinds": {
-        "single": 20
-      },
-      "revision": "5ad7a5507f971229"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-19",
-      "language": "en",
-      "file": "modern-llms/en/module-19.json",
-      "hash": "5f6ea2089a367c5806759cb5f315238d719ba9a553909f30f13b5edaee109460",
-      "count": 20,
-      "kinds": {
-        "single": 20
-      },
-      "revision": "deb378be61d755ed"
-    },
-    {
-      "courseKey": "modern-llms",
-      "moduleKey": "module-20",
-      "language": "en",
-      "file": "modern-llms/en/module-20.json",
-      "hash": "3f03b67ad5ac60c58867e278196b58a1c00c2c459b65fd88a9c59af35b14267c",
-      "count": 15,
-      "kinds": {
-        "single": 15
-      },
-      "revision": "cced8ac77bad4bc6"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-01",
-      "language": "ru",
-      "file": "rl-for-llm/ru/module-01.json",
-      "hash": "15d603a32231e03975babb025dd8e4190c5e3876999318961c8b119b819b4341",
-      "count": 10,
-      "kinds": {
-        "single": 5,
-        "multiple": 2,
-        "numeric": 2,
-        "self-check": 1
-      },
-      "revision": "7e75590107dba01c"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-02",
-      "language": "ru",
-      "file": "rl-for-llm/ru/module-02.json",
-      "hash": "5d69f687860b99b02c48f4ab18f527f3fab2eb5c9b139c3a32b79b373107c6ec",
-      "count": 12,
-      "kinds": {
-        "single": 2,
-        "numeric": 6,
-        "self-check": 4
-      },
-      "revision": "fb76352d3d799368"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-03",
-      "language": "ru",
-      "file": "rl-for-llm/ru/module-03.json",
-      "hash": "5f6a92cec8752545bdfdd36d8d83934cb4ca86562dc155e379298f62bf05dc4c",
-      "count": 12,
-      "kinds": {
-        "single": 7,
-        "numeric": 2,
-        "multiple": 1,
-        "self-check": 2
-      },
-      "revision": "e394a5cb6efb88cb"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-04",
-      "language": "ru",
-      "file": "rl-for-llm/ru/module-04.json",
-      "hash": "c4d1887cf1a0aac43ce9869384da6ef3524dd59df489cae7df68dc07268e848e",
-      "count": 12,
-      "kinds": {
-        "single": 5,
-        "self-check": 4,
-        "numeric": 2,
-        "multiple": 1
-      },
-      "revision": "06d6a5e6b347adf8"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-05",
-      "language": "ru",
-      "file": "rl-for-llm/ru/module-05.json",
-      "hash": "05e46a2fbab9e8632b9520a7f7d3514cca8f745b7f6e963a84fb370d77a8afab",
-      "count": 12,
-      "kinds": {
-        "numeric": 2,
-        "self-check": 7,
-        "single": 2,
-        "matching": 1
-      },
-      "revision": "872381c49bc0d6fa"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-06",
-      "language": "ru",
-      "file": "rl-for-llm/ru/module-06.json",
-      "hash": "4b277b73b959d528c0910ba9b440572a43fd39ab708e3867b3d2fbbf96fb11d6",
-      "count": 12,
-      "kinds": {
-        "self-check": 10,
-        "numeric": 2
-      },
-      "revision": "4280acd3ba8333b7"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-07",
-      "language": "ru",
-      "file": "rl-for-llm/ru/module-07.json",
-      "hash": "5340021c975bd37a5aef2f95138faeaf7a676bbd2d8309a0dc83b50d40a8856c",
-      "count": 12,
-      "kinds": {
-        "self-check": 12
-      },
-      "revision": "59d99b81f46803d6"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-08",
-      "language": "ru",
-      "file": "rl-for-llm/ru/module-08.json",
-      "hash": "aab31e56bb2bc4c86ab9906b9d3287518fc821afeb32f245d26569a522948059",
-      "count": 9,
-      "kinds": {
-        "self-check": 9
-      },
-      "revision": "2d243f8dd4303f21"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-09",
-      "language": "ru",
-      "file": "rl-for-llm/ru/module-09.json",
-      "hash": "b4b4116faf76f66e9e860d4f9808ea9d94e7fe50f7523c111f05aeeea2138339",
-      "count": 12,
-      "kinds": {
-        "single": 2,
-        "numeric": 4,
-        "self-check": 6
-      },
-      "revision": "3e41fae1c2065029"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-10",
-      "language": "ru",
-      "file": "rl-for-llm/ru/module-10.json",
-      "hash": "a3eefc33bafac9935196f47103b45453bc8ab8e47e799c30fdb03b54e6372880",
-      "count": 12,
-      "kinds": {
-        "self-check": 8,
-        "numeric": 4
-      },
-      "revision": "83c5d0a032b39d5a"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-11",
-      "language": "ru",
-      "file": "rl-for-llm/ru/module-11.json",
-      "hash": "ad01648c637dfe9be2e689dc0994d72be85e38c7fa1bf7ba4d9c5a0912c376e7",
-      "count": 12,
-      "kinds": {
-        "self-check": 8,
-        "numeric": 4
-      },
-      "revision": "2c7719c5bf5915f7"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-12",
-      "language": "ru",
-      "file": "rl-for-llm/ru/module-12.json",
-      "hash": "259030ef9849c0e76f59dba53e05301184b0d1fecca5bb7eaf7a52585b6429ad",
-      "count": 12,
-      "kinds": {
-        "single": 1,
-        "numeric": 8,
-        "matching": 1,
-        "self-check": 2
-      },
-      "revision": "c57ba9f3195abc5c"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-13",
-      "language": "ru",
-      "file": "rl-for-llm/ru/module-13.json",
-      "hash": "a5a6c6080dcc8d9eb62e50b092d405e4ea4a43960a9a3544e6f77ee906658248",
-      "count": 12,
-      "kinds": {
-        "self-check": 12
-      },
-      "revision": "59d99b81f46803d6"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-01",
-      "language": "en",
-      "file": "rl-for-llm/en/module-01.json",
-      "hash": "7cc4712315786a5a9b0b02494739adf8bb064854ab23d52952770b525de5e382",
-      "count": 10,
-      "kinds": {
-        "single": 5,
-        "multiple": 2,
-        "numeric": 2,
-        "self-check": 1
-      },
-      "revision": "7e75590107dba01c"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-02",
-      "language": "en",
-      "file": "rl-for-llm/en/module-02.json",
-      "hash": "13d7db949d53b7afdef7b56fb6e7c9af80ae188938537185096f4a0fe315b292",
-      "count": 12,
-      "kinds": {
-        "single": 2,
-        "numeric": 6,
-        "self-check": 4
-      },
-      "revision": "fb76352d3d799368"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-03",
-      "language": "en",
-      "file": "rl-for-llm/en/module-03.json",
-      "hash": "ea4a56a683caf35069935b9549730cfe77d2669cbabf78b8ad58547af5d96c02",
-      "count": 12,
-      "kinds": {
-        "single": 7,
-        "numeric": 2,
-        "multiple": 1,
-        "self-check": 2
-      },
-      "revision": "e394a5cb6efb88cb"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-04",
-      "language": "en",
-      "file": "rl-for-llm/en/module-04.json",
-      "hash": "915afebf64ad3098588a70be3937d5ec1c4b460b3756917d5d1f312bf93ec368",
-      "count": 12,
-      "kinds": {
-        "single": 5,
-        "self-check": 4,
-        "numeric": 2,
-        "multiple": 1
-      },
-      "revision": "06d6a5e6b347adf8"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-05",
-      "language": "en",
-      "file": "rl-for-llm/en/module-05.json",
-      "hash": "12eac127f29cc50bffbcc8f007a191d8b077cbcbee90cadd7fdb3a5791a65d5d",
-      "count": 12,
-      "kinds": {
-        "numeric": 2,
-        "self-check": 7,
-        "single": 2,
-        "matching": 1
-      },
-      "revision": "872381c49bc0d6fa"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-06",
-      "language": "en",
-      "file": "rl-for-llm/en/module-06.json",
-      "hash": "0ee54e046bdd4627de237c4e13e8c6861f05e573c07bf1ffe959b257ed998847",
-      "count": 12,
-      "kinds": {
-        "self-check": 10,
-        "numeric": 2
-      },
-      "revision": "4280acd3ba8333b7"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-07",
-      "language": "en",
-      "file": "rl-for-llm/en/module-07.json",
-      "hash": "a13fe1377d09cdf475ce4db2df0b23f78afa5f2455603682020591e78487f2e5",
-      "count": 12,
-      "kinds": {
-        "self-check": 12
-      },
-      "revision": "59d99b81f46803d6"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-08",
-      "language": "en",
-      "file": "rl-for-llm/en/module-08.json",
-      "hash": "ba25f585db9c9680dee6f018a4eaadba5e005ca9eaf33f2e45829f3462cc4f17",
-      "count": 9,
-      "kinds": {
-        "self-check": 9
-      },
-      "revision": "2d243f8dd4303f21"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-09",
-      "language": "en",
-      "file": "rl-for-llm/en/module-09.json",
-      "hash": "a9d10de564b4a283798b66b03ea2d476be0a786cf41525d6554e07617b94ae35",
-      "count": 12,
-      "kinds": {
-        "single": 2,
-        "numeric": 4,
-        "self-check": 6
-      },
-      "revision": "3e41fae1c2065029"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-10",
-      "language": "en",
-      "file": "rl-for-llm/en/module-10.json",
-      "hash": "419b988c8842fe7fe3153a7001592025f7c73a938523286befd147d60e2e258e",
-      "count": 12,
-      "kinds": {
-        "self-check": 8,
-        "numeric": 4
-      },
-      "revision": "83c5d0a032b39d5a"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-11",
-      "language": "en",
-      "file": "rl-for-llm/en/module-11.json",
-      "hash": "80e4bb27572a37852940bf32c1e5ff4cd37533ebdaef1bc6dc5dadcd1c497e2e",
-      "count": 12,
-      "kinds": {
-        "self-check": 8,
-        "numeric": 4
-      },
-      "revision": "2c7719c5bf5915f7"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-12",
-      "language": "en",
-      "file": "rl-for-llm/en/module-12.json",
-      "hash": "0810b49024b89515bd4d419500a9b1ed26f777015294d6f5dd5cff3303de9ffd",
-      "count": 12,
-      "kinds": {
-        "single": 1,
-        "numeric": 8,
-        "matching": 1,
-        "self-check": 2
-      },
-      "revision": "c57ba9f3195abc5c"
-    },
-    {
-      "courseKey": "rl-for-llm",
-      "moduleKey": "module-13",
-      "language": "en",
-      "file": "rl-for-llm/en/module-13.json",
-      "hash": "96318a65618af608ce030b8d8f0d0d4778eb16d605807d9236113eae029963e7",
-      "count": 12,
-      "kinds": {
-        "self-check": 12
-      },
-      "revision": "59d99b81f46803d6"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-01",
-      "language": "ru",
-      "file": "information-theory-for-ml/ru/module-01.json",
-      "hash": "f6c9de38261c0b18a3e946d321c2a9f1e848d7544ded088b570bd1d596cad5fb",
-      "count": 14,
-      "kinds": {
-        "single": 12,
-        "numeric": 2
-      },
-      "revision": "c551c330d87721fd"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-02",
-      "language": "ru",
-      "file": "information-theory-for-ml/ru/module-02.json",
-      "hash": "d80675483768840bf6f7ede73ae85074cc0f9d1fb6a7df3c06a995fb539e675a",
-      "count": 20,
-      "kinds": {
-        "single": 16,
-        "numeric": 4
-      },
-      "revision": "7985a23959d782ec"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-03",
-      "language": "ru",
-      "file": "information-theory-for-ml/ru/module-03.json",
-      "hash": "5df1dd9fbceb746354d9ddda2f4fae0ef985e1a21a7dff82dc0224a6836d3b46",
-      "count": 29,
-      "kinds": {
-        "single": 25,
-        "numeric": 4
-      },
-      "revision": "5f9c80c486e8ce66"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-04",
-      "language": "ru",
-      "file": "information-theory-for-ml/ru/module-04.json",
-      "hash": "a5c1d1b224450f4c72ccf9349752d0490b67dec3284b5a18d95500e097875b24",
-      "count": 24,
-      "kinds": {
-        "single": 20,
-        "numeric": 4
-      },
-      "revision": "b3e64f6c8ea56bcd"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-05",
-      "language": "ru",
-      "file": "information-theory-for-ml/ru/module-05.json",
-      "hash": "64efcd8862ecd05dd27be7caf6065475899810b39c0d39b767db47cde99b33c8",
-      "count": 24,
-      "kinds": {
-        "single": 20,
-        "numeric": 4
-      },
-      "revision": "8322d9d61519aa14"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-06",
-      "language": "ru",
-      "file": "information-theory-for-ml/ru/module-06.json",
-      "hash": "3cb26fb4ad38966a7a153d32167b99b6cf517b5aca1a2a5efa0b0bd0e4b24607",
-      "count": 29,
-      "kinds": {
-        "single": 25,
-        "numeric": 4
-      },
-      "revision": "e1cae7bf6199e684"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-07",
-      "language": "ru",
-      "file": "information-theory-for-ml/ru/module-07.json",
-      "hash": "6f17dab633c1f83dc6a1d3a8d3c4163f78fdff69932ad550594ee7811c69767e",
-      "count": 29,
-      "kinds": {
-        "single": 25,
-        "numeric": 4
-      },
-      "revision": "54c471be1c4136ae"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-08",
-      "language": "ru",
-      "file": "information-theory-for-ml/ru/module-08.json",
-      "hash": "5760989ab2934c06fcac0f6d6e04e3bca4b286242d5d9fdb60082d2d4fdb4451",
-      "count": 29,
-      "kinds": {
-        "single": 25,
-        "numeric": 4
-      },
-      "revision": "464b5d0581b15657"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-09",
-      "language": "ru",
-      "file": "information-theory-for-ml/ru/module-09.json",
-      "hash": "14865d10196ae98a9be45b2ac944f9492adfa94e84f2d94f486b734a6ce733d1",
-      "count": 29,
-      "kinds": {
-        "single": 25,
-        "numeric": 4
-      },
-      "revision": "7535890b8f53f346"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-10",
-      "language": "ru",
-      "file": "information-theory-for-ml/ru/module-10.json",
-      "hash": "eaf87493c541adbace7851bcce3a007364673b8e4ed1a69eb6e6379c4c21f669",
-      "count": 25,
-      "kinds": {
-        "single": 25
-      },
-      "revision": "a197e736e46158c8"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-11",
-      "language": "ru",
-      "file": "information-theory-for-ml/ru/module-11.json",
-      "hash": "2d3da97a2c6df6239395ff1728117f0ad691ae40315585adb7ab499d27700b55",
-      "count": 25,
-      "kinds": {
-        "single": 25
-      },
-      "revision": "f0efd37922dd4af8"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-12",
-      "language": "ru",
-      "file": "information-theory-for-ml/ru/module-12.json",
-      "hash": "bd28290f3bcbd11b7b9a2bc1f8521447654d4f69014bd4ab1df286056c3276f9",
-      "count": 25,
-      "kinds": {
-        "single": 25
-      },
-      "revision": "038ec0f0aaf6456c"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-13",
-      "language": "ru",
-      "file": "information-theory-for-ml/ru/module-13.json",
-      "hash": "4780b0a4ee82de358419ed6b78fae20193361889690317e65b152e8f78baacb7",
-      "count": 25,
-      "kinds": {
-        "single": 25
-      },
-      "revision": "53d09b3bf2b681ca"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-14",
-      "language": "ru",
-      "file": "information-theory-for-ml/ru/module-14.json",
-      "hash": "3ecad705bc325eccbcfed15734f3a89e2417996bc5fb1d7efbc477528ca57d8f",
-      "count": 25,
-      "kinds": {
-        "single": 25
-      },
-      "revision": "378377b659f10bcd"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-15",
-      "language": "ru",
-      "file": "information-theory-for-ml/ru/module-15.json",
-      "hash": "50484f7de2bf059624a9b501561e124c31443d1891b531d1fa5bb6ac7c6813a7",
-      "count": 25,
-      "kinds": {
-        "single": 25
-      },
-      "revision": "a2dfa317cd35ac56"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-01",
-      "language": "en",
-      "file": "information-theory-for-ml/en/module-01.json",
-      "hash": "70bd74efeec5c80d0c11c98510c6f21f65943f9dd58541aab10d242f5ff04ec1",
-      "count": 14,
-      "kinds": {
-        "single": 12,
-        "numeric": 2
-      },
-      "revision": "c551c330d87721fd"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-02",
-      "language": "en",
-      "file": "information-theory-for-ml/en/module-02.json",
-      "hash": "7234ad0ad12881ba382616a1b29605a701d0d3047d3135e28db218b8c9acab6b",
-      "count": 20,
-      "kinds": {
-        "single": 16,
-        "numeric": 4
-      },
-      "revision": "7985a23959d782ec"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-03",
-      "language": "en",
-      "file": "information-theory-for-ml/en/module-03.json",
-      "hash": "6a8fef3fa194e7206069986f98bda35785883f89740abbc4e4a6e5fc9b060609",
-      "count": 29,
-      "kinds": {
-        "single": 25,
-        "numeric": 4
-      },
-      "revision": "5f9c80c486e8ce66"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-04",
-      "language": "en",
-      "file": "information-theory-for-ml/en/module-04.json",
-      "hash": "3ba33977b9b26f0e21ee42bc28dca95ecb2b153fa909963f2f603f7d90510adc",
-      "count": 24,
-      "kinds": {
-        "single": 20,
-        "numeric": 4
-      },
-      "revision": "b3e64f6c8ea56bcd"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-05",
-      "language": "en",
-      "file": "information-theory-for-ml/en/module-05.json",
-      "hash": "c590d9d9d6701d27e6813602a3b7118edc9bc524d47b8a55e2ca4c64e3aaea2e",
-      "count": 24,
-      "kinds": {
-        "single": 20,
-        "numeric": 4
-      },
-      "revision": "8322d9d61519aa14"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-06",
-      "language": "en",
-      "file": "information-theory-for-ml/en/module-06.json",
-      "hash": "4c17e54f039d55f61e239aa97f50c2529cffd3a57952864d800b8d3259b4e7aa",
-      "count": 29,
-      "kinds": {
-        "single": 25,
-        "numeric": 4
-      },
-      "revision": "e1cae7bf6199e684"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-07",
-      "language": "en",
-      "file": "information-theory-for-ml/en/module-07.json",
-      "hash": "b9132da0a22197fa64bbd9d173cdc86b2404e75f3641bfd175cefb433f8ed528",
-      "count": 29,
-      "kinds": {
-        "single": 25,
-        "numeric": 4
-      },
-      "revision": "54c471be1c4136ae"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-08",
-      "language": "en",
-      "file": "information-theory-for-ml/en/module-08.json",
-      "hash": "29d8855c45e0d3ccd9319d1c2ab5e280729d2c57b8712bc5e8cc143e21010034",
-      "count": 29,
-      "kinds": {
-        "single": 25,
-        "numeric": 4
-      },
-      "revision": "464b5d0581b15657"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-09",
-      "language": "en",
-      "file": "information-theory-for-ml/en/module-09.json",
-      "hash": "f9fabd78052b19fa68886be3d3b09569fb2b26caee71193f9242add6b61bd346",
-      "count": 29,
-      "kinds": {
-        "single": 25,
-        "numeric": 4
-      },
-      "revision": "7535890b8f53f346"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-10",
-      "language": "en",
-      "file": "information-theory-for-ml/en/module-10.json",
-      "hash": "3507e956357806fe9e15c43d9c3d2f7e0c92ec883ff9af684c5951bde8623fde",
-      "count": 25,
-      "kinds": {
-        "single": 25
-      },
-      "revision": "a197e736e46158c8"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-11",
-      "language": "en",
-      "file": "information-theory-for-ml/en/module-11.json",
-      "hash": "f17f93fa5831c5156d2e936dd54cebc8be3e1409552edd228b32bfe51b269e7c",
-      "count": 25,
-      "kinds": {
-        "single": 25
-      },
-      "revision": "f0efd37922dd4af8"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-12",
-      "language": "en",
-      "file": "information-theory-for-ml/en/module-12.json",
-      "hash": "5cb86cf8cdcef607528ffad593574c10f662b1b2ffafec44d2104e44bcfad599",
-      "count": 25,
-      "kinds": {
-        "single": 25
-      },
-      "revision": "038ec0f0aaf6456c"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-13",
-      "language": "en",
-      "file": "information-theory-for-ml/en/module-13.json",
-      "hash": "db2cee0155db7484f5f02ba755a42db41c6fe04b0f1e426bd21b086a62a5fdcb",
-      "count": 25,
-      "kinds": {
-        "single": 25
-      },
-      "revision": "53d09b3bf2b681ca"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-14",
-      "language": "en",
-      "file": "information-theory-for-ml/en/module-14.json",
-      "hash": "cb5c28880bb04382d3d27910a923ab91579f09b0981597afef7f6af8bb8e87cf",
-      "count": 25,
-      "kinds": {
-        "single": 25
-      },
-      "revision": "378377b659f10bcd"
-    },
-    {
-      "courseKey": "information-theory-for-ml",
-      "moduleKey": "module-15",
-      "language": "en",
-      "file": "information-theory-for-ml/en/module-15.json",
-      "hash": "5cb83ab9a1872e0e75291ebaf36e3c526be5f124f49c2a20be2f67f686dd60d7",
-      "count": 25,
-      "kinds": {
-        "single": 25
-      },
-      "revision": "a2dfa317cd35ac56"
-    }
-  ]
+ "modules": [
+  {
+   "courseKey": "construindo-chatbots",
+   "moduleKey": "chapter-01",
+   "language": "pt",
+   "file": "construindo-chatbots/pt/chapter-01.json",
+   "count": 5,
+   "hash": "602e73ad489277adae2658acc77352ee28717899842ea90223a6172a1bf1dc43",
+   "revision": "f8ffe67763e1",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-chatbots",
+   "moduleKey": "chapter-02",
+   "language": "pt",
+   "file": "construindo-chatbots/pt/chapter-02.json",
+   "count": 10,
+   "hash": "ff2877744b98d6b07fac1629c07da43988c824b6ee1b09b1d722598987d94288",
+   "revision": "88bb79e3424f",
+   "unscored": [],
+   "open": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "courseKey": "construindo-chatbots",
+   "moduleKey": "chapter-03",
+   "language": "pt",
+   "file": "construindo-chatbots/pt/chapter-03.json",
+   "count": 11,
+   "hash": "db1e56bdebe8b549894925df4eb302598e2d58bec5f3308958f27ba151aa5232",
+   "revision": "1ed94e5e8379",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-chatbots",
+   "moduleKey": "chapter-04",
+   "language": "pt",
+   "file": "construindo-chatbots/pt/chapter-04.json",
+   "count": 29,
+   "hash": "9221f7b4c6accb7d265990a2dcd416f1bde78357c63e9f6895cccdcb57de3887",
+   "revision": "8f80649803d9",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-chatbots",
+   "moduleKey": "chapter-05",
+   "language": "pt",
+   "file": "construindo-chatbots/pt/chapter-05.json",
+   "count": 35,
+   "hash": "19256f088f0786e8bfde86f12a46ad642aee24b8abb24bcb324e62eb16966df6",
+   "revision": "e27720aa1961",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-chatbots",
+   "moduleKey": "chapter-01",
+   "language": "en",
+   "file": "construindo-chatbots/en/chapter-01.json",
+   "count": 5,
+   "hash": "011517f21eb199285d8ec8887edf1f30d696fa7c1baa8f15d53bd3e806eb1ec9",
+   "revision": "8436bb7675d7",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-chatbots",
+   "moduleKey": "chapter-02",
+   "language": "en",
+   "file": "construindo-chatbots/en/chapter-02.json",
+   "count": 10,
+   "hash": "ebaa761faaa4240369a485f9c90164fa95adedf208e3d836e630532ef9b8f594",
+   "revision": "6ce77668aa23",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "courseKey": "construindo-chatbots",
+   "moduleKey": "chapter-03",
+   "language": "en",
+   "file": "construindo-chatbots/en/chapter-03.json",
+   "count": 11,
+   "hash": "611c0b531a046e0db32d2e58dd13147459ac94e86045459a88595a6511a4e4a7",
+   "revision": "fc5b5811344a",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-chatbots",
+   "moduleKey": "chapter-04",
+   "language": "en",
+   "file": "construindo-chatbots/en/chapter-04.json",
+   "count": 29,
+   "hash": "f8680755a2857317d948909ea707a42635463a752382f38f5d4980929924d38c",
+   "revision": "e8025f6c6155",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-chatbots",
+   "moduleKey": "chapter-05",
+   "language": "en",
+   "file": "construindo-chatbots/en/chapter-05.json",
+   "count": 35,
+   "hash": "f84fe2eff35a7cbccda32a6bccd1f383d796819b6468c443440482ca263be718",
+   "revision": "deceb5664533",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-01",
+   "language": "pt",
+   "file": "construindo-agentes/pt/chapter-01.json",
+   "count": 5,
+   "hash": "40c7227304d36cf9bf6479cd522f5efd13338195a3d543c9ac7d2ddabc967b4a",
+   "revision": "5324195af971",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-02",
+   "language": "pt",
+   "file": "construindo-agentes/pt/chapter-02.json",
+   "count": 5,
+   "hash": "67c6276bccea01cce7a836a0ba48ff80b8815fe55dad17ecb38a27050531c1e4",
+   "revision": "c0121e56f43f",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-03",
+   "language": "pt",
+   "file": "construindo-agentes/pt/chapter-03.json",
+   "count": 5,
+   "hash": "967e11b54c30213e8a92b57e88642257e39a734c9ae3470b8cd3aa781f2bf701",
+   "revision": "765ed2d62eab",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-04",
+   "language": "pt",
+   "file": "construindo-agentes/pt/chapter-04.json",
+   "count": 5,
+   "hash": "8fa0cf75427d834073ac135803f06f2969e2a870ac59a23ca2313bb9693f008b",
+   "revision": "3c46c893a507",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-05",
+   "language": "pt",
+   "file": "construindo-agentes/pt/chapter-05.json",
+   "count": 5,
+   "hash": "c3a97d1b526721582ffe6af3fd3a28a63bd53995e3053547f9a8a7222300eeee",
+   "revision": "864dcec1106e",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-06",
+   "language": "pt",
+   "file": "construindo-agentes/pt/chapter-06.json",
+   "count": 5,
+   "hash": "9fb24f013c258757b587d431f03db48cd222841aeb6110e150b060b50b7c04da",
+   "revision": "0c0c0f7f6ba8",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-07",
+   "language": "pt",
+   "file": "construindo-agentes/pt/chapter-07.json",
+   "count": 5,
+   "hash": "8b475304a44995d5856b81dfeb4e8d85f750c2cc9a712a4dd5e0acf4f6ba5202",
+   "revision": "2670bac6170b",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-08",
+   "language": "pt",
+   "file": "construindo-agentes/pt/chapter-08.json",
+   "count": 5,
+   "hash": "91b5da2b5ac749a5b7718128ede15f8f2eea52fd27569c40c9b059defdb38eba",
+   "revision": "3597652f4122",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-09",
+   "language": "pt",
+   "file": "construindo-agentes/pt/chapter-09.json",
+   "count": 5,
+   "hash": "d645357aa5e75c164a12129ac1645b43673851527ff56c6cf44addeee77b762f",
+   "revision": "2d3795ca5fbe",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-10",
+   "language": "pt",
+   "file": "construindo-agentes/pt/chapter-10.json",
+   "count": 5,
+   "hash": "f4f6849e04064f7f3861f4f637f705cc16bf13efeac3103be04582fec34fb4d2",
+   "revision": "8a192493ff06",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-11",
+   "language": "pt",
+   "file": "construindo-agentes/pt/chapter-11.json",
+   "count": 5,
+   "hash": "705eb54d0222f4d16d622c08e147e37a5b98385fa3835d626ff4cfb101453ec4",
+   "revision": "4787b0385492",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-12",
+   "language": "pt",
+   "file": "construindo-agentes/pt/chapter-12.json",
+   "count": 4,
+   "hash": "f57c40d2efb98fb1021cd17c74fe6724f48236031c6fee2bccec6514bf104562",
+   "revision": "d80069b36be2",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-01",
+   "language": "en",
+   "file": "construindo-agentes/en/chapter-01.json",
+   "count": 5,
+   "hash": "bea9369fce18b6221988af1efec6bf1876efc0b8fb2c1903828327621a7786f5",
+   "revision": "26e6f9264439",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-02",
+   "language": "en",
+   "file": "construindo-agentes/en/chapter-02.json",
+   "count": 5,
+   "hash": "38b649340ab523c1299adf4132d4121f4d69a5200e8c26e2e2234e9f7400ddb3",
+   "revision": "16908a13ebc9",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-03",
+   "language": "en",
+   "file": "construindo-agentes/en/chapter-03.json",
+   "count": 5,
+   "hash": "978a1ba16eb02fa820da9b4eff099f55193bb1d23152b17a03480db67349315f",
+   "revision": "6ec7013434c5",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-04",
+   "language": "en",
+   "file": "construindo-agentes/en/chapter-04.json",
+   "count": 5,
+   "hash": "b67f953047b1115dc4f79a631d0e5df1c29b20d4ad944f714d5fa091a9ac8961",
+   "revision": "f7ac89c3b9b2",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-05",
+   "language": "en",
+   "file": "construindo-agentes/en/chapter-05.json",
+   "count": 5,
+   "hash": "8ab4a9680173c89cef12444413cf4a0918f948a5b6e6b0c43d614305ff40c702",
+   "revision": "c5c1af2c07db",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-06",
+   "language": "en",
+   "file": "construindo-agentes/en/chapter-06.json",
+   "count": 5,
+   "hash": "59e6c980c0a54ec6734b726bfae5e65aca57f25d0ae6c626266e11f9d7d3df32",
+   "revision": "6be61a088639",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-07",
+   "language": "en",
+   "file": "construindo-agentes/en/chapter-07.json",
+   "count": 5,
+   "hash": "17c72426554bdc3e6bd5de34e4f60e7b2f28f1df0be805b85a398c6e126c24c7",
+   "revision": "161039e4c4c5",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-08",
+   "language": "en",
+   "file": "construindo-agentes/en/chapter-08.json",
+   "count": 5,
+   "hash": "5880c49d20bc3d0994829ba7efa0e0e49554cd665016a0e896515bed6342bfdf",
+   "revision": "aac7d1dd3a98",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-09",
+   "language": "en",
+   "file": "construindo-agentes/en/chapter-09.json",
+   "count": 5,
+   "hash": "ff4d1aa608c8638d9457cf617ffd3440c1c6ca525b00027338a6aef3be392992",
+   "revision": "a4313ecc0687",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-10",
+   "language": "en",
+   "file": "construindo-agentes/en/chapter-10.json",
+   "count": 5,
+   "hash": "46befc65d47805b7551451188a098933d1eebcf6eba9a946edeedb833ed8af0a",
+   "revision": "1420982cf7d7",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-11",
+   "language": "en",
+   "file": "construindo-agentes/en/chapter-11.json",
+   "count": 5,
+   "hash": "3668515172e208c7cfc44951de412298faa92a511964c14425d0ad5fa246b64a",
+   "revision": "f078f5c1cb5e",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "open": []
+  },
+  {
+   "courseKey": "construindo-agentes",
+   "moduleKey": "chapter-12",
+   "language": "en",
+   "file": "construindo-agentes/en/chapter-12.json",
+   "count": 4,
+   "hash": "b295688cc254aab9d137e908e3438403654b7d0f0f073ca2c41b71e8161eae13",
+   "revision": "97a787b6b4e1",
+   "unscored": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "open": []
+  }
+ ]
 }

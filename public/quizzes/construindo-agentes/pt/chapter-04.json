@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-04",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Por que o prompt de sistema não pode ser tratado como fronteira de segurança?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque modelos grandes não leem o prompt de sistema."
+    },
+    {
+     "value": "B",
+     "text": "Porque o modelo pode ser convencido a ignorá-lo por conteúdo que entra no contexto."
+    },
+    {
+     "value": "C",
+     "text": "Porque o prompt de sistema é enviado em texto claro na rede."
+    },
+    {
+     "value": "D",
+     "text": "Porque o custo do prompt de sistema é alto demais."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Uma lista de negação (denylist) é preferível a uma lista de permissão (allowlist) quando:",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "O sistema é de produção com dados sensíveis."
+    },
+    {
+     "value": "B",
+     "text": "Nunca — a allowlist é sempre preferível em produção, porque listas de negação vazam."
+    },
+    {
+     "value": "C",
+     "text": "A ferramenta não tem acesso a rede."
+    },
+    {
+     "value": "D",
+     "text": "O modelo é pequeno e obedece melhor."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "Qual é a vantagem de nomear a razão de parada (`stop_reason`)?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Permite que o modelo escolha como parar."
+    },
+    {
+     "value": "B",
+     "text": "Torna o comportamento depurável e o limite auditável."
+    },
+    {
+     "value": "C",
+     "text": "Reduz o custo em tokens."
+    },
+    {
+     "value": "D",
+     "text": "Evita que a ferramenta seja chamada duas vezes."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "Um agente repete a mesma chamada de ferramenta três vezes, recebendo o mesmo erro de bug interno. Qual é a melhor contramedida?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Aumentar o orçamento de passos."
+    },
+    {
+     "value": "B",
+     "text": "Trocar o modelo por um maior."
+    },
+    {
+     "value": "C",
+     "text": "Contar tentativas idênticas no harness e devolver um erro explícito dizendo para não repetir."
+    },
+    {
+     "value": "D",
+     "text": "Remover o rastreamento para reduzir a latência."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "Por que o rastreamento deve ser append-only e em JSON Lines?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque é o formato exigido pela API do modelo."
+    },
+    {
+     "value": "B",
+     "text": "Porque não corrompe se o processo morrer no meio e é fácil de filtrar e analisar depois."
+    },
+    {
+     "value": "C",
+     "text": "Porque ocupa menos espaço em disco que um banco de dados."
+    },
+    {
+     "value": "D",
+     "text": "Porque permite que o modelo leia o próprio rastreamento."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-03",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual é a função principal do esquema de uma ferramenta?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Documentar a implementação para a equipe."
+    },
+    {
+     "value": "B",
+     "text": "Permitir que o modelo decida se chama a ferramenta e como preencher os argumentos."
+    },
+    {
+     "value": "C",
+     "text": "Validar a saída da ferramenta antes de devolvê-la."
+    },
+    {
+     "value": "D",
+     "text": "Definir a licença de uso da ferramenta."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Por que a validação deve rejeitar campos não declarados no esquema?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque a API do modelo proíbe campos extras."
+    },
+    {
+     "value": "B",
+     "text": "Porque modelos inventam parâmetros plausíveis que podem virar comportamento indesejado."
+    },
+    {
+     "value": "C",
+     "text": "Porque campos extras aumentam o custo de tokens."
+    },
+    {
+     "value": "D",
+     "text": "Porque o `pydantic` não suporta campos extras."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "Uma ferramenta lança `FileNotFoundError`. O que o harness deve fazer?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Deixar a exceção propagar para que o usuário veja o erro."
+    },
+    {
+     "value": "B",
+     "text": "Devolver um resultado de erro serializado, para que o modelo possa tentar outra abordagem."
+    },
+    {
+     "value": "C",
+     "text": "Reexecutar a ferramenta três vezes e então encerrar."
+    },
+    {
+     "value": "D",
+     "text": "Marcar a ferramenta como indisponível permanentemente."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "Por que truncar a saída na origem é melhor que truncar no harness?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque é mais simples de implementar."
+    },
+    {
+     "value": "B",
+     "text": "Porque evita alocar memória para o conteúdo inteiro e evita pagar por ele em todos os passos seguintes."
+    },
+    {
+     "value": "C",
+     "text": "Porque o modelo não aceita saídas longas."
+    },
+    {
+     "value": "D",
+     "text": "Porque o truncamento no harness altera o resultado da ferramenta."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "Uma ferramenta devolve um relatório em PDF. Qual é a melhor forma de devolver o resultado ao agente?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Incluir o PDF inteiro em base64 no campo de texto."
+    },
+    {
+     "value": "B",
+     "text": "Devolver o caminho do arquivo mais um resumo do conteúdo, embutindo o binário só se o modelo precisar processá-lo."
+    },
+    {
+     "value": "C",
+     "text": "Devolver apenas “sucesso” e deixar o modelo descobrir o conteúdo."
+    },
+    {
+     "value": "D",
+     "text": "Comprimir o PDF e devolver os bytes comprimidos."
+    }
+   ]
+  }
+ ]
+}

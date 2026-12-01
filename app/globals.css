@@ -48,21 +48,6 @@ a {
   color: inherit;
 }
 
-.site-shell[data-course="modern-llms"] {
-  --accent: #e75033;
-  --accent-soft: #f4c6b8;
-}
-
-.site-shell[data-course="rl-for-llm"] {
-  --accent: #2f8f75;
-  --accent-soft: #b8dfd1;
-}
-
-.site-shell[data-course="information-theory-for-ml"] {
-  --accent: #7254a3;
-  --accent-soft: #d5c6ec;
-}
-
 .topbar {
   position: sticky;
   z-index: 50;
@@ -337,14 +322,6 @@ a {
   background: var(--paper-light);
   padding: 28px;
   transition: background 180ms ease, transform 180ms ease;
-}
-
-.course-card[data-accent="rl-for-llm"] {
-  --card-accent: #2f8f75;
-}
-
-.course-card[data-accent="information-theory-for-ml"] {
-  --card-accent: #7254a3;
 }
 
 .course-card:hover {
@@ -1616,4 +1593,21 @@ a {
   .quiz-question .markdown-h2 { font-size: 24px; }
   .quiz-option { padding: 12px 10px; gap: 8px; }
   .quiz-explanation { padding: 10px 12px; }
+}
+
+/* Livros */
+.hero { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+.catalog .course-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 420px)); }
+.course-card { min-height: 0; }
+.course-card h2 { font-size: 28px; line-height: 1.2; }
+.book-cover { display: block; width: min(100%, 260px); height: auto; margin: 20px auto; border: 1px solid var(--line); }
+.book-subtitle { color: var(--muted); font-size: 15px; line-height: 1.6; }
+.quiz-actions button:disabled { opacity: .45; cursor: default; }
+.lecture-prose pre { overflow-x: auto; }
+.book-authors { color: var(--card-accent); font-size: 13px; font-weight: 700; letter-spacing: .04em; }
+.catalog { padding-top: 48px; }
+.brand-mark { flex-shrink: 0; }
+.hero h1 { text-wrap: balance; }
+@media (max-width: 600px) {
+  .brand strong { font-size: 12px; line-height: 1.35; text-wrap: balance; }
 }

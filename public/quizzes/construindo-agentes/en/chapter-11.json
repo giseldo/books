@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-11",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What is typically the largest cost factor for an agent with many steps?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "The size of the system prompt."
+    },
+    {
+     "value": "B",
+     "text": "Resending the accumulated history at each step."
+    },
+    {
+     "value": "C",
+     "text": "The model’s price per output token."
+    },
+    {
+     "value": "D",
+     "text": "Network latency."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Which lever has the best return on effort?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Parallelizing subagents."
+    },
+    {
+     "value": "B",
+     "text": "Truncating tool output at the source."
+    },
+    {
+     "value": "C",
+     "text": "Switching providers."
+    },
+    {
+     "value": "D",
+     "text": "Increasing the step budget."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "How can you reduce latency without reducing cost?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "By truncating the history."
+    },
+    {
+     "value": "B",
+     "text": "By running independent subagents in parallel."
+    },
+    {
+     "value": "C",
+     "text": "By switching to a smaller model."
+    },
+    {
+     "value": "D",
+     "text": "By removing tracing."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "Which metric should be optimized first?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Tokens per step."
+    },
+    {
+     "value": "B",
+     "text": "Cost per completed task."
+    },
+    {
+     "value": "C",
+     "text": "Number of available tools."
+    },
+    {
+     "value": "D",
+     "text": "Size of the trace."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "Why can cutting the context too much increase cost?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Because the model starts charging for extra queries."
+    },
+    {
+     "value": "B",
+     "text": "Because the agent may forget the goal and spend more steps, or give up."
+    },
+    {
+     "value": "C",
+     "text": "Because the trace gets larger."
+    },
+    {
+     "value": "D",
+     "text": "Because compaction consumes tokens."
+    }
+   ]
+  }
+ ]
+}

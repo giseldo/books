@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-06",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual é o princípio central da divulgação progressiva em habilidades?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Carregar todas as habilidades no início da sessão."
+    },
+    {
+     "value": "B",
+     "text": "Anunciar apenas metadados e carregar o corpo sob demanda."
+    },
+    {
+     "value": "C",
+     "text": "Comprimir o corpo das habilidades antes de carregar."
+    },
+    {
+     "value": "D",
+     "text": "Dividir cada habilidade em várias chamadas de ferramenta."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Qual seção de uma habilidade tem maior retorno sobre o esforço de escrita?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "O título."
+    },
+    {
+     "value": "B",
+     "text": "A seção de armadilhas."
+    },
+    {
+     "value": "C",
+     "text": "O frontmatter."
+    },
+    {
+     "value": "D",
+     "text": "A lista de autores."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "Quando uma informação deve virar memória e não habilidade?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Quando é longa e detalhada."
+    },
+    {
+     "value": "B",
+     "text": "Quando se aplica a toda sessão, independentemente da tarefa."
+    },
+    {
+     "value": "C",
+     "text": "Quando envolve código."
+    },
+    {
+     "value": "D",
+     "text": "Quando muda com frequência."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "O agente executa a tarefa do jeito genérico, ignorando uma habilidade existente. Qual NÃO é uma causa provável?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "A descrição da habilidade é vaga."
+    },
+    {
+     "value": "B",
+     "text": "O índice foi removido do contexto por uma compactação."
+    },
+    {
+     "value": "C",
+     "text": "A instrução do sistema sobre habilidades é fraca."
+    },
+    {
+     "value": "D",
+     "text": "O corpo da habilidade está escrito em Markdown."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "Por que um script dentro de uma habilidade custa menos contexto que a mesma lógica descrita em prosa?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque o script é comprimido automaticamente."
+    },
+    {
+     "value": "B",
+     "text": "Porque o script é executado por uma ferramenta e só a saída volta ao contexto."
+    },
+    {
+     "value": "C",
+     "text": "Porque o modelo não consegue ler Python."
+    },
+    {
+     "value": "D",
+     "text": "Porque scripts não contam tokens."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-09",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What is the most effective defense against prompt injection?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Instructing the model in the system prompt to ignore malicious content."
+    },
+    {
+     "value": "B",
+     "text": "Delimiting external content as data and validating actions in the code that executes."
+    },
+    {
+     "value": "C",
+     "text": "Using a larger, more reliable model."
+    },
+    {
+     "value": "D",
+     "text": "Removing all read tools."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Why separate the capabilities of reading data and accessing the network?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "To reduce token cost."
+    },
+    {
+     "value": "B",
+     "text": "Because an agent that cannot send anything out cannot leak data."
+    },
+    {
+     "value": "C",
+     "text": "Because the network is slower than the disk."
+    },
+    {
+     "value": "D",
+     "text": "Because the API does not allow both at the same time."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "Which combination of defenses is recommended for destructive actions?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "A system prompt only."
+    },
+    {
+     "value": "B",
+     "text": "An allowlist only."
+    },
+    {
+     "value": "C",
+     "text": "Allowlist, human confirmation and sandbox, in layers."
+    },
+    {
+     "value": "D",
+     "text": "A sandbox only, dispensing with the others."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "Is an allowlist that permits `python` still useful?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "No, because `python` executes arbitrary code and nullifies the allowlist."
+    },
+    {
+     "value": "B",
+     "text": "Yes: it reduces the surface to one program, even though it does not eliminate the risk; it should be combined with a sandbox."
+    },
+    {
+     "value": "C",
+     "text": "Yes, because `python` cannot execute external code."
+    },
+    {
+     "value": "D",
+     "text": "No, because `python` is not available in production."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "Every real security guarantee must be:",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "In the system prompt."
+    },
+    {
+     "value": "B",
+     "text": "In the code that executes."
+    },
+    {
+     "value": "C",
+     "text": "In the documentation."
+    },
+    {
+     "value": "D",
+     "text": "In the acceptable use policy."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-08",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Why does a subagent tend to report success even when it failed?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Because models are trained to please and have an optimistic bias."
+    },
+    {
+     "value": "B",
+     "text": "Because the report is a *self-report*: the child describes what it thinks it did, not what can be verified."
+    },
+    {
+     "value": "C",
+     "text": "Because *stderr* is discarded."
+    },
+    {
+     "value": "D",
+     "text": "Because the *brief* is always ambiguous."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "What guarantees that the parent is actually verifying a subagent’s result?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "The child returning `status: ok`."
+    },
+    {
+     "value": "B",
+     "text": "The parent recomputing the hash and comparing it with the returned one."
+    },
+    {
+     "value": "C",
+     "text": "The child printing the file’s content."
+    },
+    {
+     "value": "D",
+     "text": "The parent trusting the process exit code."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "What is the main limitation of hash verification?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "It is too slow for production."
+    },
+    {
+     "value": "B",
+     "text": "It guarantees integrity but not correctness: a wrong, consistent file passes."
+    },
+    {
+     "value": "C",
+     "text": "It does not work on Windows."
+    },
+    {
+     "value": "D",
+     "text": "It requires asymmetric cryptography."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "Parallelizing subagents reduces:",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "The total token cost."
+    },
+    {
+     "value": "B",
+     "text": "The total latency."
+    },
+    {
+     "value": "C",
+     "text": "The need for verification."
+    },
+    {
+     "value": "D",
+     "text": "The size of the *brief*."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "What is the suggested rule of thumb for orchestration depth?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "The more levels, the better the separation of responsibilities."
+    },
+    {
+     "value": "B",
+     "text": "Never more than one level."
+    },
+    {
+     "value": "C",
+     "text": "Three levels is roughly the limit at which debugging becomes impractical."
+    },
+    {
+     "value": "D",
+     "text": "It depends only on the available budget."
+    }
+   ]
+  }
+ ]
+}

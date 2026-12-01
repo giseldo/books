@@ -1,0 +1,99 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-12",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Why start with the fake model before connecting the API?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Because the fake model is smarter."
+    },
+    {
+     "value": "B",
+     "text": "Because it validates the message format and the loop without spending money or depending on the network."
+    },
+    {
+     "value": "C",
+     "text": "Because the API does not work without the fake model."
+    },
+    {
+     "value": "D",
+     "text": "Because tracing requires a deterministic model."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "When should tracing be turned on?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Only in production."
+    },
+    {
+     "value": "B",
+     "text": "Before debugging the first strange behavior."
+    },
+    {
+     "value": "C",
+     "text": "After the evaluation suite is ready."
+    },
+    {
+     "value": "D",
+     "text": "Only when cost goes up."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "Which `model_dump` detail avoids rejection by some providers?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "`exclude_none=True`."
+    },
+    {
+     "value": "B",
+     "text": "`indent=2`."
+    },
+    {
+     "value": "C",
+     "text": "`ensure_ascii=True`."
+    },
+    {
+     "value": "D",
+     "text": "`default=str`."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "A destructive action is on the checklist. Which combination covers it?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Only an instruction in the system prompt."
+    },
+    {
+     "value": "B",
+     "text": "An allowlist or confirmation, enforced in code."
+    },
+    {
+     "value": "C",
+     "text": "Tracing and evaluation."
+    },
+    {
+     "value": "D",
+     "text": "A larger, more reliable model."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-01",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Assinale a alternativa que melhor descreve a diferença central entre um chatbot de *request–response* e um agente:",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "O chatbot usa regras; o agente usa redes neurais."
+    },
+    {
+     "value": "B",
+     "text": "O chatbot devolve uma resposta; o agente decide quais ações executar até atingir um objetivo."
+    },
+    {
+     "value": "C",
+     "text": "O agente não precisa de modelo de linguagem, apenas de ferramentas."
+    },
+    {
+     "value": "D",
+     "text": "O chatbot é mais barato porque usa menos parâmetros."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "Sobre a definição operacional de agente usada neste livro, marque a alternativa correta:",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Um agente precisa aprender com a experiência para ser considerado agente."
+    },
+    {
+     "value": "B",
+     "text": "Um agente é qualquer programa que usa um modelo de linguagem."
+    },
+    {
+     "value": "C",
+     "text": "Um agente é um laço que executa ações pedidas pelo modelo e repete até o modelo concluir ou um limite externo interromper."
+    },
+    {
+     "value": "D",
+     "text": "Um agente precisa de memória de longo prazo em banco de dados."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "Qual das afirmações abaixo sobre o custo de um agente é verdadeira?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "O custo cresce linearmente com o número de passos, porque cada passo é uma chamada."
+    },
+    {
+     "value": "B",
+     "text": "O custo é fixo por sessão, independentemente do número de passos."
+    },
+    {
+     "value": "C",
+     "text": "O custo cresce mais rápido que o número de passos, porque cada passo reenvia o histórico acumulado."
+    },
+    {
+     "value": "D",
+     "text": "O custo depende apenas do modelo escolhido, não do número de passos."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "Uma equipe entrega um agente que funciona em 95% dos casos. Qual é a atitude mais adequada de engenharia?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Considerar pronto, já que 95% é uma taxa alta."
+    },
+    {
+     "value": "B",
+     "text": "Aumentar o número de passos permitidos para cobrir os 5% restantes."
+    },
+    {
+     "value": "C",
+     "text": "Investigar os 5% para descobrir se são falhas de ferramenta, de política ou de comportamento do modelo, e cobrir esses casos na avaliação."
+    },
+    {
+     "value": "D",
+     "text": "Trocar por um framework que prometa maior taxa de acerto."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "Assinale a alternativa que descreve corretamente a função do *harness*:",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Executar o modelo de linguagem na GPU."
+    },
+    {
+     "value": "B",
+     "text": "Fornecer o laço pronto para uso, dispensando implementação."
+    },
+    {
+     "value": "C",
+     "text": "Cercar o laço com ferramentas, políticas, limites e rastreamento, tornando-o utilizável com segurança."
+    },
+    {
+     "value": "D",
+     "text": "Substituir o modelo de linguagem por regras quando ele falha."
+    }
+   ]
+  }
+ ]
+}

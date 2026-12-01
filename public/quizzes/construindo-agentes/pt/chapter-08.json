@@ -1,0 +1,122 @@
+{
+ "courseKey": "construindo-agentes",
+ "moduleKey": "chapter-08",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Por que um subagente tende a relatar sucesso mesmo quando falhou?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque os modelos são treinados para agradar e têm viés otimista."
+    },
+    {
+     "value": "B",
+     "text": "Porque o relato é um *self-report*: o filho descreve o que acha que fez, não o que pode ser verificado."
+    },
+    {
+     "value": "C",
+     "text": "Porque o *stderr* é descartado."
+    },
+    {
+     "value": "D",
+     "text": "Porque o *brief* é sempre ambíguo."
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "prompt": "O que garante que o pai está verificando de fato o resultado de um subagente?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "O filho retornar `status: ok`."
+    },
+    {
+     "value": "B",
+     "text": "O pai recalcular o hash e comparar com o retornado."
+    },
+    {
+     "value": "C",
+     "text": "O filho imprimir o conteúdo do arquivo."
+    },
+    {
+     "value": "D",
+     "text": "O pai confiar no código de saída do processo."
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "prompt": "Qual é o limite principal da verificação por hash?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "É lenta demais para produção."
+    },
+    {
+     "value": "B",
+     "text": "Garante integridade, mas não correção: um arquivo errado e consistente passa."
+    },
+    {
+     "value": "C",
+     "text": "Não funciona em Windows."
+    },
+    {
+     "value": "D",
+     "text": "Exige criptografia assimétrica."
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "prompt": "Paralelizar subagentes reduz:",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "O custo total em tokens."
+    },
+    {
+     "value": "B",
+     "text": "A latência total."
+    },
+    {
+     "value": "C",
+     "text": "A necessidade de verificação."
+    },
+    {
+     "value": "D",
+     "text": "O tamanho do *brief*."
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "prompt": "Qual é a regra prática sugerida para profundidade de orquestração?",
+   "type": "unscored",
+   "options": [
+    {
+     "value": "A",
+     "text": "Quanto mais níveis, melhor a separação de responsabilidades."
+    },
+    {
+     "value": "B",
+     "text": "Nunca mais de um nível."
+    },
+    {
+     "value": "C",
+     "text": "Três níveis é aproximadamente o limite em que a depuração se torna impraticável."
+    },
+    {
+     "value": "D",
+     "text": "Depende apenas do orçamento disponível."
+    }
+   ]
+  }
+ ]
+}
