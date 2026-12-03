@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330">
+<g transform="translate(10, 5)">
+  <rect x="0.0" y="0.0" width="300.0" height="320.0" fill="#FFFDF7" stroke="#111" stroke-width="2.5" rx="10"/>
+  <text x="12.0" y="22.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#8a7b6a" text-anchor="start">Quadrinho 1</text>
+  <ellipse cx="55.0" cy="270.0" rx="20" ry="4" fill="#E0E0E0"/>
+<rect x="37.0" y="218.0" width="36.0" height="48.0" fill="#FFB74D" stroke="#111" stroke-width="2.5" rx="10"/>
+<circle cx="55.0" cy="200.0" r="20" fill="#FFE0B2" stroke="#111" stroke-width="2.5"/>
+<path d="M 36 195 A 19 19 0 0 1 74 195 L 69 188 L 41 188 Z" fill="#5D4037"/>
+<circle cx="48.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<circle cx="62.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<path d="M 48 208 Q 55 215 62 208" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M 37 232 L 25 220" fill="none" stroke="#111" stroke-width="3"/>
+<path d="M 73 232 L 85 220" fill="none" stroke="#111" stroke-width="3"/>
+<rect x="90.0" y="25.0" width="200.0" height="80.0" fill="#ffffff" stroke="#111" stroke-width="2.5" rx="12"/>
+<path d="M 180.0 105 L 200.0 105 L 190.0 115 Z" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<text x="190.0" y="51.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">let idade = 16</text>
+<text x="190.0" y="69.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">const escola = ...</text>
+<text x="190.0" y="87.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">O que muda?</text>
+</g>
+<g transform="translate(330, 5)">
+  <rect x="0.0" y="0.0" width="300.0" height="320.0" fill="#FFFDF7" stroke="#111" stroke-width="2.5" rx="10"/>
+  <text x="12.0" y="22.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#8a7b6a" text-anchor="start">Quadrinho 2</text>
+  <rect x="25.0" y="35.0" width="250.0" height="74.0" fill="#263238" stroke="#111" stroke-width="2" rx="6"/>
+<text x="35.0" y="51.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">let idade = 16</text>
+<text x="35.0" y="67.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">const nome = &#x27;Ana&#x27;</text>
+<text x="35.0" y="83.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">idade = 17</text>
+<text x="35.0" y="99.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">// nome não muda!</text>
+<text x="150.0" y="190.0" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="normal" fill="#1f1f1f" text-anchor="middle">const não é imutável:</text>
+<text x="150.0" y="210.0" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f1f1f" text-anchor="middle">é &#x27;não reatribuível&#x27;!</text>
+<ellipse cx="150.0" cy="270.0" rx="20" ry="4" fill="#E0E0E0"/>
+<rect x="132.0" y="218.0" width="36.0" height="48.0" fill="#FFD54F" stroke="#111" stroke-width="2.5" rx="10"/>
+<circle cx="150.0" cy="200.0" r="20" fill="#FFE0B2" stroke="#111" stroke-width="2.5"/>
+<path d="M 131 195 A 19 19 0 0 1 169 195 L 164 188 L 136 188 Z" fill="#5D4037"/>
+<circle cx="143.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<circle cx="157.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<path d="M 143 208 Q 150 215 157 208" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M 132 232 L 120 220" fill="none" stroke="#111" stroke-width="3"/>
+<path d="M 168 232 L 180 220" fill="none" stroke="#111" stroke-width="3"/>
+</g>
+<g transform="translate(650, 5)">
+  <rect x="0.0" y="0.0" width="300.0" height="320.0" fill="#FFFDF7" stroke="#111" stroke-width="2.5" rx="10"/>
+  <text x="12.0" y="22.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#8a7b6a" text-anchor="start">Quadrinho 3</text>
+  <rect x="15.0" y="20.0" width="270.0" height="85.0" fill="#ffffff" stroke="#111" stroke-width="2.5" rx="12"/>
+<path d="M 140.0 105 L 160.0 105 L 150.0 115 Z" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<text x="150.0" y="49.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">0, &#x27;&#x27; e null são falsy.</text>
+<text x="150.0" y="67.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">E todo o resto?</text>
+<text x="150.0" y="85.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">Truthy!</text>
+<ellipse cx="90.0" cy="270.0" rx="20" ry="4" fill="#E0E0E0"/>
+<rect x="72.0" y="218.0" width="36.0" height="48.0" fill="#81C784" stroke="#111" stroke-width="2.5" rx="10"/>
+<circle cx="90.0" cy="200.0" r="20" fill="#FFE0B2" stroke="#111" stroke-width="2.5"/>
+<path d="M 71 195 A 19 19 0 0 1 109 195 L 104 188 L 76 188 Z" fill="#5D4037"/>
+<circle cx="83.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<circle cx="97.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<path d="M 83 208 Q 90 215 97 208" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M 72 232 L 60 220" fill="none" stroke="#111" stroke-width="3"/>
+<path d="M 108 232 L 120 220" fill="none" stroke="#111" stroke-width="3"/>
+<text x="210.0" y="270.0" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f1f1f" text-anchor="middle">true!!</text>
+</g>
+</svg>

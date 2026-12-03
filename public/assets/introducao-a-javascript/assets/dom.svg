@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="120">
+  <!-- Ícone de DOM (árvore HTML) -->
+  <!-- Raiz -->
+  <rect x="45" y="10" width="10" height="10" fill="#FF5722"/>
+  <text x="50" y="18" font-size="6" font-family="Arial" fill="#FFFFFF" text-anchor="middle">html</text>
+  
+  <!-- Galhos -->
+  <rect x="30" y="25" width="15" height="8" fill="#2196F3"/>
+  <text x="37" y="30" font-size="5" font-family="Arial" fill="#FFFFFF" text-anchor="middle">head</text>
+  
+  <rect x="55" y="25" width="15" height="8" fill="#4CAF50"/>
+  <text x="62" y="30" font-size="5" font-family="Arial" fill="#FFFFFF" text-anchor="middle">body</text>
+  
+  <!-- Folhas -->
+  <rect x="25" y="35" width="12" height="6" fill="#E91E63"/>
+  <text x="31" y="39" font-size="4" font-family="Arial" fill="#FFFFFF" text-anchor="middle">title</text>
+  
+  <rect x="50" y="35" width="12" height="6" fill="#FF9800"/>
+  <text x="56" y="39" font-size="4" font-family="Arial" fill="#FFFFFF" text-anchor="middle">h1</text>
+  
+  <rect x="70" y="35" width="12" height="6" fill="#9C27B0"/>
+  <text x="76" y="39" font-size="4" font-family="Arial" fill="#FFFFFF" text-anchor="middle">p</text>
+</svg>

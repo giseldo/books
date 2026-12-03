@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="120">
+  <!-- Ícone de "O que é?" (ponto de interrogação) -->
+  <!-- Círculo externo -->
+  <rect x="20" y="10" width="60" height="60" fill="#FFD700" rx="30"/>
+  
+  <!-- Ponto de interrogação -->
+  <rect x="35" y="20" width="30" height="10" fill="#000000" rx="5"/>
+  <rect x="45" y="35" width="10" height="10" fill="#000000"/>
+  <rect x="45" y="50" width="10" height="10" fill="#000000"/>
+  
+  <!-- Sombra -->
+  <rect x="25" y="70" width="50" height="5" fill="#A9A9A9" rx="2"/>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330">
+<g transform="translate(10, 5)">
+  <rect x="0.0" y="0.0" width="300.0" height="320.0" fill="#FFFDF7" stroke="#111" stroke-width="2.5" rx="10"/>
+  <text x="12.0" y="22.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#8a7b6a" text-anchor="start">Quadrinho 1</text>
+  <ellipse cx="60.0" cy="270.0" rx="20" ry="4" fill="#E0E0E0"/>
+<rect x="42.0" y="218.0" width="36.0" height="48.0" fill="#FFB74D" stroke="#111" stroke-width="2.5" rx="10"/>
+<circle cx="60.0" cy="200.0" r="20" fill="#FFE0B2" stroke="#111" stroke-width="2.5"/>
+<path d="M 41 195 A 19 19 0 0 1 79 195 L 74 188 L 46 188 Z" fill="#5D4037"/>
+<circle cx="53.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<circle cx="67.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<path d="M 53 208 Q 60 215 67 208" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M 42 232 L 30 220" fill="none" stroke="#111" stroke-width="3"/>
+<path d="M 78 232 L 90 220" fill="none" stroke="#111" stroke-width="3"/>
+<rect x="85.0" y="25.0" width="205.0" height="80.0" fill="#ffffff" stroke="#111" stroke-width="2.5" rx="12"/>
+<path d="M 177.5 105 L 197.5 105 L 187.5 115 Z" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<text x="187.5" y="51.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">Repetir o mesmo</text>
+<text x="187.5" y="69.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">cálculo 10 vezes?</text>
+<text x="187.5" y="87.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">Que tédio!</text>
+</g>
+<g transform="translate(330, 5)">
+  <rect x="0.0" y="0.0" width="300.0" height="320.0" fill="#FFFDF7" stroke="#111" stroke-width="2.5" rx="10"/>
+  <text x="12.0" y="22.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#8a7b6a" text-anchor="start">Quadrinho 2</text>
+  <rect x="15.0" y="20.0" width="270.0" height="70.0" fill="#ffffff" stroke="#111" stroke-width="2.5" rx="12"/>
+<path d="M 140.0 90 L 160.0 90 L 150.0 100 Z" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<text x="150.0" y="41.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">Função = receita</text>
+<text x="150.0" y="59.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">reutilizável: entra</text>
+<text x="150.0" y="77.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">ingrediente, sai prato!</text>
+<rect x="25.0" y="115.0" width="250.0" height="58.0" fill="#263238" stroke="#111" stroke-width="2" rx="6"/>
+<text x="35.0" y="131.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">function media(n1, n2) {</text>
+<text x="35.0" y="147.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">  return (n1 + n2) / 2</text>
+<text x="35.0" y="163.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">}</text>
+<text x="150.0" y="255.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">return devolve o resultado</text>
+</g>
+<g transform="translate(650, 5)">
+  <rect x="0.0" y="0.0" width="300.0" height="320.0" fill="#FFFDF7" stroke="#111" stroke-width="2.5" rx="10"/>
+  <text x="12.0" y="22.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#8a7b6a" text-anchor="start">Quadrinho 3</text>
+  <ellipse cx="80.0" cy="270.0" rx="20" ry="4" fill="#E0E0E0"/>
+<rect x="62.0" y="218.0" width="36.0" height="48.0" fill="#81C784" stroke="#111" stroke-width="2.5" rx="10"/>
+<circle cx="80.0" cy="200.0" r="20" fill="#FFE0B2" stroke="#111" stroke-width="2.5"/>
+<path d="M 61 195 A 19 19 0 0 1 99 195 L 94 188 L 66 188 Z" fill="#5D4037"/>
+<circle cx="73.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<circle cx="87.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<path d="M 73 208 Q 80 215 87 208" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M 62 232 L 50 220" fill="none" stroke="#111" stroke-width="3"/>
+<path d="M 98 232 L 110 220" fill="none" stroke="#111" stroke-width="3"/>
+<ellipse cx="220.0" cy="275.0" rx="22" ry="5" fill="#E0E0E0"/>
+<rect x="198.0" y="215.0" width="44.0" height="56.0" fill="#29B6F6" stroke="#111" stroke-width="2.5" rx="8"/>
+<rect x="204.0" y="191.0" width="32.0" height="24.0" fill="#29B6F6" stroke="#111" stroke-width="2.5" rx="6"/>
+<path d="M 220 191 L 220 181" fill="none" stroke="#111" stroke-width="3"/>
+<circle cx="220.0" cy="179.0" r="4" fill="#FF5252" stroke="#111" stroke-width="2.5"/>
+<circle cx="214.0" cy="201.0" r="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<circle cx="226.0" cy="201.0" r="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<circle cx="214.0" cy="201.0" r="2" fill="#111" stroke="#111" stroke-width="2.5"/>
+<circle cx="226.0" cy="201.0" r="2" fill="#111" stroke="#111" stroke-width="2.5"/>
+<rect x="211.0" y="211.0" width="18.0" height="4.0" fill="#111" stroke="#111" stroke-width="2.5" rx="2"/>
+<rect x="85.0" y="25.0" width="205.0" height="95.0" fill="#ffffff" stroke="#111" stroke-width="2.5" rx="12"/>
+<path d="M 177.5 120 L 197.5 120 L 187.5 130 Z" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<text x="187.5" y="59.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">Com callbacks, uma</text>
+<text x="187.5" y="77.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">função chama outra.</text>
+<text x="187.5" y="95.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">Avançado, mas útil!</text>
+</g>
+</svg>

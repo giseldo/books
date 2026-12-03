@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330">
+<g transform="translate(10, 5)">
+  <rect x="0.0" y="0.0" width="300.0" height="320.0" fill="#FFFDF7" stroke="#111" stroke-width="2.5" rx="10"/>
+  <text x="12.0" y="22.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#8a7b6a" text-anchor="start">Quadrinho 1</text>
+  <ellipse cx="80.0" cy="270.0" rx="20" ry="4" fill="#E0E0E0"/>
+<rect x="62.0" y="218.0" width="36.0" height="48.0" fill="#FFB74D" stroke="#111" stroke-width="2.5" rx="10"/>
+<circle cx="80.0" cy="200.0" r="20" fill="#FFE0B2" stroke="#111" stroke-width="2.5"/>
+<path d="M 61 195 A 19 19 0 0 1 99 195 L 94 188 L 66 188 Z" fill="#5D4037"/>
+<circle cx="73.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<circle cx="87.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<path d="M 73 208 Q 80 215 87 208" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M 62 232 L 50 220" fill="none" stroke="#111" stroke-width="3"/>
+<path d="M 98 232 L 110 220" fill="none" stroke="#111" stroke-width="3"/>
+<rect x="15.0" y="25.0" width="185.0" height="90.0" fill="#ffffff" stroke="#111" stroke-width="2.5" rx="12"/>
+<path d="M 97.5 115 L 117.5 115 L 107.5 125 Z" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<text x="107.5" y="56.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">Fila: quem chega</text>
+<text x="107.5" y="74.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">primeiro é atendido</text>
+<text x="107.5" y="92.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">primeiro. FIFO!</text>
+<ellipse cx="230.0" cy="270.0" rx="20" ry="4" fill="#E0E0E0"/>
+<rect x="212.0" y="218.0" width="36.0" height="48.0" fill="#81C784" stroke="#111" stroke-width="2.5" rx="10"/>
+<circle cx="230.0" cy="200.0" r="20" fill="#FFE0B2" stroke="#111" stroke-width="2.5"/>
+<path d="M 211 195 A 19 19 0 0 1 249 195 L 244 188 L 216 188 Z" fill="#5D4037"/>
+<circle cx="223.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<circle cx="237.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<path d="M 223 208 Q 230 215 237 208" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M 212 232 L 200 220" fill="none" stroke="#111" stroke-width="3"/>
+<path d="M 248 232 L 260 220" fill="none" stroke="#111" stroke-width="3"/>
+</g>
+<g transform="translate(330, 5)">
+  <rect x="0.0" y="0.0" width="300.0" height="320.0" fill="#FFFDF7" stroke="#111" stroke-width="2.5" rx="10"/>
+  <text x="12.0" y="22.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#8a7b6a" text-anchor="start">Quadrinho 2</text>
+  <ellipse cx="80.0" cy="270.0" rx="20" ry="4" fill="#E0E0E0"/>
+<rect x="62.0" y="218.0" width="36.0" height="48.0" fill="#FF8A65" stroke="#111" stroke-width="2.5" rx="10"/>
+<circle cx="80.0" cy="200.0" r="20" fill="#FFE0B2" stroke="#111" stroke-width="2.5"/>
+<path d="M 61 195 A 19 19 0 0 1 99 195 L 94 188 L 66 188 Z" fill="#5D4037"/>
+<circle cx="73.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<circle cx="87.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<path d="M 73 208 Q 80 215 87 208" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M 62 232 L 50 220" fill="none" stroke="#111" stroke-width="3"/>
+<path d="M 98 232 L 110 220" fill="none" stroke="#111" stroke-width="3"/>
+<rect x="15.0" y="25.0" width="185.0" height="90.0" fill="#ffffff" stroke="#111" stroke-width="2.5" rx="12"/>
+<path d="M 97.5 115 L 117.5 115 L 107.5 125 Z" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<text x="107.5" y="56.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">Pilha: o último a</text>
+<text x="107.5" y="74.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">entrar é o primeiro</text>
+<text x="107.5" y="92.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">a sair. LIFO!</text>
+<ellipse cx="230.0" cy="275.0" rx="22" ry="5" fill="#E0E0E0"/>
+<rect x="208.0" y="215.0" width="44.0" height="56.0" fill="#29B6F6" stroke="#111" stroke-width="2.5" rx="8"/>
+<rect x="214.0" y="191.0" width="32.0" height="24.0" fill="#29B6F6" stroke="#111" stroke-width="2.5" rx="6"/>
+<path d="M 230 191 L 230 181" fill="none" stroke="#111" stroke-width="3"/>
+<circle cx="230.0" cy="179.0" r="4" fill="#FF5252" stroke="#111" stroke-width="2.5"/>
+<circle cx="224.0" cy="201.0" r="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<circle cx="236.0" cy="201.0" r="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<circle cx="224.0" cy="201.0" r="2" fill="#111" stroke="#111" stroke-width="2.5"/>
+<circle cx="236.0" cy="201.0" r="2" fill="#111" stroke="#111" stroke-width="2.5"/>
+<rect x="221.0" y="211.0" width="18.0" height="4.0" fill="#111" stroke="#111" stroke-width="2.5" rx="2"/>
+</g>
+<g transform="translate(650, 5)">
+  <rect x="0.0" y="0.0" width="300.0" height="320.0" fill="#FFFDF7" stroke="#111" stroke-width="2.5" rx="10"/>
+  <text x="12.0" y="22.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#8a7b6a" text-anchor="start">Quadrinho 3</text>
+  <rect x="15.0" y="25.0" width="270.0" height="106.0" fill="#263238" stroke="#111" stroke-width="2" rx="6"/>
+<text x="25.0" y="41.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">fila.push(&#x27;A&#x27;)</text>
+<text x="25.0" y="57.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">fila.push(&#x27;B&#x27;)</text>
+<text x="25.0" y="73.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">atendido = fila.shift()</text>
+<text x="25.0" y="89.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start"></text>
+<text x="25.0" y="105.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">pilha.push(&#x27;1&#x27;)</text>
+<text x="25.0" y="121.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">topo = pilha.pop()</text>
+<text x="150.0" y="245.0" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f1f1f" text-anchor="middle">Escolha a estrutura certa</text>
+<ellipse cx="150.0" cy="285.0" rx="20" ry="4" fill="#E0E0E0"/>
+<rect x="132.0" y="233.0" width="36.0" height="48.0" fill="#FFD54F" stroke="#111" stroke-width="2.5" rx="10"/>
+<circle cx="150.0" cy="215.0" r="20" fill="#FFE0B2" stroke="#111" stroke-width="2.5"/>
+<path d="M 131 210 A 19 19 0 0 1 169 210 L 164 203 L 136 203 Z" fill="#5D4037"/>
+<circle cx="143.0" cy="213.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<circle cx="157.0" cy="213.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<path d="M 143 223 Q 150 230 157 223" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M 132 247 L 120 235" fill="none" stroke="#111" stroke-width="3"/>
+<path d="M 168 247 L 180 235" fill="none" stroke="#111" stroke-width="3"/>
+</g>
+</svg>

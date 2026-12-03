@@ -3,7 +3,7 @@
 
 Uso:  npm run import:book -- [livro] [pasta]
 
-  livro  chatbots, agentes, modelos, discreta, regressao, fundamentos, flutter ou java; sem ele, importa todos
+  livro  chatbots, agentes, modelos, discreta, regressao, fundamentos, flutter, java ou javascript; sem ele, importa todos
   pasta  pasta do livro; por padrão, a pasta de origem configurada em BOOKS
 
 A pasta do livro é apenas lida. Requer pandoc; o desenho em TikZ também requer
@@ -179,20 +179,23 @@ def load_regressao(root, language):
     return text, answers
 
 
-def load_quarto(root, language, directory="sections", prepare=None):
+def load_quarto(root, language, directory="sections", prepare=None, root_relative_images=False):
     """Junta os capítulos Quarto, na ordem do _quarto.yml, em um só Markdown. Não há gabarito."""
     base = root if language == "pt" else root / "en"
     order = re.findall(rf"(?m)^[ \t]*-[ \t]+({directory}/[^\n]+?\.qmd)[ \t]*$", (base / "_quarto.yml").read_text(encoding="utf-8"))
     if not order:
         raise RuntimeError(f"[{language}] nenhum capítulo em {base / '_quarto.yml'}")
-    prefix = directory if language == "pt" else f"en/{directory}"
     chapters = []
     for name in order:
         text = (base / name).read_text(encoding="utf-8")
         if prepare:
             text = prepare(name, text)
-        # As imagens são relativas ao capítulo; passam a ser relativas à pasta do livro.
-        text = re.sub(r"(?m)(!\[[^\]]*\]\()(?!https?:|/)(?:\./)?", rf"\1{prefix}/", text)
+        if not root_relative_images:
+            # As imagens são relativas ao capítulo; passam a ser relativas à pasta do livro.
+            prefix = Path(name).parent.as_posix()
+            if language == "en":
+                prefix = f"en/{prefix}"
+            text = re.sub(r"(?m)(!\[[^\]]*\]\()(?!https?:|/)(?:\./)?", rf"\1{prefix}/", text)
         # Quarto: a legenda da figura está em fig-cap; os blocos de código trazem {linguagem}.
         text = re.sub(r'!\[[^\]]*\]\(([^)]*)\)\{[^}]*?fig-cap="([^"]*)"[^}]*\}', r"![\2](\1)", text)
         text = re.sub(r"(?m)^(```+)\{(\w+)\}[ \t]*$", r"\1\2", text)
@@ -243,22 +246,24 @@ def load_flutter(root, language):
     return re.sub(r"\]\((?:capitulos/)?([\w-]+)\.qmd\)", book_link, text), {}
 
 
+def quarto_chapter_heading(name, source):
+    if not source.startswith("---\n"):
+        return source
+    _, front, body = source.split("---", 2)
+    title = re.search(r'(?m)^title: "([^"]+)"', front)[1]
+    subtitle = re.search(r'(?m)^subtitle: "([^"]+)"', front)
+    appendix = {
+        "respostas": "answer-key", "answers": "answer-key",
+        "xx-sobre": "authors", "about-the-authors": "authors",
+    }.get(Path(name).stem)
+    marker = f" {{#{appendix} .unnumbered}}" if appendix else ""
+    introduction = f"*{subtitle[1]}*\n\n" if subtitle else ""
+    return f"# {title}{marker}\n\n{introduction}{body.strip()}\n"
+
+
 def load_java(root, language):
     base = root if language == "pt" else root / "en"
-
-    def chapter(name, source):
-        _, front, body = source.split("---", 2)
-        title = re.search(r'(?m)^title: "([^"]+)"', front)[1]
-        subtitle = re.search(r'(?m)^subtitle: "([^"]+)"', front)
-        appendix = {
-            "respostas": "answer-key", "answers": "answer-key",
-            "xx-sobre": "authors", "about-the-authors": "authors",
-        }.get(Path(name).stem)
-        marker = f" {{#{appendix} .unnumbered}}" if appendix else ""
-        introduction = f"*{subtitle[1]}*\n\n" if subtitle else ""
-        return f"# {title}{marker}\n\n{introduction}{body.strip()}\n"
-
-    text, _ = load_quarto(root, language, "chapters", chapter)
+    text, _ = load_quarto(root, language, "chapters", quarto_chapter_heading)
     if language == "pt":
         def fallback_figure(match):
             target = match[1]
@@ -299,6 +304,15 @@ def load_java(root, language):
     stats = "ESTATISTICAS_LIVRO.md" if language == "pt" else "BOOK_STATISTICS.md"
     shutil.copyfile(base / stats, assets / stats)
     return text.replace(f"]({stats})", f"]({asset_path}/{stats})"), {}
+
+
+def load_javascript(root, language):
+    text, _ = load_quarto(root, language, "src", quarto_chapter_heading, root_relative_images=True)
+    text = re.sub(r"(?m)^<!-- !\[[^\n]*\]\(fig/autores/[^\n]* -->[ \t]*$", "", text)
+    overview = (root / "index.qmd").read_text(encoding="utf-8")
+    overview = re.sub(r"(?m)^# .*?\{\.unnumbered\}[ \t]*$", "# Bem-vindo {#overview .unnumbered}", overview, count=1)
+    overview = re.sub(r"(?m)^- [^\n]*\]\([^\n]*\.(?:pdf|epub)\)[ \t]*$", "", overview)
+    return f"{overview.strip()}\n\n{text}", {}
 
 
 BOOKS = {
@@ -443,6 +457,19 @@ BOOKS = {
                 "title": "Introduction to Programming in Java",
                 "subtitle": "Learning with Chatbots",
                 "description": "Learn Java 21, object-oriented programming, and natural language processing while building the TutorJavaBot chatbot.",
+            },
+        },
+    },
+    "javascript": {
+        "key": "introducao-a-javascript", "folder": "livro-javascript", "load": load_javascript, "format": "markdown",
+        "authors": ["Alana Neo", "Giseldo Neo"],
+        "code_url": "https://github.com/giseldo/livro-javascript",
+        "cover": {"pt": "capa.png"},
+        "editions": {
+            "pt": {
+                "title": "Introdução a JavaScript",
+                "subtitle": "Uma abordagem autorregulada",
+                "description": "Aprenda JavaScript no navegador e no Node.js, pratique com exercícios e construa uma aplicação de tarefas.",
             },
         },
     },

@@ -2,7 +2,7 @@
 
 | Material | Licença |
 |---|---|
-| Texto, exercícios, figuras, capa e descrições de Construindo Chatbots, Construindo Agentes de IA, Modelos de Linguagem com Python, Regressão Linear com Python e Introdução à Programação em Java | © Giseldo Neo e Alana Neo. Todos os direitos reservados. |
+| Texto, exercícios, figuras, capa e descrições de Construindo Chatbots, Construindo Agentes de IA, Modelos de Linguagem com Python, Regressão Linear com Python, Introdução à Programação em Java e Introdução a JavaScript | © Giseldo Neo e Alana Neo. Todos os direitos reservados. |
 | Noções de Matemática Discreta aplicada à Matemática Financeira | © Aldo Agustinho Alves e Giseldo da Silva Neo. Todos os direitos reservados. |
 | Fundamentos de Matemática para Aprendizagem de Máquina | © Giseldo Neo e Enno Nagel. Todos os direitos reservados. |
 | Código do site e dos scripts | [Apache License 2.0](LICENSE-CODE), com os avisos de [NOTICE](NOTICE) |

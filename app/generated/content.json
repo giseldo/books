@@ -2798,6 +2798,233 @@
     }
    ],
    "cover": "assets/introducao-a-programacao-em-java/cover.png"
+  },
+  {
+   "course_key": "introducao-a-javascript",
+   "language": "pt",
+   "title": "Introdução a JavaScript",
+   "subtitle": "Uma abordagem autorregulada",
+   "description": "Aprenda JavaScript no navegador e no Node.js, pratique com exercícios e construa uma aplicação de tarefas.",
+   "authors": [
+    "Alana Neo",
+    "Giseldo Neo"
+   ],
+   "code_url": "https://github.com/giseldo/livro-javascript",
+   "links": [],
+   "module_count": 19,
+   "characters": 126124,
+   "modules": [
+    {
+     "id": "introducao-a-javascript:pt:overview",
+     "module_key": "overview",
+     "position": 1,
+     "number": "",
+     "title": "Bem-vindo",
+     "content_file": "introducao-a-javascript/pt/overview.md",
+     "content_hash": "db54e921b14ca78be9bbe1dcb8bece2c8ea7c31e9f907478d0e69c71a1c24622",
+     "characters": 2328,
+     "image_count": 4
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-01",
+     "module_key": "chapter-01",
+     "position": 2,
+     "number": "1",
+     "title": "Introdução",
+     "content_file": "introducao-a-javascript/pt/chapter-01.md",
+     "content_hash": "9d0e65f8338cd87fde43686dd2ff14633217eda76498baecad30b40f91d980fb",
+     "characters": 2770,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-02",
+     "module_key": "chapter-02",
+     "position": 3,
+     "number": "2",
+     "title": "O que é JavaScript?",
+     "content_file": "introducao-a-javascript/pt/chapter-02.md",
+     "content_hash": "8f0e238cdd2bdf0a34ac53679bed36fca8945614c282c724c92f319443f0bada",
+     "characters": 2471,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-03",
+     "module_key": "chapter-03",
+     "position": 4,
+     "number": "3",
+     "title": "Variáveis e Tipos",
+     "content_file": "introducao-a-javascript/pt/chapter-03.md",
+     "content_hash": "2763d3412c1d14a690fda0071635a6c6bef9cbe77a7f94d2ac9314c0177515fa",
+     "characters": 5149,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-04",
+     "module_key": "chapter-04",
+     "position": 5,
+     "number": "4",
+     "title": "Operadores e Estruturas de Controle",
+     "content_file": "introducao-a-javascript/pt/chapter-04.md",
+     "content_hash": "8c2cb0417a6e752996fd6984dacb7a234b6ba1418702bfe3c56a1a651ff07175",
+     "characters": 2841,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-05",
+     "module_key": "chapter-05",
+     "position": 6,
+     "number": "5",
+     "title": "Funções",
+     "content_file": "introducao-a-javascript/pt/chapter-05.md",
+     "content_hash": "d50e742b2e1fe0bcb11df52da2dfbd98b08bee7d6c45681665ffaaf826962f10",
+     "characters": 4105,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-06",
+     "module_key": "chapter-06",
+     "position": 7,
+     "number": "6",
+     "title": "Arrays e Objetos",
+     "content_file": "introducao-a-javascript/pt/chapter-06.md",
+     "content_hash": "cbd2ec824919abdf4acd924f2f898a782e762b4badc1c8507e88dab7e3f05b0b",
+     "characters": 2999,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-07",
+     "module_key": "chapter-07",
+     "position": 8,
+     "number": "7",
+     "title": "Vetores, Matrizes, Fila e Pilha",
+     "content_file": "introducao-a-javascript/pt/chapter-07.md",
+     "content_hash": "67b78109aac664772b8e49c1a27224d673d0a5efbb33d2ac7b4390a7df5a5043",
+     "characters": 4143,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-08",
+     "module_key": "chapter-08",
+     "position": 9,
+     "number": "8",
+     "title": "Funções, Blocos, Procedimentos, Módulos e Parâmetros",
+     "content_file": "introducao-a-javascript/pt/chapter-08.md",
+     "content_hash": "edd4e6239a07997fe68ed77d7b865d50755d76a5a4697b8f93643b24c4673472",
+     "characters": 3202,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-09",
+     "module_key": "chapter-09",
+     "position": 10,
+     "number": "9",
+     "title": "POO e Módulos",
+     "content_file": "introducao-a-javascript/pt/chapter-09.md",
+     "content_hash": "7af012f989cd9cdade1ac5caedcdc36c795bb321890447afc1df6b43cfd88aa2",
+     "characters": 3357,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-10",
+     "module_key": "chapter-10",
+     "position": 11,
+     "number": "10",
+     "title": "DOM e Eventos",
+     "content_file": "introducao-a-javascript/pt/chapter-10.md",
+     "content_hash": "03a78793dad87cd06ef013038883fee13bc424ac97bab5089d913e9f6fa6ab99",
+     "characters": 2970,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-11",
+     "module_key": "chapter-11",
+     "position": 12,
+     "number": "11",
+     "title": "Assincronismo e APIs",
+     "content_file": "introducao-a-javascript/pt/chapter-11.md",
+     "content_hash": "0af37383f11403269ba3fd508906aa381891fb8e5b836e24080f7fb4344bb4aa",
+     "characters": 2943,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-12",
+     "module_key": "chapter-12",
+     "position": 13,
+     "number": "12",
+     "title": "Testes e Boas Práticas",
+     "content_file": "introducao-a-javascript/pt/chapter-12.md",
+     "content_hash": "6d9f366359e90f874e4d3fc44e37bf9f40194c075edd6df1fe46abdbb81beee5",
+     "characters": 2591,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-13",
+     "module_key": "chapter-13",
+     "position": 14,
+     "number": "13",
+     "title": "Projeto Final Integrador",
+     "content_file": "introducao-a-javascript/pt/chapter-13.md",
+     "content_hash": "ec426222c654136d0a7a1332916b3aff456e04e0328ed5a50f48349cf4e5c6ab",
+     "characters": 3177,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-14",
+     "module_key": "chapter-14",
+     "position": 15,
+     "number": "14",
+     "title": "Introdução ao Node.js",
+     "content_file": "introducao-a-javascript/pt/chapter-14.md",
+     "content_hash": "1a757b2778a41b09681c3f4e25b8ce6e23c7c3ba150b11fbb1da6491b13a8100",
+     "characters": 21211,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-15",
+     "module_key": "chapter-15",
+     "position": 16,
+     "number": "15",
+     "title": "Gerenciamento de Pacotes com npm/Yarn",
+     "content_file": "introducao-a-javascript/pt/chapter-15.md",
+     "content_hash": "de797dc4255e466e167368806e01b4bd4972b89972a01ed6ee901e818b3173b9",
+     "characters": 18744,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-16",
+     "module_key": "chapter-16",
+     "position": 17,
+     "number": "16",
+     "title": "Projeto Prático - Servidor HTTP Simples",
+     "content_file": "introducao-a-javascript/pt/chapter-16.md",
+     "content_hash": "a7a8efd8736c8044b8536ef4be23381acdb863c3b03ea7d6f0e7e2dbf44ea14e",
+     "characters": 17662,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-javascript:pt:chapter-17",
+     "module_key": "chapter-17",
+     "position": 18,
+     "number": "17",
+     "title": "Módulos e CommonJS vs. ES Modules",
+     "content_file": "introducao-a-javascript/pt/chapter-17.md",
+     "content_hash": "f8cd65b668737ebdcbe324bea8e9c776e87999d5a3109a934b0cc13df73ed5bb",
+     "characters": 20943,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-javascript:pt:authors",
+     "module_key": "authors",
+     "position": 19,
+     "number": "",
+     "title": "Sobre os autores",
+     "content_file": "introducao-a-javascript/pt/authors.md",
+     "content_hash": "15cefee8ad57d97829b4c5204bae550a079b3e9a98aad1a9ab1b8ae4b5789813",
+     "characters": 2518,
+     "image_count": 0
+    }
+   ],
+   "cover": "assets/introducao-a-javascript/cover.png"
   }
  ]
 }

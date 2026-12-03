@@ -13,6 +13,7 @@ Livros publicados:
 - **Fundamentos de Matemática para Aprendizagem de Máquina / Mathematical Foundations for Machine Learning**, de Giseldo Neo e Enno Nagel.
 - **Flutter Básico**, em português.
 - **Introdução à Programação em Java / Introduction to Programming in Java**
+- **Introdução a JavaScript**, em português.
 
 ## Desenvolvimento
 
@@ -47,6 +48,7 @@ livro e importe novamente. Depois, faça o commit do resultado.
   Fundamentos: capítulos Quarto na ordem de `_quarto.yml`, com exercícios e gabaritos mantidos no texto.
   Flutter Básico: `index.qmd` e os capítulos e apêndices de `_quarto.yml`, com exercícios e respostas sugeridas no texto.
   Java: `index.qmd` e os capítulos Quarto de `_quarto.yml`, com respostas no apêndice e exemplos Java para baixar.
+  JavaScript: `index.qmd` e os capítulos Quarto de `_quarto.yml`, com exercícios e exemplos no texto.
 - Exercícios: cada seção `\section{Exercícios}` (ou `Exercises`) vira um quiz.
 - Gabarito: uma linha de comentário como `% B` logo depois das alternativas.
   Sem ela, a questão aparece sem correção. Questões sem alternativas são dissertativas.

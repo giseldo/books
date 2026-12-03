@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330">
+<g transform="translate(10, 5)">
+  <rect x="0.0" y="0.0" width="300.0" height="320.0" fill="#FFFDF7" stroke="#111" stroke-width="2.5" rx="10"/>
+  <text x="12.0" y="22.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#8a7b6a" text-anchor="start">Quadrinho 1</text>
+  <rect x="15.0" y="25.0" width="270.0" height="80.0" fill="#ffffff" stroke="#111" stroke-width="2.5" rx="12"/>
+<path d="M 140.0 105 L 160.0 105 L 150.0 115 Z" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<text x="150.0" y="51.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">Se nota &gt;= 6,</text>
+<text x="150.0" y="69.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">aprovado! Senão...</text>
+<text x="150.0" y="87.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">recuperação.</text>
+<ellipse cx="150.0" cy="270.0" rx="20" ry="4" fill="#E0E0E0"/>
+<rect x="132.0" y="218.0" width="36.0" height="48.0" fill="#FFB74D" stroke="#111" stroke-width="2.5" rx="10"/>
+<circle cx="150.0" cy="200.0" r="20" fill="#FFE0B2" stroke="#111" stroke-width="2.5"/>
+<path d="M 131 195 A 19 19 0 0 1 169 195 L 164 188 L 136 188 Z" fill="#5D4037"/>
+<circle cx="143.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<circle cx="157.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<path d="M 143 208 Q 150 215 157 208" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M 132 232 L 120 220" fill="none" stroke="#111" stroke-width="3"/>
+<path d="M 168 232 L 180 220" fill="none" stroke="#111" stroke-width="3"/>
+</g>
+<g transform="translate(330, 5)">
+  <rect x="0.0" y="0.0" width="300.0" height="320.0" fill="#FFFDF7" stroke="#111" stroke-width="2.5" rx="10"/>
+  <text x="12.0" y="22.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#8a7b6a" text-anchor="start">Quadrinho 2</text>
+  <rect x="15.0" y="25.0" width="270.0" height="80.0" fill="#ffffff" stroke="#111" stroke-width="2.5" rx="12"/>
+<path d="M 140.0 105 L 160.0 105 L 150.0 115 Z" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<text x="150.0" y="51.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">E se repetirmos até</text>
+<text x="150.0" y="69.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">acertar? O for resolve</text>
+<text x="150.0" y="87.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">em três linhas!</text>
+<rect x="25.0" y="130.0" width="250.0" height="58.0" fill="#263238" stroke="#111" stroke-width="2" rx="6"/>
+<text x="35.0" y="146.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">for (let i=0; i&lt;5; i++) {</text>
+<text x="35.0" y="162.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">  console.log(i)</text>
+<text x="35.0" y="178.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">}</text>
+</g>
+<g transform="translate(650, 5)">
+  <rect x="0.0" y="0.0" width="300.0" height="320.0" fill="#FFFDF7" stroke="#111" stroke-width="2.5" rx="10"/>
+  <text x="12.0" y="22.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#8a7b6a" text-anchor="start">Quadrinho 3</text>
+  <rect x="20.0" y="35.0" width="260.0" height="106.0" fill="#263238" stroke="#111" stroke-width="2" rx="6"/>
+<text x="30.0" y="51.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">const hora = 18</text>
+<text x="30.0" y="67.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">if (hora &lt; 12) {</text>
+<text x="30.0" y="83.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">  console.log(&#x27;Bom dia&#x27;)</text>
+<text x="30.0" y="99.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">} else {</text>
+<text x="30.0" y="115.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">  console.log(&#x27;Boa tarde&#x27;)</text>
+<text x="30.0" y="131.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">}</text>
+<ellipse cx="240.0" cy="265.0" rx="20" ry="4" fill="#E0E0E0"/>
+<rect x="222.0" y="213.0" width="36.0" height="48.0" fill="#FF8A65" stroke="#111" stroke-width="2.5" rx="10"/>
+<circle cx="240.0" cy="195.0" r="20" fill="#FFE0B2" stroke="#111" stroke-width="2.5"/>
+<path d="M 221 190 A 19 19 0 0 1 259 190 L 254 183 L 226 183 Z" fill="#5D4037"/>
+<circle cx="233.0" cy="193.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<circle cx="247.0" cy="193.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<path d="M 233 203 Q 240 210 247 203" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M 222 227 L 210 215" fill="none" stroke="#111" stroke-width="3"/>
+<path d="M 258 227 L 270 215" fill="none" stroke="#111" stroke-width="3"/>
+<text x="60.0" y="270.0" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f1f1f" text-anchor="middle">Boa noite?</text>
+</g>
+</svg>

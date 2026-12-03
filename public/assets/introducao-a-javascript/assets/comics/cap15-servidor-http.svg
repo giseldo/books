@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330">
+<g transform="translate(10, 5)">
+  <rect x="0.0" y="0.0" width="300.0" height="320.0" fill="#FFFDF7" stroke="#111" stroke-width="2.5" rx="10"/>
+  <text x="12.0" y="22.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#8a7b6a" text-anchor="start">Quadrinho 1</text>
+  <rect x="15.0" y="25.0" width="270.0" height="80.0" fill="#ffffff" stroke="#111" stroke-width="2.5" rx="12"/>
+<path d="M 140.0 105 L 160.0 105 L 150.0 115 Z" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<text x="150.0" y="51.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">Servidor é como uma</text>
+<text x="150.0" y="69.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">lanchonete: recebe o</text>
+<text x="150.0" y="87.5" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">pedido e responde.</text>
+<ellipse cx="150.0" cy="270.0" rx="20" ry="4" fill="#E0E0E0"/>
+<rect x="132.0" y="218.0" width="36.0" height="48.0" fill="#FFB74D" stroke="#111" stroke-width="2.5" rx="10"/>
+<circle cx="150.0" cy="200.0" r="20" fill="#FFE0B2" stroke="#111" stroke-width="2.5"/>
+<path d="M 131 195 A 19 19 0 0 1 169 195 L 164 188 L 136 188 Z" fill="#5D4037"/>
+<circle cx="143.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<circle cx="157.0" cy="198.0" r="2.6" fill="#111" stroke="#111" stroke-width="2.5"/>
+<path d="M 143 208 Q 150 215 157 208" fill="none" stroke="#111" stroke-width="2"/>
+<path d="M 132 232 L 120 220" fill="none" stroke="#111" stroke-width="3"/>
+<path d="M 168 232 L 180 220" fill="none" stroke="#111" stroke-width="3"/>
+</g>
+<g transform="translate(330, 5)">
+  <rect x="0.0" y="0.0" width="300.0" height="320.0" fill="#FFFDF7" stroke="#111" stroke-width="2.5" rx="10"/>
+  <text x="12.0" y="22.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#8a7b6a" text-anchor="start">Quadrinho 2</text>
+  <rect x="15.0" y="20.0" width="270.0" height="90.0" fill="#263238" stroke="#111" stroke-width="2" rx="6"/>
+<text x="25.0" y="36.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">http.createServer(</text>
+<text x="25.0" y="52.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">  (req, res) =&gt; {</text>
+<text x="25.0" y="68.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">  res.end(&#x27;Olá!&#x27;)</text>
+<text x="25.0" y="84.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">})</text>
+<text x="25.0" y="100.0" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="normal" fill="#E8F5E9" text-anchor="start">.listen(3000)</text>
+<text x="150.0" y="185.0" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="normal" fill="#1f1f1f" text-anchor="middle">Pedido: GET /</text>
+<text x="150.0" y="205.0" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f1f1f" text-anchor="middle">Resposta: 200 Olá!</text>
+</g>
+<g transform="translate(650, 5)">
+  <rect x="0.0" y="0.0" width="300.0" height="320.0" fill="#FFFDF7" stroke="#111" stroke-width="2.5" rx="10"/>
+  <text x="12.0" y="22.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="bold" fill="#8a7b6a" text-anchor="start">Quadrinho 3</text>
+  <ellipse cx="70.0" cy="280.0" rx="22" ry="5" fill="#E0E0E0"/>
+<rect x="48.0" y="220.0" width="44.0" height="56.0" fill="#29B6F6" stroke="#111" stroke-width="2.5" rx="8"/>
+<rect x="54.0" y="196.0" width="32.0" height="24.0" fill="#29B6F6" stroke="#111" stroke-width="2.5" rx="6"/>
+<path d="M 70 196 L 70 186" fill="none" stroke="#111" stroke-width="3"/>
+<circle cx="70.0" cy="184.0" r="4" fill="#FF5252" stroke="#111" stroke-width="2.5"/>
+<circle cx="64.0" cy="206.0" r="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<circle cx="76.0" cy="206.0" r="4" fill="#fff" stroke="#111" stroke-width="2.5"/>
+<circle cx="64.0" cy="206.0" r="2" fill="#111" stroke="#111" stroke-width="2.5"/>
+<circle cx="76.0" cy="206.0" r="2" fill="#111" stroke="#111" stroke-width="2.5"/>
+<rect x="61.0" y="216.0" width="18.0" height="4.0" fill="#111" stroke="#111" stroke-width="2.5" rx="2"/>
+<rect x="85.0" y="25.0" width="205.0" height="85.0" fill="#ffffff" stroke="#111" stroke-width="2.5" rx="12"/>
+<path d="M 177.5 110 L 197.5 110 L 187.5 120 Z" fill="#ffffff" stroke="#111" stroke-width="2.5"/>
+<text x="187.5" y="54.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">Rota desconhecida?</text>
+<text x="187.5" y="72.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">Resposta educada:</text>
+<text x="187.5" y="90.0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f1f1f" text-anchor="middle">404!</text>
+<text x="220.0" y="230.0" font-family="'Segoe UI', Arial, sans-serif" font-size="24" font-weight="bold" fill="#D32F2F" text-anchor="middle">404</text>
+</g>
+</svg>

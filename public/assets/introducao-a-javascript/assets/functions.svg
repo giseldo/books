@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="120">
+  <!-- Ícone de funções (engenhagem) -->
+  <!-- Engrenagem 1 -->
+  <rect x="20" y="20" width="20" height="20" fill="#FF5722" rx="2"/>
+  <rect x="25" y="15" width="10" height="10" fill="#FF5722" rx="2"/>
+  <rect x="25" y="35" width="10" height="10" fill="#FF5722" rx="2"/>
+  <rect x="15" y="25" width="10" height="10" fill="#FF5722" rx="2"/>
+  <rect x="35" y="25" width="10" height="10" fill="#FF5722" rx="2"/>
+  <rect x="20" y="20" width="20" height="20" fill="none" stroke="#FFFFFF" stroke-width="2" rx="2"/>
+  
+  <!-- Engrenagem 2 -->
+  <rect x="50" y="30" width="20" height="20" fill="#00BFFF" rx="2"/>
+  <rect x="55" y="25" width="10" height="10" fill="#00BFFF" rx="2"/>
+  <rect x="55" y="45" width="10" height="10" fill="#00BFFF" rx="2"/>
+  <rect x="45" y="35" width="10" height="10" fill="#00BFFF" rx="2"/>
+  <rect x="65" y="35" width="10" height="10" fill="#00BFFF" rx="2"/>
+  <rect x="50" y="30" width="20" height="20" fill="none" stroke="#FFFFFF" stroke-width="2" rx="2"/>
+  
+  <!-- Setas (fluxo) -->
+  <rect x="40" y="35" width="10" height="5" fill="#000000"/>
+  <polygon points="35,40 40,35 40,45" fill="#000000"/>
+</svg>
