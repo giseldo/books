@@ -11,6 +11,7 @@ Livros publicados:
 - **Noções de Matemática Discreta / An Introduction to Discrete Mathematics**, de Aldo Agustinho Alves e Giseldo da Silva Neo.
 - **Regressão Linear com Python / Linear Regression with Python**
 - **Fundamentos de Matemática para Aprendizagem de Máquina / Mathematical Foundations for Machine Learning**, de Giseldo Neo e Enno Nagel.
+- **Flutter Básico**, em português.
 
 ## Desenvolvimento
 
@@ -43,6 +44,7 @@ livro e importe novamente. Depois, faça o commit do resultado.
   Matemática Discreta: `main.tex` e `en/main.tex`, com gabarito lido do quadro de respostas.
   Regressão Linear: `reg.tex` e `en/linear-regression-with-python.tex`, com gabarito lido da lista de respostas.
   Fundamentos: capítulos Quarto na ordem de `_quarto.yml`, com exercícios e gabaritos mantidos no texto.
+  Flutter Básico: `index.qmd` e os capítulos e apêndices de `_quarto.yml`, com exercícios e respostas sugeridas no texto.
 - Exercícios: cada seção `\section{Exercícios}` (ou `Exercises`) vira um quiz.
 - Gabarito: uma linha de comentário como `% B` logo depois das alternativas.
   Sem ela, a questão aparece sem correção. Questões sem alternativas são dissertativas.

@@ -3,7 +3,7 @@
 
 Uso:  npm run import:book -- [livro] [pasta]
 
-  livro  chatbots, agentes, modelos, discreta, regressao ou fundamentos; sem ele, importa todos
+  livro  chatbots, agentes, modelos, discreta, regressao, fundamentos ou flutter; sem ele, importa todos
   pasta  pasta do livro; por padrão, a pasta de origem configurada em BOOKS
 
 A pasta do livro é apenas lida. Requer pandoc; o desenho em TikZ também requer
@@ -31,6 +31,8 @@ ROLES = {
     "agradecimentos": "acknowledgments", "acknowledgments": "acknowledgments",
     "acknowledgements": "acknowledgments", "cap:gabarito": "answer-key",
     "references-web": "references",
+    "comandos-uteis": "comandos-uteis", "respostas-sugeridas": "respostas-sugeridas", "glossario": "glossario",
+    "proximos-passos": "proximos-passos",
     "informações-adicionais": "additional-information",
     "sobre-os-autores": "authors", "about-the-authors": "authors", "references": "references",
 }
@@ -175,13 +177,13 @@ def load_regressao(root, language):
     return text, answers
 
 
-def load_quarto(root, language):
+def load_quarto(root, language, directory="sections"):
     """Junta os capítulos Quarto, na ordem do _quarto.yml, em um só Markdown. Não há gabarito."""
     base = root if language == "pt" else root / "en"
-    order = re.findall(r"(?m)^[ \t]*-[ \t]+(sections/[^\n]+?\.qmd)[ \t]*$", (base / "_quarto.yml").read_text(encoding="utf-8"))
+    order = re.findall(rf"(?m)^[ \t]*-[ \t]+({directory}/[^\n]+?\.qmd)[ \t]*$", (base / "_quarto.yml").read_text(encoding="utf-8"))
     if not order:
         raise RuntimeError(f"[{language}] nenhum capítulo em {base / '_quarto.yml'}")
-    prefix = "sections" if language == "pt" else "en/sections"
+    prefix = directory if language == "pt" else f"en/{directory}"
     chapters = []
     for name in order:
         text = (base / name).read_text(encoding="utf-8")
@@ -213,6 +215,28 @@ def load_fundamentos(root, language):
                   lambda m: f"$$\n{m[2]}\\label{{{m[1] or m[3]}}}\n$$" if m[1] or m[3] else m[0], text)
     text = re.sub(r"(?<![\w@])@(eq-[\w-]+)", lambda m: f"[{m[1]}](#{m[1]})", text)
     return f"# {heading} {{#overview .unnumbered}}\n\n{overview.strip()}\n\n{text}", {}
+
+
+def load_flutter(root, language):
+    text, _ = load_quarto(root, language, "capitulos")
+    overview = (root / "index.qmd").read_text(encoding="utf-8").split("---", 2)[-1]
+    destinations = {
+        "proximos-passos": ("Próximos passos", "proximos-passos"),
+        "a-comandos": ("Comandos úteis", "comandos-uteis"),
+        "b-respostas": ("Respostas sugeridas", "respostas-sugeridas"),
+        "c-glossario": ("Glossário", "glossario"),
+    }
+    for title, key in destinations.values():
+        text = re.sub(rf"(?m)^# {re.escape(title)}[ \t]*$", f"# {title} {{#{key} .unnumbered}}", text)
+
+    def book_link(match):
+        name = match[1]
+        number = re.match(r"(\d+)-", name)
+        key = f"chapter-{int(number[1]):02d}" if number else destinations[name][1]
+        return f"](book:{key})"
+
+    text = f"# Boas-vindas {{#overview .unnumbered}}\n\n{overview.strip()}\n\n{text}"
+    return re.sub(r"\]\((?:capitulos/)?([\w-]+)\.qmd\)", book_link, text), {}
 
 
 BOOKS = {
@@ -327,6 +351,19 @@ BOOKS = {
                 "title": "Mathematical Foundations for Machine Learning",
                 "subtitle": "Mathematical Foundations for LLMs",
                 "description": "Learning, generalization, linear hypotheses and transformations, neural networks, and recurrent networks.",
+            },
+        },
+    },
+    "flutter": {
+        "key": "flutter-basico", "folder": "Flutter Básico", "load": load_flutter, "format": "markdown",
+        "authors": ["Guia prático"],
+        "code_url": "",
+        "cover": {"pt": "capa.png"},
+        "editions": {
+            "pt": {
+                "title": "Flutter Básico",
+                "subtitle": "Do primeiro widget ao primeiro aplicativo",
+                "description": "Aprenda Dart e Flutter, construa interfaces e desenvolva um aplicativo de tarefas com armazenamento local.",
             },
         },
     },
@@ -1005,7 +1042,7 @@ def main():
             target = SITE / "public" / folder / book["key"]
             if target.exists():
                 shutil.rmtree(target)
-        for language in ("pt", "en"):
+        for language in book["editions"]:
             course, entries = Edition(book, root, language).export()
             cover = root / book["cover"][language]
             shared_cover = cover == root / book["cover"]["pt"]

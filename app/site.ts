@@ -65,6 +65,9 @@ export function pageMetadata(route: PageRoute) {
 /** Só há tradução quando a mesma página existe no outro idioma. */
 export function translationOf(route: PageRoute): PageRoute {
   const language: Language = route.language === "pt" ? "en" : "pt";
+  if (route.courseKey && !courses.some(course => course.language === language && course.course_key === route.courseKey)) {
+    return { language, courseKey: null, moduleKey: null };
+  }
   const translated = { ...route, language };
   const url = new URL(buildLocation(language, route.courseKey, route.moduleKey, route.section), siteOrigin);
   return parseUrl(url).notFound ? { language, courseKey: route.courseKey, moduleKey: null } : translated;

@@ -21,7 +21,7 @@ function writePage(route) {
   const translation = translationOf(route);
   const translated = pageMetadata(translation);
   // Só declara hreflang quando a outra edição tem a página equivalente.
-  const equivalent = translation.moduleKey === route.moduleKey && translation.section === route.section;
+  const equivalent = translation.courseKey === route.courseKey && translation.moduleKey === route.moduleKey && translation.section === route.section;
   const head = [
     '<meta charset="UTF-8">', '<meta name="viewport" content="width=device-width, initial-scale=1.0">',
     `<link rel="icon" href="${basePath}favicon.svg" type="image/svg+xml">`,

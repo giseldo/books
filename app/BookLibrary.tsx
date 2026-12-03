@@ -423,11 +423,11 @@ export function BookLibrary({ initialLanguage = "pt", initialPage, initialMarkdo
             <Code2 size={17} />
             <span className="desktop-label">GitHub</span>
           </a>
-          <a className="language-toggle" href={buildLocation(translation.language, translation.courseKey, translation.moduleKey, translation.section)}
+          {translation.courseKey === courseKey && <a className="language-toggle" href={buildLocation(translation.language, translation.courseKey, translation.moduleKey, translation.section)}
             hrefLang={translation.language} aria-label={t.switchLanguage} aria-disabled={loading}>
             <Languages size={17} />
             {t.otherLanguage}
-          </a>
+          </a>}
         </nav>
       </header>
 

@@ -2030,6 +2030,188 @@
     }
    ],
    "cover": "assets/fundamentos-de-matematica/cover-en.png"
+  },
+  {
+   "course_key": "flutter-basico",
+   "language": "pt",
+   "title": "Flutter Básico",
+   "subtitle": "Do primeiro widget ao primeiro aplicativo",
+   "description": "Aprenda Dart e Flutter, construa interfaces e desenvolva um aplicativo de tarefas com armazenamento local.",
+   "authors": [
+    "Guia prático"
+   ],
+   "code_url": "",
+   "links": [],
+   "module_count": 15,
+   "characters": 131376,
+   "modules": [
+    {
+     "id": "flutter-basico:pt:overview",
+     "module_key": "overview",
+     "position": 1,
+     "number": "",
+     "title": "Boas-vindas",
+     "content_file": "flutter-basico/pt/overview.md",
+     "content_hash": "43a3aeb39934a2292fc3e5459fc2cda5d7f0f6e088a9f94c88f26c719d284681",
+     "characters": 3857,
+     "image_count": 0
+    },
+    {
+     "id": "flutter-basico:pt:chapter-01",
+     "module_key": "chapter-01",
+     "position": 2,
+     "number": "1",
+     "title": "Preparando o ambiente",
+     "content_file": "flutter-basico/pt/chapter-01.md",
+     "content_hash": "04fdbf5ef56f183cb20890ab3598feab1895f7b1dc14ad7421d99188969bd631",
+     "characters": 8966,
+     "image_count": 1
+    },
+    {
+     "id": "flutter-basico:pt:chapter-02",
+     "module_key": "chapter-02",
+     "position": 3,
+     "number": "2",
+     "title": "Dart essencial",
+     "content_file": "flutter-basico/pt/chapter-02.md",
+     "content_hash": "1afd6f4aefe3ab1cb870f35686554dbcc626f92971d71c8388e91af00198855c",
+     "characters": 23801,
+     "image_count": 1
+    },
+    {
+     "id": "flutter-basico:pt:chapter-03",
+     "module_key": "chapter-03",
+     "position": 4,
+     "number": "3",
+     "title": "Pensando em widgets",
+     "content_file": "flutter-basico/pt/chapter-03.md",
+     "content_hash": "8cda8caf997cc4020b67ead506b276fc35cadf5b152cc11c4a5084ed327a9e82",
+     "characters": 9321,
+     "image_count": 1
+    },
+    {
+     "id": "flutter-basico:pt:chapter-04",
+     "module_key": "chapter-04",
+     "position": 5,
+     "number": "4",
+     "title": "Layouts e responsividade",
+     "content_file": "flutter-basico/pt/chapter-04.md",
+     "content_hash": "c8055d83ee1ed82a10ee1a911c637eea51ff35176ff75cd305f227b5cff036dd",
+     "characters": 10601,
+     "image_count": 1
+    },
+    {
+     "id": "flutter-basico:pt:chapter-05",
+     "module_key": "chapter-05",
+     "position": 6,
+     "number": "5",
+     "title": "Estado e interação",
+     "content_file": "flutter-basico/pt/chapter-05.md",
+     "content_hash": "2aabdc77cdea74ba69eef7dacd5c1464d2c8537a4d9beb91e34ff9c668442d96",
+     "characters": 10245,
+     "image_count": 1
+    },
+    {
+     "id": "flutter-basico:pt:chapter-06",
+     "module_key": "chapter-06",
+     "position": 7,
+     "number": "6",
+     "title": "Navegação entre telas",
+     "content_file": "flutter-basico/pt/chapter-06.md",
+     "content_hash": "a44720310058aa23c9d66cf3471d1947117e1a837e76578b9b178b907c83f948",
+     "characters": 9694,
+     "image_count": 0
+    },
+    {
+     "id": "flutter-basico:pt:chapter-07",
+     "module_key": "chapter-07",
+     "position": 8,
+     "number": "7",
+     "title": "Formulários e validação",
+     "content_file": "flutter-basico/pt/chapter-07.md",
+     "content_hash": "ed43a330fbd0739c3ffecddaaed0766633022daf5c65555fc65ecf78c0597836",
+     "characters": 11234,
+     "image_count": 0
+    },
+    {
+     "id": "flutter-basico:pt:chapter-08",
+     "module_key": "chapter-08",
+     "position": 9,
+     "number": "8",
+     "title": "Dados da internet",
+     "content_file": "flutter-basico/pt/chapter-08.md",
+     "content_hash": "0ac6bf32ff954db20b950b9a8b66d126d8581b940035bf542f32e35cdcda3c12",
+     "characters": 10324,
+     "image_count": 0
+    },
+    {
+     "id": "flutter-basico:pt:chapter-09",
+     "module_key": "chapter-09",
+     "position": 10,
+     "number": "9",
+     "title": "Persistência local",
+     "content_file": "flutter-basico/pt/chapter-09.md",
+     "content_hash": "1b3c7f7038b6524c15f11c0da558eeb0c28f3bddc5c739967416ec3e3ca98a84",
+     "characters": 9891,
+     "image_count": 0
+    },
+    {
+     "id": "flutter-basico:pt:chapter-10",
+     "module_key": "chapter-10",
+     "position": 11,
+     "number": "10",
+     "title": "Projeto final: Minhas Tarefas",
+     "content_file": "flutter-basico/pt/chapter-10.md",
+     "content_hash": "a62340c06d850f13f6f8887ff160d1e1b73d19f4453cd71b2104f4f7217c131c",
+     "characters": 15247,
+     "image_count": 1
+    },
+    {
+     "id": "flutter-basico:pt:proximos-passos",
+     "module_key": "proximos-passos",
+     "position": 12,
+     "number": "",
+     "title": "Próximos passos",
+     "content_file": "flutter-basico/pt/proximos-passos.md",
+     "content_hash": "22c9895bfb871cb72de9ec70e3315ce8c0df09fbaae8f995d7af79e9da3bf993",
+     "characters": 1780,
+     "image_count": 0
+    },
+    {
+     "id": "flutter-basico:pt:comandos-uteis",
+     "module_key": "comandos-uteis",
+     "position": 13,
+     "number": "",
+     "title": "Comandos úteis",
+     "content_file": "flutter-basico/pt/comandos-uteis.md",
+     "content_hash": "ecd18182897afaea15f95af66d89acd2cdddee18136e90876fc7da7940b29679",
+     "characters": 1138,
+     "image_count": 0
+    },
+    {
+     "id": "flutter-basico:pt:respostas-sugeridas",
+     "module_key": "respostas-sugeridas",
+     "position": 14,
+     "number": "",
+     "title": "Respostas sugeridas",
+     "content_file": "flutter-basico/pt/respostas-sugeridas.md",
+     "content_hash": "2b176d67073539d727c2afd84e00d2ab0fceaa97bb866bbfc85c641c672825d7",
+     "characters": 2609,
+     "image_count": 0
+    },
+    {
+     "id": "flutter-basico:pt:glossario",
+     "module_key": "glossario",
+     "position": 15,
+     "number": "",
+     "title": "Glossário",
+     "content_file": "flutter-basico/pt/glossario.md",
+     "content_hash": "e036be6785603d4d8802241f51abd6f73d70e31b9e8bf1247879bf2818a22d57",
+     "characters": 2668,
+     "image_count": 0
+    }
+   ],
+   "cover": "assets/flutter-basico/cover.png"
   }
  ]
 }
