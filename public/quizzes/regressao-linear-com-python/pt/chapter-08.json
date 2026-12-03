@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-08",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual é o primeiro passo na implementação de um modelo de regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Avaliação do modelo usando métricas como MSE e $R^2$."
+    },
+    {
+     "value": "B",
+     "text": "Dividir o conjunto de dados em treinamento e teste."
+    },
+    {
+     "value": "C",
+     "text": "Importar as bibliotecas necessárias e carregar os dados."
+    },
+    {
+     "value": "D",
+     "text": "Visualizar os resultados do modelo em um gráfico de dispersão."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "2",
+   "prompt": "Qual biblioteca do Python é mais comumente usada para implementar modelos de regressão linear de maneira simples e eficiente?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Matplotlib"
+    },
+    {
+     "value": "B",
+     "text": "TensorFlow"
+    },
+    {
+     "value": "C",
+     "text": "Scikit-learn"
+    },
+    {
+     "value": "D",
+     "text": "NumPy"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "Ao dividir os dados em conjuntos de treinamento e teste, qual proporção é frequentemente usada para garantir a eficácia do modelo?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "90% treinamento e 10% teste"
+    },
+    {
+     "value": "B",
+     "text": "80% treinamento e 20% teste"
+    },
+    {
+     "value": "C",
+     "text": "70% treinamento e 30% teste"
+    },
+    {
+     "value": "D",
+     "text": "50% treinamento e 50% teste"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "Qual das seguintes etapas é essencial após treinar um modelo de regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Imputação de dados ausentes."
+    },
+    {
+     "value": "B",
+     "text": "Fazer previsões no conjunto de teste e avaliar o desempenho do modelo."
+    },
+    {
+     "value": "C",
+     "text": "Normalização dos dados de entrada."
+    },
+    {
+     "value": "D",
+     "text": "Agrupamento dos dados em clusters."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "Qual é a função do método `fit()` na biblioteca Scikit-learn?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Ele ajusta os dados ao gráfico para visualização."
+    },
+    {
+     "value": "B",
+     "text": "Ele divide os dados em conjuntos de treinamento e teste."
+    },
+    {
+     "value": "C",
+     "text": "Ele treina o modelo de regressão linear com os dados de entrada fornecidos."
+    },
+    {
+     "value": "D",
+     "text": "Ele avalia a precisão do modelo treinado."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

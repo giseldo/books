@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-13",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Which Python library is widely used for manipulating tabular data before implementing linear regression models?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "NumPy"
+    },
+    {
+     "value": "B",
+     "text": "Matplotlib"
+    },
+    {
+     "value": "C",
+     "text": "Pandas"
+    },
+    {
+     "value": "D",
+     "text": "Seaborn"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "2",
+   "prompt": "What is a significant advantage of using the Scikit-learn library to implement linear regression models?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "It automatically generates detailed visualizations of the data."
+    },
+    {
+     "value": "B",
+     "text": "It offers a simple and consistent interface for implementing and evaluating Machine Learning models."
+    },
+    {
+     "value": "C",
+     "text": "It requires less data to be effective compared to other libraries."
+    },
+    {
+     "value": "D",
+     "text": "It is more computationally efficient than all other Python packages."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "When using the `lm` function in the R language, what task are you performing?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Applying a clustering model to group data."
+    },
+    {
+     "value": "B",
+     "text": "Running a logistic regression model for categorical data."
+    },
+    {
+     "value": "C",
+     "text": "Fitting a linear regression model to predict a dependent variable based on independent variables."
+    },
+    {
+     "value": "D",
+     "text": "Creating a scatter plot of the data."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "Which of the following tools is most appropriate for performing distributed computing in linear regression with large volumes of data?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Scikit-learn"
+    },
+    {
+     "value": "B",
+     "text": "TensorFlow"
+    },
+    {
+     "value": "C",
+     "text": "Apache Spark"
+    },
+    {
+     "value": "D",
+     "text": "Keras"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "5",
+   "prompt": "Why is it beneficial to integrate linear regression with deep learning techniques on platforms such as Keras/TensorFlow?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Because linear regression can always replace the need for complex deep learning models."
+    },
+    {
+     "value": "B",
+     "text": "Because it provides a simple, interpretable baseline to compare against the results of more complex models."
+    },
+    {
+     "value": "C",
+     "text": "Because it reduces the processing time of deep learning models."
+    },
+    {
+     "value": "D",
+     "text": "Because it is the only technique that can handle categorical variables."
+    }
+   ],
+   "correct": "B"
+  }
+ ]
+}

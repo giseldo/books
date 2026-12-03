@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-10",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What is feature engineering in linear regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "The process of adding more data to the original dataset."
+    },
+    {
+     "value": "B",
+     "text": "The technique of reducing the number of independent variables in a model."
+    },
+    {
+     "value": "C",
+     "text": "The process of creating new variables from raw data to improve the predictive power of the model."
+    },
+    {
+     "value": "D",
+     "text": "The analysis of residuals to verify model validity."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "2",
+   "prompt": "Which of the following regularization techniques is known for being able to shrink some coefficients all the way to zero, effectively performing feature selection?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Ridge Regression"
+    },
+    {
+     "value": "B",
+     "text": "Lasso Regression"
+    },
+    {
+     "value": "C",
+     "text": "Simple Linear Regression"
+    },
+    {
+     "value": "D",
+     "text": "Logistic Regression"
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "What is the main goal of regularization in linear regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "To increase model complexity so that it fits the training data better."
+    },
+    {
+     "value": "B",
+     "text": "To reduce the Mean Absolute Error (MAE) on new datasets."
+    },
+    {
+     "value": "C",
+     "text": "To prevent overfitting by penalizing large coefficients and improving model generalization."
+    },
+    {
+     "value": "D",
+     "text": "To replace residual analysis in the diagnostic process."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "What is backward elimination in variable selection?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A method that starts with all variables and removes them one by one based on statistical significance tests."
+    },
+    {
+     "value": "B",
+     "text": "A process of adding variables to the model one at a time."
+    },
+    {
+     "value": "C",
+     "text": "A technique for splitting data into training and test sets."
+    },
+    {
+     "value": "D",
+     "text": "A method for normalizing variables before fitting the model."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "5",
+   "prompt": "Why is Elastic Net used in linear regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Because it is faster than other regularization techniques."
+    },
+    {
+     "value": "B",
+     "text": "Because it combines L1 and L2 penalties, making it useful when there are many correlated variables."
+    },
+    {
+     "value": "C",
+     "text": "Because it is the only technique that can handle categorical data."
+    },
+    {
+     "value": "D",
+     "text": "Because it automatically removes all outliers from the dataset."
+    }
+   ],
+   "correct": "B"
+  }
+ ]
+}

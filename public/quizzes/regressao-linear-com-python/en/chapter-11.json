@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-11",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What is the main difference between linear regression and polynomial regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Linear regression predicts categorical variables, whereas polynomial regression predicts continuous variables."
+    },
+    {
+     "value": "B",
+     "text": "Linear regression models linear relationships, whereas polynomial regression can model nonlinear relationships by including polynomial terms of the independent variables."
+    },
+    {
+     "value": "C",
+     "text": "Linear regression requires less data than polynomial regression."
+    },
+    {
+     "value": "D",
+     "text": "Polynomial regression is always more accurate than linear regression."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "In which scenario is logistic regression more appropriate than linear regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "When you want to predict the exact value of a continuous variable."
+    },
+    {
+     "value": "B",
+     "text": "When modeling the relationship between a continuous dependent variable and multiple independent variables."
+    },
+    {
+     "value": "C",
+     "text": "When the dependent variable is categorical, especially binary, and you want to predict the probability of a given event."
+    },
+    {
+     "value": "D",
+     "text": "When there is only one independent variable."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "What is a typical application of linear regression in time series?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Classifying images into specific categories."
+    },
+    {
+     "value": "B",
+     "text": "Modeling trends over time to forecast future values based on historical data."
+    },
+    {
+     "value": "C",
+     "text": "Identifying clusters of similar data points."
+    },
+    {
+     "value": "D",
+     "text": "Reducing the dimensionality of large datasets."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "4",
+   "prompt": "How can polynomial regression be used to improve a model’s fit?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "By reducing model complexity to avoid overfitting."
+    },
+    {
+     "value": "B",
+     "text": "By including higher-order power terms of the independent variables to capture nonlinear relationships."
+    },
+    {
+     "value": "C",
+     "text": "By excluding irrelevant independent variables from the model."
+    },
+    {
+     "value": "D",
+     "text": "By ensuring that all residuals follow a normal distribution."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "What indicates a good fit of a regression model to a time series?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "That the model has many parameters and coefficients."
+    },
+    {
+     "value": "B",
+     "text": "That the model can accurately predict new data without adjustments."
+    },
+    {
+     "value": "C",
+     "text": "That the model fits historical data well and accurately captures temporal trends and patterns."
+    },
+    {
+     "value": "D",
+     "text": "That the model does not need to be validated on new data."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

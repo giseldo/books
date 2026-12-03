@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-12",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Em um estudo de caso de previsão de preços de imóveis, qual das seguintes variáveis é mais provável de ser uma variável independente?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Preço de venda do imóvel."
+    },
+    {
+     "value": "B",
+     "text": "Número de quartos."
+    },
+    {
+     "value": "C",
+     "text": "Avaliação da satisfação do cliente."
+    },
+    {
+     "value": "D",
+     "text": "Comentários sobre a vizinhança."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Qual é o principal benefício de usar a regressão linear para análise de tendências de mercado?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Ela pode prever categorias em vez de valores contínuos."
+    },
+    {
+     "value": "B",
+     "text": "Ela ajuda a entender como múltiplos fatores econômicos afetam o mercado ao longo do tempo."
+    },
+    {
+     "value": "C",
+     "text": "Ela é mais precisa do que todos os outros modelos preditivos."
+    },
+    {
+     "value": "D",
+     "text": "Ela requer menos dados para ser implementada."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Em um estudo de caso de previsão de vendas, por que é importante dividir os dados em conjuntos de treinamento e teste?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Para garantir que o modelo seja testado em dados desconhecidos e para avaliar sua capacidade de generalização."
+    },
+    {
+     "value": "B",
+     "text": "Para aumentar a complexidade do modelo e melhorar sua precisão."
+    },
+    {
+     "value": "C",
+     "text": "Para que o modelo aprenda apenas com os dados de teste."
+    },
+    {
+     "value": "D",
+     "text": "Para reduzir o tempo de processamento durante o treinamento."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "4",
+   "prompt": "No contexto da previsão de vendas usando regressão linear, qual das seguintes ações pode ajudar a melhorar a precisão do modelo?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Ignorar os dados de marketing."
+    },
+    {
+     "value": "B",
+     "text": "Ajustar variáveis de sazonalidade para capturar efeitos periódicos nas vendas."
+    },
+    {
+     "value": "C",
+     "text": "Aumentar o tamanho do conjunto de teste."
+    },
+    {
+     "value": "D",
+     "text": "Utilizar somente dados passados para o treinamento sem validação cruzada."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "Em um estudo de caso de previsão de preços de imóveis, qual seria uma razão para escolher a regressão linear múltipla em vez da regressão linear simples?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque a regressão linear múltipla é mais fácil de interpretar."
+    },
+    {
+     "value": "B",
+     "text": "Porque ela permite modelar a relação entre o preço do imóvel e múltiplas características simultaneamente, como tamanho, localização e idade."
+    },
+    {
+     "value": "C",
+     "text": "Porque ela reduz automaticamente o número de variáveis independentes."
+    },
+    {
+     "value": "D",
+     "text": "Porque a regressão linear múltipla não requer dados processados."
+    }
+   ],
+   "correct": "B"
+  }
+ ]
+}

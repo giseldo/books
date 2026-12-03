@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-02",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What is Linear Regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A technique for classifying data into predefined categories."
+    },
+    {
+     "value": "B",
+     "text": "A statistical method for modeling the relationship between a continuous dependent variable and one or more independent variables."
+    },
+    {
+     "value": "C",
+     "text": "An unsupervised Machine Learning algorithm used for clustering."
+    },
+    {
+     "value": "D",
+     "text": "A technique for forecasting time series based on decomposition models."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "What is the primary goal of Simple Linear Regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Predicting categorical values from independent variables."
+    },
+    {
+     "value": "B",
+     "text": "Finding the straight line that minimizes the sum of the squared differences between observed and predicted values."
+    },
+    {
+     "value": "C",
+     "text": "Estimating the covariance matrix among dependent variables."
+    },
+    {
+     "value": "D",
+     "text": "Applying nonlinear transformations to capture complexities in the data."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Who was one of the pioneers in developing the concept of linear regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Albert Einstein"
+    },
+    {
+     "value": "B",
+     "text": "Francis Galton"
+    },
+    {
+     "value": "C",
+     "text": "Isaac Newton"
+    },
+    {
+     "value": "D",
+     "text": "Ada Lovelace"
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "4",
+   "prompt": "Which of the following options is NOT a typical application of linear regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Predicting real estate prices."
+    },
+    {
+     "value": "B",
+     "text": "Analyzing market trends."
+    },
+    {
+     "value": "C",
+     "text": "Detecting anomalies in large datasets."
+    },
+    {
+     "value": "D",
+     "text": "Forecasting sales."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "5",
+   "prompt": "What is an advantage of Linear Regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "It can model complex nonlinear relationships without additional adjustments."
+    },
+    {
+     "value": "B",
+     "text": "It is easy to interpret and implement, requiring fewer computational resources compared to more complex models."
+    },
+    {
+     "value": "C",
+     "text": "It works exclusively with categorical rather than continuous variables."
+    },
+    {
+     "value": "D",
+     "text": "It always delivers perfect results regardless of the data."
+    }
+   ],
+   "correct": "B"
+  }
+ ]
+}

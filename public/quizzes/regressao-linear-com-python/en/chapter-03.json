@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-03",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "In statistics, linear regression is primarily used to:",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Model nonlinear relationships between independent variables."
+    },
+    {
+     "value": "B",
+     "text": "Infer relationships between a dependent variable and one or more independent variables."
+    },
+    {
+     "value": "C",
+     "text": "Predict categorical values."
+    },
+    {
+     "value": "D",
+     "text": "Reduce the dimensionality of the data."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "The Variance Inflation Factor (VIF) is used to:",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Check the normality of residuals."
+    },
+    {
+     "value": "B",
+     "text": "Assess multicollinearity among independent variables."
+    },
+    {
+     "value": "C",
+     "text": "Determine the significance of regression coefficients."
+    },
+    {
+     "value": "D",
+     "text": "Calculate the learning rate in gradient descent."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "In machine learning, linear regression can be improved through the use of:",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Hypothesis tests and analysis of variance."
+    },
+    {
+     "value": "B",
+     "text": "Regularization, such as Lasso and Ridge."
+    },
+    {
+     "value": "C",
+     "text": "Residual analysis to check homoscedasticity."
+    },
+    {
+     "value": "D",
+     "text": "Cross-validation for statistical inference."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "4",
+   "prompt": "Which of the following methods is scalable to large datasets?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Ordinary Least Squares (OLS)."
+    },
+    {
+     "value": "B",
+     "text": "Analysis of variance."
+    },
+    {
+     "value": "C",
+     "text": "Gradient Descent."
+    },
+    {
+     "value": "D",
+     "text": "$t$-tests and $F$-tests."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "5",
+   "prompt": "What is an advantage of linear regression in the context of Explainable Artificial Intelligence (XAI)?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "The ability to model complex categorical data."
+    },
+    {
+     "value": "B",
+     "text": "Its simplicity and ability to provide an interpretable baseline."
+    },
+    {
+     "value": "C",
+     "text": "The use of deep learning algorithms to predict outcomes."
+    },
+    {
+     "value": "D",
+     "text": "The ability to process large volumes of data rapidly."
+    }
+   ],
+   "correct": "B"
+  }
+ ]
+}

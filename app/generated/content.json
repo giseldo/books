@@ -1364,6 +1364,460 @@
     }
    ],
    "cover": "assets/matematica-discreta/cover-en.jpg"
+  },
+  {
+   "course_key": "regressao-linear-com-python",
+   "language": "pt",
+   "title": "Regressão Linear com Python",
+   "subtitle": "Uma introdução ao aprendizado de máquina",
+   "description": "Fundamentos, implementação e diagnóstico de modelos de regressão linear, com exemplos em Python e scikit-learn.",
+   "authors": [
+    "Giseldo Neo",
+    "Alana Neo"
+   ],
+   "code_url": "",
+   "links": [],
+   "module_count": 19,
+   "characters": 88540,
+   "modules": [
+    {
+     "id": "regressao-linear-com-python:pt:preface",
+     "module_key": "preface",
+     "position": 1,
+     "number": "",
+     "title": "Prefácio",
+     "content_file": "regressao-linear-com-python/pt/preface.md",
+     "content_hash": "e77acef79f18fe8f5fc4c9463247808ee648e5e176a5dc8ce525eb19a2c5151b",
+     "characters": 1167,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:pt:chapter-01",
+     "module_key": "chapter-01",
+     "position": 2,
+     "number": "1",
+     "title": "Introdução",
+     "content_file": "regressao-linear-com-python/pt/chapter-01.md",
+     "content_hash": "fb387c7202c8da501d42fbbe9fe8657c2943c8b1144d0402940887c1cb6fde89",
+     "characters": 16007,
+     "image_count": 7
+    },
+    {
+     "id": "regressao-linear-com-python:pt:chapter-02",
+     "module_key": "chapter-02",
+     "position": 3,
+     "number": "2",
+     "title": "Introdução à Regressão Linear",
+     "content_file": "regressao-linear-com-python/pt/chapter-02.md",
+     "content_hash": "ea52d38c6685261ab0f9decb110505b77ef451688c2b8168cc8856671e100a96",
+     "characters": 10708,
+     "image_count": 1
+    },
+    {
+     "id": "regressao-linear-com-python:pt:chapter-03",
+     "module_key": "chapter-03",
+     "position": 4,
+     "number": "3",
+     "title": "Regressão Linear na Estatística e na AM",
+     "content_file": "regressao-linear-com-python/pt/chapter-03.md",
+     "content_hash": "a64989e5e2264c2b03fee0b5a492a2bd907583980bc0a6a6aea398991c84a934",
+     "characters": 11223,
+     "image_count": 1
+    },
+    {
+     "id": "regressao-linear-com-python:pt:chapter-04",
+     "module_key": "chapter-04",
+     "position": 5,
+     "number": "4",
+     "title": "Fundamentos Matemáticos",
+     "content_file": "regressao-linear-com-python/pt/chapter-04.md",
+     "content_hash": "2040c9390b5833e426f48dd5513c2f7225a5596ec1b6e277f1f8e3137abd527d",
+     "characters": 3056,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:pt:chapter-05",
+     "module_key": "chapter-05",
+     "position": 6,
+     "number": "5",
+     "title": "Tipos de Regressão Linear",
+     "content_file": "regressao-linear-com-python/pt/chapter-05.md",
+     "content_hash": "bc212bf16eef5132b04048db1d899dcb4ffdb133bb45b75abece6c4cb1f09cdb",
+     "characters": 2848,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:pt:chapter-06",
+     "module_key": "chapter-06",
+     "position": 7,
+     "number": "6",
+     "title": "Assunções da Regressão Linear",
+     "content_file": "regressao-linear-com-python/pt/chapter-06.md",
+     "content_hash": "02db1c6f22c233479df9eaf1f2318a49470d94fa56e2743547e5b91328cd6e4d",
+     "characters": 8075,
+     "image_count": 1
+    },
+    {
+     "id": "regressao-linear-com-python:pt:chapter-07",
+     "module_key": "chapter-07",
+     "position": 8,
+     "number": "7",
+     "title": "Métricas de Avaliação",
+     "content_file": "regressao-linear-com-python/pt/chapter-07.md",
+     "content_hash": "71c53b4893c1d88e8de7f0eb2a149aacf05cf6095405b46e2d65823f2ca8b9a9",
+     "characters": 3159,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:pt:chapter-08",
+     "module_key": "chapter-08",
+     "position": 9,
+     "number": "8",
+     "title": "Implementação Prática",
+     "content_file": "regressao-linear-com-python/pt/chapter-08.md",
+     "content_hash": "ced369a6c5fdb04d8fdbe3ecdf05bf6e8cdb3488f60f122c8ed3932b2aa0c759",
+     "characters": 4441,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:pt:chapter-09",
+     "module_key": "chapter-09",
+     "position": 10,
+     "number": "9",
+     "title": "Diagnóstico de Modelos",
+     "content_file": "regressao-linear-com-python/pt/chapter-09.md",
+     "content_hash": "c856d1eaea1ddcd12bb7e448e2ddf1a180e06203625894b260f2dbcb2816de9f",
+     "characters": 4027,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:pt:chapter-10",
+     "module_key": "chapter-10",
+     "position": 11,
+     "number": "10",
+     "title": "Melhorando o Modelo",
+     "content_file": "regressao-linear-com-python/pt/chapter-10.md",
+     "content_hash": "674d3e9ab7ceee2753bb7faf73dfabde71cd972bc37501a5882f71a8be307f4c",
+     "characters": 3492,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:pt:chapter-11",
+     "module_key": "chapter-11",
+     "position": 12,
+     "number": "11",
+     "title": "Aplicações Avançadas",
+     "content_file": "regressao-linear-com-python/pt/chapter-11.md",
+     "content_hash": "da6457f6ed100c9c67b56f3e2a64cbfeaa8f12cff7cfe07667cc9be51e8ff268",
+     "characters": 4129,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:pt:chapter-12",
+     "module_key": "chapter-12",
+     "position": 13,
+     "number": "12",
+     "title": "Estudos de Caso",
+     "content_file": "regressao-linear-com-python/pt/chapter-12.md",
+     "content_hash": "4b456237f8eca69850314d50e9a375a88709f20256ac1e0231d00d731fd4817e",
+     "characters": 3781,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:pt:chapter-13",
+     "module_key": "chapter-13",
+     "position": 14,
+     "number": "13",
+     "title": "Ferramentas e Bibliotecas",
+     "content_file": "regressao-linear-com-python/pt/chapter-13.md",
+     "content_hash": "4bc79a4f11c64ff1446f589659619c55759f8d9421f2973594e2b0415b8f5bed",
+     "characters": 3163,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:pt:chapter-14",
+     "module_key": "chapter-14",
+     "position": 15,
+     "number": "14",
+     "title": "Conclusão e Futuras Perspectivas",
+     "content_file": "regressao-linear-com-python/pt/chapter-14.md",
+     "content_hash": "7be55f01178d08049d89fa6856985ecd5993197591f16e3287c45499dd5b48fa",
+     "characters": 4404,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:pt:answer-key",
+     "module_key": "answer-key",
+     "position": 16,
+     "number": "",
+     "title": "Gabarito dos exercícios",
+     "content_file": "regressao-linear-com-python/pt/answer-key.md",
+     "content_hash": "221dcb7b13f1265269c96054f953557fd9d301a0f7f32513507ed7fb37fe3a75",
+     "characters": 536,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:pt:authors",
+     "module_key": "authors",
+     "position": 17,
+     "number": "",
+     "title": "Sobre os autores",
+     "content_file": "regressao-linear-com-python/pt/authors.md",
+     "content_hash": "db6b5aded1523fc5c4b7e31a8bd88e4e4d34dd765a4bd2b9b33bdc278785e91b",
+     "characters": 1362,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:pt:additional-information",
+     "module_key": "additional-information",
+     "position": 18,
+     "number": "",
+     "title": "Informações Adicionais",
+     "content_file": "regressao-linear-com-python/pt/additional-information.md",
+     "content_hash": "5ec92c0066a4904ec1feb61aa1a9e89b2e346f3b7402c294a3da748cd546fe52",
+     "characters": 265,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:pt:references",
+     "module_key": "references",
+     "position": 19,
+     "number": "",
+     "title": "Referências",
+     "content_file": "regressao-linear-com-python/pt/references.md",
+     "content_hash": "edf3b7f2bbf3c6c13d42371ae6d450b08f8c3d59dc521d8725565a3ff891af3a",
+     "characters": 2697,
+     "image_count": 0
+    }
+   ],
+   "cover": "assets/regressao-linear-com-python/cover.png"
+  },
+  {
+   "course_key": "regressao-linear-com-python",
+   "language": "en",
+   "title": "Linear Regression with Python",
+   "subtitle": "An Introduction to Machine Learning",
+   "description": "Fundamentals, implementation and diagnosis of linear regression models, with examples in Python and scikit-learn.",
+   "authors": [
+    "Giseldo Neo",
+    "Alana Neo"
+   ],
+   "code_url": "",
+   "links": [],
+   "module_count": 19,
+   "characters": 86206,
+   "modules": [
+    {
+     "id": "regressao-linear-com-python:en:preface",
+     "module_key": "preface",
+     "position": 1,
+     "number": "",
+     "title": "Preface",
+     "content_file": "regressao-linear-com-python/en/preface.md",
+     "content_hash": "682cc329bccef7c3dfa81bcc071b74774a1caec03d980e9022c2716f5ae2fe85",
+     "characters": 1140,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:en:chapter-01",
+     "module_key": "chapter-01",
+     "position": 2,
+     "number": "1",
+     "title": "Introduction",
+     "content_file": "regressao-linear-com-python/en/chapter-01.md",
+     "content_hash": "59f829432d58d2e768b57d88a41ac4b0923952c96761b2bd48149c95a0f99d6a",
+     "characters": 15419,
+     "image_count": 7
+    },
+    {
+     "id": "regressao-linear-com-python:en:chapter-02",
+     "module_key": "chapter-02",
+     "position": 3,
+     "number": "2",
+     "title": "Introduction to Linear Regression",
+     "content_file": "regressao-linear-com-python/en/chapter-02.md",
+     "content_hash": "2358b73003e64c4d690d47e3d826ae3c06547bf05bbbf71e645dc38aaaedf97f",
+     "characters": 10300,
+     "image_count": 1
+    },
+    {
+     "id": "regressao-linear-com-python:en:chapter-03",
+     "module_key": "chapter-03",
+     "position": 4,
+     "number": "3",
+     "title": "Linear Regression in Statistics and ML",
+     "content_file": "regressao-linear-com-python/en/chapter-03.md",
+     "content_hash": "2909f83416800eab403cd7681789de9eb4bd5fdcf8c7249246afa475ff330470",
+     "characters": 10999,
+     "image_count": 1
+    },
+    {
+     "id": "regressao-linear-com-python:en:chapter-04",
+     "module_key": "chapter-04",
+     "position": 5,
+     "number": "4",
+     "title": "Mathematical Foundations",
+     "content_file": "regressao-linear-com-python/en/chapter-04.md",
+     "content_hash": "54376265530f6be5d20bef1d37f9c61b72c7a8f6460c749d3b88a250c08cbcdf",
+     "characters": 3096,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:en:chapter-05",
+     "module_key": "chapter-05",
+     "position": 6,
+     "number": "5",
+     "title": "Types of Linear Regression",
+     "content_file": "regressao-linear-com-python/en/chapter-05.md",
+     "content_hash": "e2413b89450bdb1275486f3b309ade6089dadb7d13de0915d00c93211f002d1e",
+     "characters": 2918,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:en:chapter-06",
+     "module_key": "chapter-06",
+     "position": 7,
+     "number": "6",
+     "title": "Assumptions of Linear Regression",
+     "content_file": "regressao-linear-com-python/en/chapter-06.md",
+     "content_hash": "3f71d1e0dfde2b1982c7d2160157de5a6657b9f9b828818cd0d8aaafb6b9ab8c",
+     "characters": 7653,
+     "image_count": 1
+    },
+    {
+     "id": "regressao-linear-com-python:en:chapter-07",
+     "module_key": "chapter-07",
+     "position": 8,
+     "number": "7",
+     "title": "Evaluation Metrics",
+     "content_file": "regressao-linear-com-python/en/chapter-07.md",
+     "content_hash": "475869ae4cf5a641abf85d4fb8cadbbb832e20ab5dee16cc80e775d9da255197",
+     "characters": 3132,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:en:chapter-08",
+     "module_key": "chapter-08",
+     "position": 9,
+     "number": "8",
+     "title": "Practical Implementation",
+     "content_file": "regressao-linear-com-python/en/chapter-08.md",
+     "content_hash": "59ebe6ca830825fc004fb34fdf70e3bd16dd6ed80ffab58620235ce0ec318e1f",
+     "characters": 4283,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:en:chapter-09",
+     "module_key": "chapter-09",
+     "position": 10,
+     "number": "9",
+     "title": "Model Diagnostics",
+     "content_file": "regressao-linear-com-python/en/chapter-09.md",
+     "content_hash": "b57432bb345f61e4c4f6132bd5648db11f6a40e021db42eff0008b41465be5cb",
+     "characters": 3972,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:en:chapter-10",
+     "module_key": "chapter-10",
+     "position": 11,
+     "number": "10",
+     "title": "Improving the Model",
+     "content_file": "regressao-linear-com-python/en/chapter-10.md",
+     "content_hash": "1421ace5fc0ac380b91acea25d26621e88b3ced36312296e03157a7c412f2e3b",
+     "characters": 3336,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:en:chapter-11",
+     "module_key": "chapter-11",
+     "position": 12,
+     "number": "11",
+     "title": "Advanced Applications",
+     "content_file": "regressao-linear-com-python/en/chapter-11.md",
+     "content_hash": "9705b41d7b9c31575c521eaab267badbc22c08fe184de7e4f5ec8fe1895539f9",
+     "characters": 4082,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:en:chapter-12",
+     "module_key": "chapter-12",
+     "position": 13,
+     "number": "12",
+     "title": "Case Studies",
+     "content_file": "regressao-linear-com-python/en/chapter-12.md",
+     "content_hash": "f050f01045adc7d7cd1ef961f6fcc339046ecf17f3daa87e1f3a22174d5c4bd0",
+     "characters": 3560,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:en:chapter-13",
+     "module_key": "chapter-13",
+     "position": 14,
+     "number": "13",
+     "title": "Tools and Libraries",
+     "content_file": "regressao-linear-com-python/en/chapter-13.md",
+     "content_hash": "25127cad01d72c2707317365bb36ef1ce82f0bbf61aed0f6e489ded43d06b313",
+     "characters": 3036,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:en:chapter-14",
+     "module_key": "chapter-14",
+     "position": 15,
+     "number": "14",
+     "title": "Conclusion and Future Perspectives",
+     "content_file": "regressao-linear-com-python/en/chapter-14.md",
+     "content_hash": "ce835e195933ace62db7adbf7963d35cdd04cb5901593fd90599ce204a10376c",
+     "characters": 4176,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:en:answer-key",
+     "module_key": "answer-key",
+     "position": 16,
+     "number": "",
+     "title": "Exercise Answer Key",
+     "content_file": "regressao-linear-com-python/en/answer-key.md",
+     "content_hash": "548ce359652fdacc01bed2a1a733fe9a97104eb6106fd6afc3c08d0cdb58222e",
+     "characters": 520,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:en:authors",
+     "module_key": "authors",
+     "position": 17,
+     "number": "",
+     "title": "About the Authors",
+     "content_file": "regressao-linear-com-python/en/authors.md",
+     "content_hash": "5fada39e1dab4abd885fa034809baa607c21a870a8a571f205107c742980d959",
+     "characters": 1587,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:en:additional-information",
+     "module_key": "additional-information",
+     "position": 18,
+     "number": "",
+     "title": "Additional Information",
+     "content_file": "regressao-linear-com-python/en/additional-information.md",
+     "content_hash": "64737180740af2e95d4a53e81df09cff147f77dbb93f074de05e748c3cb9187a",
+     "characters": 259,
+     "image_count": 0
+    },
+    {
+     "id": "regressao-linear-com-python:en:references",
+     "module_key": "references",
+     "position": 19,
+     "number": "",
+     "title": "References",
+     "content_file": "regressao-linear-com-python/en/references.md",
+     "content_hash": "0edffaca57b53ac58488df1524894e75f5d90f7eeec8eefc65264c0c6826c1ac",
+     "characters": 2738,
+     "image_count": 0
+    }
+   ],
+   "cover": "assets/regressao-linear-com-python/cover-en.png"
   }
  ]
 }

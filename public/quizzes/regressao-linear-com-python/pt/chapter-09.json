@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-09",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual é o propósito principal da análise de resíduos em um modelo de regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Estimar os coeficientes de regressão."
+    },
+    {
+     "value": "B",
+     "text": "Verificar se as suposições do modelo foram atendidas e identificar possíveis problemas."
+    },
+    {
+     "value": "C",
+     "text": "Reduzir a variância dos resíduos."
+    },
+    {
+     "value": "D",
+     "text": "Prever novos dados usando o modelo ajustado."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Qual ferramenta gráfica é mais comumente usada para verificar a normalidade dos resíduos em um modelo de regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Gráfico de dispersão"
+    },
+    {
+     "value": "B",
+     "text": "Gráfico de barras"
+    },
+    {
+     "value": "C",
+     "text": "Gráfico de probabilidade normal (Q-Q plot)"
+    },
+    {
+     "value": "D",
+     "text": "Histograma de frequências"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "O que indica a presença de padrões sistemáticos em um gráfico de resíduos x valores ajustados?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Que os resíduos são normalmente distribuídos."
+    },
+    {
+     "value": "B",
+     "text": "Que o modelo está perfeitamente ajustado aos dados."
+    },
+    {
+     "value": "C",
+     "text": "Que pode haver uma relação não linear não capturada pelo modelo."
+    },
+    {
+     "value": "D",
+     "text": "Que os resíduos têm variância constante."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "Como a distância de Cook é usada no diagnóstico de modelos de regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Para determinar a normalidade dos resíduos."
+    },
+    {
+     "value": "B",
+     "text": "Para identificar pontos de dados influentes que afetam significativamente os coeficientes do modelo."
+    },
+    {
+     "value": "C",
+     "text": "Para medir a correlação entre variáveis independentes."
+    },
+    {
+     "value": "D",
+     "text": "Para calcular a soma dos quadrados dos resíduos."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "O que é indicado por valores altos de leverage em um diagnóstico de regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Que a variável dependente é não linear."
+    },
+    {
+     "value": "B",
+     "text": "Que a variabilidade dos resíduos é alta."
+    },
+    {
+     "value": "C",
+     "text": "Que um ponto de dados tem uma posição extrema no espaço das variáveis independentes, podendo influenciar a linha de regressão."
+    },
+    {
+     "value": "D",
+     "text": "Que os resíduos são independentes."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

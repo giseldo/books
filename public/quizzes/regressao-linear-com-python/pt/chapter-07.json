@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-07",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "O que mede o coeficiente de determinação ($R^2$) em um modelo de regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A correlação entre as variáveis independentes."
+    },
+    {
+     "value": "B",
+     "text": "A proporção da variabilidade na variável dependente explicada pelas variáveis independentes."
+    },
+    {
+     "value": "C",
+     "text": "A diferença média entre os valores observados e previstos."
+    },
+    {
+     "value": "D",
+     "text": "A soma dos quadrados dos resíduos."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Qual é a principal diferença entre o Erro Quadrático Médio (MSE) e a Raiz do Erro Quadrático Médio (RMSE)?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "MSE mede a variância dos resíduos, enquanto RMSE mede a média dos resíduos."
+    },
+    {
+     "value": "B",
+     "text": "MSE é a soma dos resíduos, enquanto RMSE é a raiz quadrada do MSE, tornando-o mais interpretável na unidade original da variável dependente."
+    },
+    {
+     "value": "C",
+     "text": "MSE é usado para dados categóricos, enquanto RMSE é usado para dados contínuos."
+    },
+    {
+     "value": "D",
+     "text": "Não há diferença significativa entre MSE e RMSE."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Qual métrica de avaliação é menos sensível a outliers?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Coeficiente de Determinação R2"
+    },
+    {
+     "value": "B",
+     "text": "Erro Quadrático Médio (MSE)"
+    },
+    {
+     "value": "C",
+     "text": "Erro Absoluto Médio (MAE)"
+    },
+    {
+     "value": "D",
+     "text": "Raiz do Erro Quadrático Médio (RMSE)"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "O que indica um valor de $R^2$ próximo a 1?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Que o modelo de regressão não é adequado para os dados."
+    },
+    {
+     "value": "B",
+     "text": "Que as variáveis independentes não têm relação com a variável dependente."
+    },
+    {
+     "value": "C",
+     "text": "Que o modelo de regressão fornece um ajuste perfeito aos dados."
+    },
+    {
+     "value": "D",
+     "text": "Que a variabilidade da variável dependente é amplamente explicada pelas variáveis independentes."
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "id": "5",
+   "prompt": "Por que é importante usar várias métricas de avaliação para julgar o desempenho de um modelo de regressão?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque cada métrica mede um aspecto diferente do modelo e pode revelar diferentes fraquezas e pontos fortes."
+    },
+    {
+     "value": "B",
+     "text": "Porque as métricas de avaliação não são necessárias e o desempenho do modelo pode ser julgado apenas visualmente."
+    },
+    {
+     "value": "C",
+     "text": "Porque as métricas de avaliação fornecem geralmente resultados idênticos, então é melhor confirmar a consistência."
+    },
+    {
+     "value": "D",
+     "text": "Porque mais métricas sempre garantem um melhor desempenho do modelo."
+    }
+   ],
+   "correct": "A"
+  }
+ ]
+}

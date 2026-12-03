@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-13",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual biblioteca do Python é amplamente utilizada para manipulação de dados tabulares antes da implementação de modelos de regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "NumPy"
+    },
+    {
+     "value": "B",
+     "text": "Matplotlib"
+    },
+    {
+     "value": "C",
+     "text": "Pandas"
+    },
+    {
+     "value": "D",
+     "text": "Seaborn"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "2",
+   "prompt": "Qual é uma vantagem significativa de usar a biblioteca Scikit-learn para implementar modelos de regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Ela fornece visualizações detalhadas dos dados automaticamente."
+    },
+    {
+     "value": "B",
+     "text": "Ela oferece uma interface simples e consistente para implementação e avaliação de modelos de Machine Learning."
+    },
+    {
+     "value": "C",
+     "text": "Ela requer menos dados para ser eficaz em comparação com outras bibliotecas."
+    },
+    {
+     "value": "D",
+     "text": "Ela é mais eficiente em termos computacionais do que todos os outros pacotes de Python."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Ao usar a função `lm` na linguagem R, qual tarefa você está realizando?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Aplicando um modelo de cluster para agrupar dados."
+    },
+    {
+     "value": "B",
+     "text": "Executando um modelo de regressão logística para dados categóricos."
+    },
+    {
+     "value": "C",
+     "text": "Ajustando um modelo de regressão linear para prever uma variável dependente com base em variáveis independentes."
+    },
+    {
+     "value": "D",
+     "text": "Criando um gráfico de dispersão dos dados."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "Qual das seguintes ferramentas é mais apropriada para realizar computação distribuída em regressão linear com grandes volumes de dados?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Scikit-learn"
+    },
+    {
+     "value": "B",
+     "text": "TensorFlow"
+    },
+    {
+     "value": "C",
+     "text": "Apache Spark"
+    },
+    {
+     "value": "D",
+     "text": "Keras"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "5",
+   "prompt": "Por que é benéfico integrar a regressão linear com técnicas de deep learning em plataformas como Keras/TensorFlow?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque a regressão linear pode sempre substituir a necessidade de modelos complexos de deep learning."
+    },
+    {
+     "value": "B",
+     "text": "Porque fornece um ponto de referência simples e interpretável para comparar com resultados de modelos mais complexos."
+    },
+    {
+     "value": "C",
+     "text": "Porque reduz o tempo de processamento dos modelos de deep learning."
+    },
+    {
+     "value": "D",
+     "text": "Porque é a única técnica que pode lidar com variáveis categóricas."
+    }
+   ],
+   "correct": "B"
+  }
+ ]
+}

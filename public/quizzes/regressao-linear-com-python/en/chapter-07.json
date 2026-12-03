@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-07",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What does the Coefficient of Determination ($R^2$) measure in a linear regression model?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "The correlation between the independent variables."
+    },
+    {
+     "value": "B",
+     "text": "The proportion of variability in the dependent variable explained by the independent variables."
+    },
+    {
+     "value": "C",
+     "text": "The average difference between the observed and predicted values."
+    },
+    {
+     "value": "D",
+     "text": "The sum of squared residuals."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "What is the main difference between Mean Squared Error (MSE) and Root Mean Squared Error (RMSE)?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "MSE measures the variance of the residuals, whereas RMSE measures the mean of the residuals."
+    },
+    {
+     "value": "B",
+     "text": "MSE is the sum of the residuals, whereas RMSE is the square root of MSE, making it more interpretable in the original units of the dependent variable."
+    },
+    {
+     "value": "C",
+     "text": "MSE is used for categorical data, whereas RMSE is used for continuous data."
+    },
+    {
+     "value": "D",
+     "text": "There is no significant difference between MSE and RMSE."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Which evaluation metric is least sensitive to outliers?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Coefficient of Determination ($R^2$)"
+    },
+    {
+     "value": "B",
+     "text": "Mean Squared Error (MSE)"
+    },
+    {
+     "value": "C",
+     "text": "Mean Absolute Error (MAE)"
+    },
+    {
+     "value": "D",
+     "text": "Root Mean Squared Error (RMSE)"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "What does an $R^2$ value close to 1 indicate?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "That the regression model is not suitable for the data."
+    },
+    {
+     "value": "B",
+     "text": "That the independent variables have no relationship with the dependent variable."
+    },
+    {
+     "value": "C",
+     "text": "That the regression model provides a perfect fit to the data."
+    },
+    {
+     "value": "D",
+     "text": "That the variability of the dependent variable is largely explained by the independent variables."
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "id": "5",
+   "prompt": "Why is it important to use multiple evaluation metrics to judge the performance of a regression model?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Because each metric measures a different aspect of the model and can reveal different strengths and weaknesses."
+    },
+    {
+     "value": "B",
+     "text": "Because evaluation metrics are unnecessary and model performance can be judged visually alone."
+    },
+    {
+     "value": "C",
+     "text": "Because evaluation metrics generally produce identical results, so it is best to confirm consistency."
+    },
+    {
+     "value": "D",
+     "text": "Because more metrics always guarantee better model performance."
+    }
+   ],
+   "correct": "A"
+  }
+ ]
+}

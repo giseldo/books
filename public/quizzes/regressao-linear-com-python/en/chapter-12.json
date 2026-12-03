@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-12",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "In a real estate price prediction case study, which of the following variables is most likely to be an independent variable?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Property sale price."
+    },
+    {
+     "value": "B",
+     "text": "Number of bedrooms."
+    },
+    {
+     "value": "C",
+     "text": "Customer satisfaction rating."
+    },
+    {
+     "value": "D",
+     "text": "Comments about the neighborhood."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "What is the main benefit of using linear regression for market trend analysis?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "It can predict categories instead of continuous values."
+    },
+    {
+     "value": "B",
+     "text": "It helps understand how multiple economic factors affect the market over time."
+    },
+    {
+     "value": "C",
+     "text": "It is more accurate than all other predictive models."
+    },
+    {
+     "value": "D",
+     "text": "It requires less data to be implemented."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "In a sales forecasting case study, why is it important to split the data into training and test sets?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "To ensure the model is tested on unseen data and to evaluate its generalization capability."
+    },
+    {
+     "value": "B",
+     "text": "To increase model complexity and improve its accuracy."
+    },
+    {
+     "value": "C",
+     "text": "So that the model learns only from the test data."
+    },
+    {
+     "value": "D",
+     "text": "To reduce processing time during training."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "4",
+   "prompt": "In the context of sales forecasting using linear regression, which of the following actions can help improve model accuracy?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Ignoring marketing data."
+    },
+    {
+     "value": "B",
+     "text": "Adjusting seasonality variables to capture periodic effects on sales."
+    },
+    {
+     "value": "C",
+     "text": "Increasing the size of the test set."
+    },
+    {
+     "value": "D",
+     "text": "Using only past data for training without cross-validation."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "In a real estate price prediction case study, what would be a reason to choose multiple linear regression over simple linear regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Because multiple linear regression is easier to interpret."
+    },
+    {
+     "value": "B",
+     "text": "Because it allows modeling the relationship between property price and multiple features simultaneously, such as size, location, and age."
+    },
+    {
+     "value": "C",
+     "text": "Because it automatically reduces the number of independent variables."
+    },
+    {
+     "value": "D",
+     "text": "Because multiple linear regression does not require processed data."
+    }
+   ],
+   "correct": "B"
+  }
+ ]
+}

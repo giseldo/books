@@ -313,7 +313,7 @@ a {
 }
 
 @media (min-width: 1140px) {
-  .course-grid:has(> .course-card:nth-child(4)) {
+  .course-grid:has(> .course-card:nth-child(4):last-child) {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }

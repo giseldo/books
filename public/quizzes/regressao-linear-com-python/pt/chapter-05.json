@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-05",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual é a principal diferença entre a regressão linear simples e a regressão linear múltipla?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A regressão linear simples utiliza uma variável dependente, enquanto a regressão múltipla não utiliza nenhuma variável dependente."
+    },
+    {
+     "value": "B",
+     "text": "A regressão linear simples utiliza apenas uma variável independente, enquanto a regressão múltipla utiliza várias variáveis independentes."
+    },
+    {
+     "value": "C",
+     "text": "A regressão linear simples é utilizada para prever categorias, enquanto a regressão múltipla é utilizada para prever valores contínuos."
+    },
+    {
+     "value": "D",
+     "text": "Não há diferença; ambos são usados para prever categorias."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Em qual dos seguintes casos você usaria a regressão linear múltipla em vez da simples?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Quando deseja prever a temperatura com base na hora do dia."
+    },
+    {
+     "value": "B",
+     "text": "Quando deseja prever o preço de uma casa com base no tamanho da casa."
+    },
+    {
+     "value": "C",
+     "text": "Quando deseja prever o preço de um carro com base na quilometragem, ano de fabricação e potência do motor."
+    },
+    {
+     "value": "D",
+     "text": "Quando deseja prever o tempo de conclusão de uma tarefa com base na quantidade de trabalho."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "Qual é uma vantagem da regressão linear múltipla em comparação com a regressão linear simples?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A regressão múltipla sempre proporciona um ajuste perfeito aos dados."
+    },
+    {
+     "value": "B",
+     "text": "A regressão múltipla é mais fácil de interpretar devido ao menor número de variáveis."
+    },
+    {
+     "value": "C",
+     "text": "A regressão múltipla pode capturar efeitos de interação entre variáveis, proporcionando uma análise mais abrangente."
+    },
+    {
+     "value": "D",
+     "text": "A regressão múltipla requer menos dados para fornecer previsões precisas."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "Quando a multicolinearidade pode se tornar um problema na regressão linear múltipla?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Quando todas as variáveis independentes são categoricamente diferentes."
+    },
+    {
+     "value": "B",
+     "text": "Quando duas ou mais variáveis independentes estão altamente correlacionadas entre si."
+    },
+    {
+     "value": "C",
+     "text": "Quando a variável dependente não está correlacionada com nenhuma variável independente."
+    },
+    {
+     "value": "D",
+     "text": "Quando o modelo de regressão é não linear."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "Questão 5: O que a regressão linear simples e múltipla têm em comum?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Ambas podem prever apenas valores categóricos."
+    },
+    {
+     "value": "B",
+     "text": "Ambas requerem que as variáveis independentes sejam categoricamente codificadas."
+    },
+    {
+     "value": "C",
+     "text": "Ambas assumem uma relação linear entre a variável dependente e as variáveis independentes."
+    },
+    {
+     "value": "D",
+     "text": "Ambas sempre fornecem predições exatas e sem erro."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

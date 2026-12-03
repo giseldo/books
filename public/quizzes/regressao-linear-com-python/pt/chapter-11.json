@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-11",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual é a diferença principal entre a regressão linear e a regressão polinomial?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A regressão linear prevê variáveis categóricas, enquanto a regressão polinomial prevê variáveis contínuas."
+    },
+    {
+     "value": "B",
+     "text": "A regressão linear modela relações lineares, enquanto a regressão polinomial pode modelar relações não lineares ao incluir termos polinomiais das variáveis independentes."
+    },
+    {
+     "value": "C",
+     "text": "A regressão linear requer menos dados do que a regressão polinomial."
+    },
+    {
+     "value": "D",
+     "text": "A regressão polinomial é sempre mais precisa do que a regressão linear."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Em qual cenário a regressão logística é mais apropriada que a regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Quando se deseja prever o valor exato de uma variável contínua."
+    },
+    {
+     "value": "B",
+     "text": "Quando se está modelando a relação entre uma variável dependente contínua e várias variáveis independentes."
+    },
+    {
+     "value": "C",
+     "text": "Quando a variável dependente é categórica, especialmente binária, e se deseja prever a probabilidade de um determinado evento."
+    },
+    {
+     "value": "D",
+     "text": "Quando há apenas uma variável independente."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "Qual é uma aplicação típica da regressão linear em séries temporais?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Classificação de imagens em categorias específicas."
+    },
+    {
+     "value": "B",
+     "text": "Modelagem de tendências ao longo do tempo para prever valores futuros com base em dados históricos."
+    },
+    {
+     "value": "C",
+     "text": "Determinação de clusters de dados semelhantes."
+    },
+    {
+     "value": "D",
+     "text": "Redução da dimensionalidade de grandes conjuntos de dados."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "4",
+   "prompt": "Como a regressão polinomial pode ser utilizada para melhorar o ajuste de um modelo?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Ao diminuir a complexidade do modelo para evitar overfitting."
+    },
+    {
+     "value": "B",
+     "text": "Ao incluir termos de potência mais elevada das variáveis independentes para capturar relações não lineares."
+    },
+    {
+     "value": "C",
+     "text": "Ao excluir variáveis independentes irrelevantes do modelo."
+    },
+    {
+     "value": "D",
+     "text": "Ao garantir que todos os resíduos sigam uma distribuição normal."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "O que indica um bom ajuste de um modelo de regressão em uma série temporal?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Que o modelo tem muitos parâmetros e coeficientes."
+    },
+    {
+     "value": "B",
+     "text": "Que o modelo pode prever novos dados com precisão sem ajustes."
+    },
+    {
+     "value": "C",
+     "text": "Que o modelo ajusta-se bem aos dados históricos e captura tendências e padrões temporais com precisão."
+    },
+    {
+     "value": "D",
+     "text": "Que o modelo não precisa ser validado em novos dados."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-09",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What is the primary purpose of residual analysis in a linear regression model?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "To estimate the regression coefficients."
+    },
+    {
+     "value": "B",
+     "text": "To verify whether the model assumptions have been met and identify potential problems."
+    },
+    {
+     "value": "C",
+     "text": "To reduce the variance of the residuals."
+    },
+    {
+     "value": "D",
+     "text": "To predict new data using the fitted model."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Which graphical tool is most commonly used to check the normality of residuals in a linear regression model?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Scatter plot"
+    },
+    {
+     "value": "B",
+     "text": "Bar chart"
+    },
+    {
+     "value": "C",
+     "text": "Normal probability plot (Q-Q plot)"
+    },
+    {
+     "value": "D",
+     "text": "Frequency histogram"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "What does the presence of systematic patterns in a residuals vs. fitted values plot indicate?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "That the residuals are normally distributed."
+    },
+    {
+     "value": "B",
+     "text": "That the model is perfectly fitted to the data."
+    },
+    {
+     "value": "C",
+     "text": "That there may be a nonlinear relationship not captured by the model."
+    },
+    {
+     "value": "D",
+     "text": "That the residuals have constant variance."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "How is Cook’s distance used in linear regression model diagnostics?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "To determine the normality of the residuals."
+    },
+    {
+     "value": "B",
+     "text": "To identify influential data points that significantly affect the model’s coefficients."
+    },
+    {
+     "value": "C",
+     "text": "To measure the correlation between independent variables."
+    },
+    {
+     "value": "D",
+     "text": "To calculate the residual sum of squares."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "What do high leverage values indicate in linear regression diagnostics?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "That the dependent variable is nonlinear."
+    },
+    {
+     "value": "B",
+     "text": "That the variability of the residuals is high."
+    },
+    {
+     "value": "C",
+     "text": "That a data point has an extreme position in the space of the independent variables and may influence the regression line."
+    },
+    {
+     "value": "D",
+     "text": "That the residuals are independent."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

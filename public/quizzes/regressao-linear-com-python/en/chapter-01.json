@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-01",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What is the primary definition of artificial intelligence (AI)?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "The ability of machines to perform complex mathematical operations."
+    },
+    {
+     "value": "B",
+     "text": "Building machines that can simulate human behavior."
+    },
+    {
+     "value": "C",
+     "text": "Developing systems that perform tasks considered intelligent by humans."
+    },
+    {
+     "value": "D",
+     "text": "Creating software for industrial automation."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "2",
+   "prompt": "Who is credited with coining the term “artificial intelligence”?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Alan Turing"
+    },
+    {
+     "value": "B",
+     "text": "John McCarthy"
+    },
+    {
+     "value": "C",
+     "text": "William Gibson"
+    },
+    {
+     "value": "D",
+     "text": "Norvig and Russell"
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Which of the following was one of the earliest AI approaches to achieve relative success?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Machine learning"
+    },
+    {
+     "value": "B",
+     "text": "Neural networks"
+    },
+    {
+     "value": "C",
+     "text": "Expert Systems"
+    },
+    {
+     "value": "D",
+     "text": "Genetic algorithms"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "What is an advantage of machine learning over Expert Systems?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Greater reliance on human intervention."
+    },
+    {
+     "value": "B",
+     "text": "Knowledge extraction that is more independent of human intervention."
+    },
+    {
+     "value": "C",
+     "text": "More complex and expensive implementation."
+    },
+    {
+     "value": "D",
+     "text": "Requiring less data for training."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "What is one of the main reasons for the advancement of artificial intelligence techniques in recent decades?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A decline in interest in AI after the 1970s."
+    },
+    {
+     "value": "B",
+     "text": "The increase in computer processing and storage capacity."
+    },
+    {
+     "value": "C",
+     "text": "A reduction in the need for data to train models."
+    },
+    {
+     "value": "D",
+     "text": "The development of systems completely independent of human intervention."
+    }
+   ],
+   "correct": "B"
+  }
+ ]
+}

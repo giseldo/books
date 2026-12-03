@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-06",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual das seguintes opções é uma suposição básica da regressão linear em relação aos resíduos?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Os resíduos devem aumentar linearmente com o aumento das variáveis independentes."
+    },
+    {
+     "value": "B",
+     "text": "Os resíduos devem ter uma variância não constante."
+    },
+    {
+     "value": "C",
+     "text": "Os resíduos devem seguir uma distribuição normal com média zero."
+    },
+    {
+     "value": "D",
+     "text": "Os resíduos devem ser dependentes uns dos outros."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "2",
+   "prompt": "O que é homocedasticidade na regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A presença de multicolinearidade entre variáveis independentes."
+    },
+    {
+     "value": "B",
+     "text": "A condição em que a variância dos resíduos é constante em todos os níveis das variáveis independentes."
+    },
+    {
+     "value": "C",
+     "text": "A normalidade dos resíduos."
+    },
+    {
+     "value": "D",
+     "text": "A correlação entre os resíduos."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Quando a suposição de linearidade pode ser violada em um modelo de regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Quando a relação entre as variáveis dependente e independente é não linear."
+    },
+    {
+     "value": "B",
+     "text": "Quando os resíduos seguem uma distribuição normal."
+    },
+    {
+     "value": "C",
+     "text": "Quando as variáveis independentes são altamente correlacionadas."
+    },
+    {
+     "value": "D",
+     "text": "Quando a amostra de dados é muito pequena."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "4",
+   "prompt": "O que é multicolinearidade na regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Uma técnica para reduzir a variância dos resíduos."
+    },
+    {
+     "value": "B",
+     "text": "A suposição de que a relação entre as variáveis dependente e independente é linear."
+    },
+    {
+     "value": "C",
+     "text": "A situação em que duas ou mais variáveis independentes estão altamente correlacionadas entre si."
+    },
+    {
+     "value": "D",
+     "text": "A condição em que os resíduos não são normalmente distribuídos."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "5",
+   "prompt": "Como a violação da suposição de independência dos resíduos pode afetar um modelo de regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Pode levar a inferências enganosas devido à presença de autocorrelação nos resíduos."
+    },
+    {
+     "value": "B",
+     "text": "Pode aumentar a precisão dos coeficientes de regressão."
+    },
+    {
+     "value": "C",
+     "text": "Pode melhorar a capacidade do modelo de prever novos dados."
+    },
+    {
+     "value": "D",
+     "text": "Pode tornar o modelo mais robusto a *outliers*."
+    }
+   ],
+   "correct": "A"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-10",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "O que é feature engineering em regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "O processo de adicionar mais dados ao conjunto de dados original."
+    },
+    {
+     "value": "B",
+     "text": "A técnica de reduzir o número de variáveis independentes em um modelo."
+    },
+    {
+     "value": "C",
+     "text": "O processo de criar novas variáveis a partir de dados brutos para melhorar a capacidade preditiva do modelo."
+    },
+    {
+     "value": "D",
+     "text": "A análise de resíduos para verificar a validade do modelo."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "2",
+   "prompt": "Qual das seguintes técnicas de regularização é conhecida por poder zerar completamente alguns coeficientes, efetivamente selecionando características?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Regressão Ridge"
+    },
+    {
+     "value": "B",
+     "text": "Regressão Lasso"
+    },
+    {
+     "value": "C",
+     "text": "Regressão Linear Simples"
+    },
+    {
+     "value": "D",
+     "text": "Regressão Logística"
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Qual é o principal objetivo da regularização na regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Aumentar a complexidade do modelo para que ele se ajuste melhor aos dados de treinamento."
+    },
+    {
+     "value": "B",
+     "text": "Reduzir o erro médio absoluto (MAE) em novos conjuntos de dados."
+    },
+    {
+     "value": "C",
+     "text": "Prevenir o overfitting penalizando coeficientes grandes e melhorando a generalização do modelo."
+    },
+    {
+     "value": "D",
+     "text": "Substituir a análise de resíduos no processo de diagnóstico."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "O que é backward elimination na seleção de variáveis?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Um método que começa com todas as variáveis e remove uma por uma, com base em testes de significância estatística."
+    },
+    {
+     "value": "B",
+     "text": "Um processo de adicionar variáveis ao modelo, uma de cada vez."
+    },
+    {
+     "value": "C",
+     "text": "Uma técnica de dividir dados em conjuntos de treinamento e teste."
+    },
+    {
+     "value": "D",
+     "text": "Um método para normalizar variáveis antes do ajuste do modelo."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "5",
+   "prompt": "Por que o Elastic Net é usado em regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque ele é mais rápido do que outras técnicas de regularização."
+    },
+    {
+     "value": "B",
+     "text": "Porque combina as penalidades de L1 e L2, sendo útil para situações em que há muitas variáveis correlacionadas."
+    },
+    {
+     "value": "C",
+     "text": "Porque é a única técnica que pode lidar com dados categóricos."
+    },
+    {
+     "value": "D",
+     "text": "Porque elimina automaticamente todos os outliers do conjunto de dados."
+    }
+   ],
+   "correct": "B"
+  }
+ ]
+}

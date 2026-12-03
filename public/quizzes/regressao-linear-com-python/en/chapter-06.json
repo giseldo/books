@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-06",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Which of the following is a basic assumption of linear regression regarding the residuals?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "The residuals must increase linearly as the independent variables increase."
+    },
+    {
+     "value": "B",
+     "text": "The residuals must have non-constant variance."
+    },
+    {
+     "value": "C",
+     "text": "The residuals must follow a normal distribution with a mean of zero."
+    },
+    {
+     "value": "D",
+     "text": "The residuals must be dependent on one another."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "2",
+   "prompt": "What is homoscedasticity in linear regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "The presence of multicollinearity among independent variables."
+    },
+    {
+     "value": "B",
+     "text": "The condition in which the variance of the residuals is constant across all levels of the independent variables."
+    },
+    {
+     "value": "C",
+     "text": "The normality of the residuals."
+    },
+    {
+     "value": "D",
+     "text": "The correlation among the residuals."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "When can the linearity assumption be violated in a linear regression model?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "When the relationship between the dependent and independent variables is nonlinear."
+    },
+    {
+     "value": "B",
+     "text": "When the residuals follow a normal distribution."
+    },
+    {
+     "value": "C",
+     "text": "When the independent variables are highly correlated."
+    },
+    {
+     "value": "D",
+     "text": "When the data sample is very small."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "4",
+   "prompt": "What is multicollinearity in linear regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A technique for reducing the variance of the residuals."
+    },
+    {
+     "value": "B",
+     "text": "The assumption that the relationship between the dependent and independent variables is linear."
+    },
+    {
+     "value": "C",
+     "text": "The situation in which two or more independent variables are highly correlated with each other."
+    },
+    {
+     "value": "D",
+     "text": "The condition in which the residuals are not normally distributed."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "5",
+   "prompt": "How can violating the assumption of independence of the residuals affect a linear regression model?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "It can lead to misleading inferences due to the presence of autocorrelation in the residuals."
+    },
+    {
+     "value": "B",
+     "text": "It can increase the precision of the regression coefficients."
+    },
+    {
+     "value": "C",
+     "text": "It can improve the model’s ability to predict new data."
+    },
+    {
+     "value": "D",
+     "text": "It can make the model more robust to outliers."
+    }
+   ],
+   "correct": "A"
+  }
+ ]
+}

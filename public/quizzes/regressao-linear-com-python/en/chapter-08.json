@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-08",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What is the first step in implementing a linear regression model?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Evaluating the model using metrics such as MSE and $R^2$."
+    },
+    {
+     "value": "B",
+     "text": "Splitting the dataset into training and test sets."
+    },
+    {
+     "value": "C",
+     "text": "Importing the necessary libraries and loading the data."
+    },
+    {
+     "value": "D",
+     "text": "Visualizing the model’s results in a scatter plot."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "2",
+   "prompt": "Which Python library is most commonly used to implement linear regression models simply and efficiently?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Matplotlib"
+    },
+    {
+     "value": "B",
+     "text": "TensorFlow"
+    },
+    {
+     "value": "C",
+     "text": "Scikit-learn"
+    },
+    {
+     "value": "D",
+     "text": "NumPy"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "When splitting data into training and test sets, which proportion is frequently used to ensure model effectiveness?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "90% training and 10% test"
+    },
+    {
+     "value": "B",
+     "text": "80% training and 20% test"
+    },
+    {
+     "value": "C",
+     "text": "70% training and 30% test"
+    },
+    {
+     "value": "D",
+     "text": "50% training and 50% test"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "Which of the following steps is essential after training a linear regression model?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Imputing missing data."
+    },
+    {
+     "value": "B",
+     "text": "Making predictions on the test set and evaluating model performance."
+    },
+    {
+     "value": "C",
+     "text": "Normalizing the input data."
+    },
+    {
+     "value": "D",
+     "text": "Grouping the data into clusters."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "What is the role of the `fit()` method in the Scikit-learn library?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "It fits the data to a chart for visualization."
+    },
+    {
+     "value": "B",
+     "text": "It splits the data into training and test sets."
+    },
+    {
+     "value": "C",
+     "text": "It trains the linear regression model using the provided input data."
+    },
+    {
+     "value": "D",
+     "text": "It evaluates the accuracy of the trained model."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

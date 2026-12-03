@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-01",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual é a principal definição de inteligência artificial (IA)?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A capacidade das máquinas de realizar operações matemáticas complexas."
+    },
+    {
+     "value": "B",
+     "text": "A construção de máquinas que podem simular o comportamento humano."
+    },
+    {
+     "value": "C",
+     "text": "O desenvolvimento de sistemas que realizam tarefas consideradas inteligentes por humanos."
+    },
+    {
+     "value": "D",
+     "text": "A criação de softwares para automação industrial."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "2",
+   "prompt": "Quem é creditado com a origem do termo “inteligência artificial?”",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Alan Turing"
+    },
+    {
+     "value": "B",
+     "text": "John McCarthy"
+    },
+    {
+     "value": "C",
+     "text": "William Gibson"
+    },
+    {
+     "value": "D",
+     "text": "Norvig e Russel"
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Qual foi uma das primeiras abordagens de IA com relativo sucesso?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Aprendizado de máquina"
+    },
+    {
+     "value": "B",
+     "text": "Redes neurais"
+    },
+    {
+     "value": "C",
+     "text": "Sistemas Especialistas"
+    },
+    {
+     "value": "D",
+     "text": "Algoritmos genéticos"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "Qual é uma vantagem do aprendizado de máquina em relação aos Sistemas Especialistas?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Maior dependência da intervenção humana."
+    },
+    {
+     "value": "B",
+     "text": "Extração de conhecimento mais independente da intervenção humana."
+    },
+    {
+     "value": "C",
+     "text": "Implementação mais complexa e cara."
+    },
+    {
+     "value": "D",
+     "text": "Necessidade de menos dados para treinamento."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "Qual é uma das principais razões para o avanço das técnicas de inteligência artificial nas últimas décadas?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A diminuição do interesse em IA após os anos 1970."
+    },
+    {
+     "value": "B",
+     "text": "O aumento da capacidade de processamento e armazenamento dos computadores."
+    },
+    {
+     "value": "C",
+     "text": "A redução da necessidade de dados para treinamento dos modelos."
+    },
+    {
+     "value": "D",
+     "text": "O desenvolvimento de sistemas totalmente independentes de intervenção humana."
+    }
+   ],
+   "correct": "B"
+  }
+ ]
+}

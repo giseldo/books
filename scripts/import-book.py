@@ -3,7 +3,7 @@
 
 Uso:  npm run import:book -- [livro] [pasta]
 
-  livro  chatbots, agentes, modelos ou discreta; sem ele, importa todos
+  livro  chatbots, agentes, modelos, discreta ou regressao; sem ele, importa todos
   pasta  pasta do livro; por padrão, a pasta de origem configurada em BOOKS
 
 A pasta do livro é apenas lida. Requer pandoc; o desenho em TikZ também requer
@@ -31,6 +31,7 @@ ROLES = {
     "agradecimentos": "acknowledgments", "acknowledgments": "acknowledgments",
     "acknowledgements": "acknowledgments", "cap:gabarito": "answer-key",
     "references-web": "references",
+    "informações-adicionais": "additional-information",
     "sobre-os-autores": "authors", "about-the-authors": "authors", "references": "references",
 }
 warnings: list[str] = []
@@ -146,6 +147,34 @@ def load_discreta(root, language):
     return text, {str(index): answers[label] for index, label in enumerate(chapters, 1)}
 
 
+def load_regressao(root, language):
+    path = root / ("reg.tex" if language == "pt" else "en/linear-regression-with-python.tex")
+    text = path.read_text(encoding="utf-8")
+    rows = re.findall(r"(?m)^(?:Capítulo|Chapter) (\d+):([^\n]+)", text)
+    answers = {}
+    for chapter, row in rows:
+        pairs = re.findall(r"(\d+)\s*([A-E])\s*;", row)
+        if [int(number) for number, _ in pairs] != list(range(1, len(pairs) + 1)):
+            raise RuntimeError(f"[{language}] respostas fora de ordem no capítulo {chapter}")
+        answers[str(int(chapter))] = [letter for _, letter in pairs]
+    if not answers:
+        raise RuntimeError(f"[{language}] gabarito de regressão linear não encontrado")
+    if language == "en":
+        def localized_figure(match):
+            prefix, target = match.groups()
+            path = root / "en" / target
+            if path.is_file() or path.with_suffix(".png").is_file():
+                target = f"en/{target}"
+            return f"{prefix}{target}}}"
+
+        text = re.sub(r"(\\includegraphics(?:\[[^\]]*\])?\{)(figuras/[^}]+)\}", localized_figure, text)
+    # Preserva o ambiente table nativo para o Pandoc ler a legenda e o rótulo.
+    text = re.sub(r"\\renewenvironment\{table\}\s*\{[^\n]*\}\s*\{\\end@float\}", "", text)
+    text = re.sub(r"(\\chapter\*\{(?:Gabarito dos exercícios|Exercise Answer Key)\})",
+                  r"\1\\label{cap:gabarito}", text)
+    return text, answers
+
+
 def load_modelos(root, language):
     """Junta os capítulos Quarto, na ordem do _quarto.yml, em um só Markdown. Não há gabarito."""
     base = root if language == "pt" else root / "en"
@@ -246,6 +275,25 @@ BOOKS = {
                 "title": "An Introduction to Discrete Mathematics",
                 "subtitle": "With Applications to Financial Mathematics",
                 "description": "Ratios, proportions, percentages, sequences and logarithms, with applications to interest, discounts and loans.",
+            },
+        },
+    },
+    "regressao": {
+        "key": "regressao-linear-com-python", "folder": "Regressao Linear com Python", "load": load_regressao,
+        "code_url": "",
+        "answer_sheet": True,
+        "bib": {"pt": "reg.bib", "en": "en/reg.bib"},
+        "cover": {"pt": "capa.png", "en": "en/capa.png"},
+        "editions": {
+            "pt": {
+                "title": "Regressão Linear com Python",
+                "subtitle": "Uma introdução ao aprendizado de máquina",
+                "description": "Fundamentos, implementação e diagnóstico de modelos de regressão linear, com exemplos em Python e scikit-learn.",
+            },
+            "en": {
+                "title": "Linear Regression with Python",
+                "subtitle": "An Introduction to Machine Learning",
+                "description": "Fundamentals, implementation and diagnosis of linear regression models, with examples in Python and scikit-learn.",
             },
         },
     },
@@ -495,7 +543,7 @@ class Edition:
             source = render_tikz(root, source, self.assets)
             self.source_counts = {
                 "figures": len(re.findall(r"(?m)^[^%\n]*\\includegraphics", source)),
-                "code": len(re.findall(r"(?m)^[^%\n]*\\begin\{(?:minted|verbatim)\}", source)),
+                "code": len(re.findall(r"(?m)^[^%\n]*\\begin\{(?:minted|verbatim|lstlisting)\}", source)),
             }
             command = ["pandoc", "-f", "latex", "-t", "json", *lang]
             if "bib" in book:
@@ -602,6 +650,10 @@ class Edition:
                     return
                 elif kind in ("Div", "Span"):
                     outer = holder
+                    if kind == "Div" and content[0][0] and len(content[1]) == 1 and content[1][0]["t"] == "Table":
+                        content[1][0]["c"][0][0] = content[0][0]
+                        walk(content[1])
+                        return
                     if kind == "Div" and "listing" in content[0][1]:
                         listings += 1
                         holder = value["number"] = f"{prefix}.{listings}" if prefix else str(listings)
@@ -692,6 +744,8 @@ class Edition:
                         continue
                 elif url == "mangaba-ai.vercel.app":
                     url = "https://mangaba-ai.vercel.app"
+                elif re.fullmatch(r"[^\s@/:]+@[^\s@/:]+\.[^\s@/:]+", url):
+                    url = f"mailto:{url}"
                 result.append(node("Link", [["", [], []], text, [url, title]]))
             else:
                 result.append(item)
@@ -720,7 +774,9 @@ class Edition:
                 if "number" in item and caption and caption[0]["t"] in ("Plain", "Para"):
                     heading = node("Strong", [node("Str", f"{self.words['table']} {item['number']}.")])
                     caption[0]["c"] = [heading, node("Space"), *caption[0]["c"]]
-                caption[:] = self.blocks_of(caption, current)
+                cleaned_caption = self.blocks_of(caption, current)
+                result.extend(node("Para", block["c"]) if block["t"] == "Plain" else block for block in cleaned_caption)
+                caption.clear()
                 head, bodies, foot = content[3:]
                 rows = head[1] + [row for body in bodies for row in body[2] + body[3]] + foot[1]
                 for _, cells in rows:

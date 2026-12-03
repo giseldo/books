@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-03",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Na estatística, a regressão linear é usada principalmente para:",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Modelar relações não lineares entre variáveis independentes."
+    },
+    {
+     "value": "B",
+     "text": "Inferir relações entre uma variável dependente e uma ou mais variáveis independentes."
+    },
+    {
+     "value": "C",
+     "text": "Prever valores categóricos."
+    },
+    {
+     "value": "D",
+     "text": "Reduzir a dimensionalidade dos dados."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "O fator de inflação da variância (VIF) é utilizado para:",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Verificar a normalidade dos resíduos."
+    },
+    {
+     "value": "B",
+     "text": "Avaliar a multicolinearidade entre variáveis independentes."
+    },
+    {
+     "value": "C",
+     "text": "Determinar a significância dos coeficientes de regressão."
+    },
+    {
+     "value": "D",
+     "text": "Calcular a taxa de aprendizado no gradiente descendente."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Na aprendizagem de máquina, a regressão linear pode ser melhorada com o uso de:",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Testes de hipóteses e análise de variância."
+    },
+    {
+     "value": "B",
+     "text": "Regularização, como Lasso e Ridge."
+    },
+    {
+     "value": "C",
+     "text": "Análise de resíduos para verificar homocedasticidade."
+    },
+    {
+     "value": "D",
+     "text": "Validação cruzada para inferência estatística."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "4",
+   "prompt": "Qual dos seguintes métodos é escalável para grandes conjuntos de dados?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Mínimos Quadrados Ordinários (MQO)."
+    },
+    {
+     "value": "B",
+     "text": "Análise de variância."
+    },
+    {
+     "value": "C",
+     "text": "Gradiente Descendente."
+    },
+    {
+     "value": "D",
+     "text": "Testes t e F."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "5",
+   "prompt": "Qual é uma vantagem da regressão linear no contexto de inteligência artificial explicável (XAI)?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A capacidade de modelar dados categóricos complexos."
+    },
+    {
+     "value": "B",
+     "text": "A simplicidade e a capacidade de fornecer uma base interpretável."
+    },
+    {
+     "value": "C",
+     "text": "O uso de algoritmos de deep learning para prever resultados."
+    },
+    {
+     "value": "D",
+     "text": "A capacidade de processar grandes volumes de dados rapidamente."
+    }
+   ],
+   "correct": "B"
+  }
+ ]
+}

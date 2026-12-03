@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-04",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Na equação de regressão linear $y = \\beta_0 + \\beta_1x + \\epsilon$, o que representa $\\beta_1$?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "O termo de erro que captura as variações não explicadas pelo modelo."
+    },
+    {
+     "value": "B",
+     "text": "O intercepto que representa o ponto onde a linha de regressão cruza o eixo y."
+    },
+    {
+     "value": "C",
+     "text": "O coeficiente angular que representa a inclinação da linha de regressão."
+    },
+    {
+     "value": "D",
+     "text": "A variável dependente que está sendo prevista."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "2",
+   "prompt": "O que é o método dos mínimos quadrados na regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Uma técnica para maximizar a variabilidade explicada pelo modelo."
+    },
+    {
+     "value": "B",
+     "text": "Um método para calcular a matriz de covariância entre variáveis."
+    },
+    {
+     "value": "C",
+     "text": "Um procedimento para minimizar a soma dos quadrados das diferenças entre os valores observados e previstos."
+    },
+    {
+     "value": "D",
+     "text": "Uma abordagem para encontrar a correlação máxima entre duas variáveis."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "Qual é a função do termo de erro ($\\epsilon$) na equação de regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Ele representa o valor médio de $y$ quando todas as variáveis independentes são zero."
+    },
+    {
+     "value": "B",
+     "text": "Ele ajusta a inclinação da linha de regressão para melhor ajuste aos dados."
+    },
+    {
+     "value": "C",
+     "text": "Ele captura as variações nos dados que não são explicadas pelo modelo."
+    },
+    {
+     "value": "D",
+     "text": "Ele normaliza os dados para poderem ser comparados entre diferentes escalas."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "Qual é uma suposição básica da regressão linear sobre a relação entre as variáveis dependente e independente?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A relação deve ser não linear."
+    },
+    {
+     "value": "B",
+     "text": "A relação deve ser perfeitamente correlacionada."
+    },
+    {
+     "value": "C",
+     "text": "A relação deve ser linear."
+    },
+    {
+     "value": "D",
+     "text": "A relação deve ser dependente do tempo."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "5",
+   "prompt": "O que é a variável dependente em um modelo de regressão linear?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A variável manipulada para observar os efeitos nas variáveis independentes."
+    },
+    {
+     "value": "B",
+     "text": "A variável que é mantida constante para medir o efeito de outras variáveis."
+    },
+    {
+     "value": "C",
+     "text": "A variável cuja variação é explicada pelas variáveis independentes."
+    },
+    {
+     "value": "D",
+     "text": "A variável que atua como um moderador entre duas outras variáveis."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-04",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "In the linear regression equation $y = \\beta_0 + \\beta_1x + \\epsilon$, what does $\\beta_1$ represent?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "The error term that captures variations unexplained by the model."
+    },
+    {
+     "value": "B",
+     "text": "The intercept that represents the point where the regression line crosses the $y$-axis."
+    },
+    {
+     "value": "C",
+     "text": "The slope coefficient that represents the inclination of the regression line."
+    },
+    {
+     "value": "D",
+     "text": "The dependent variable being predicted."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "2",
+   "prompt": "What is the method of least squares in linear regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A technique for maximizing the variability explained by the model."
+    },
+    {
+     "value": "B",
+     "text": "A method for computing the covariance matrix among variables."
+    },
+    {
+     "value": "C",
+     "text": "A procedure for minimizing the sum of squared differences between observed and predicted values."
+    },
+    {
+     "value": "D",
+     "text": "An approach for finding the maximum correlation between two variables."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "What is the role of the error term ($\\epsilon$) in the linear regression equation?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "It represents the mean value of $y$ when all independent variables are zero."
+    },
+    {
+     "value": "B",
+     "text": "It adjusts the slope of the regression line to better fit the data."
+    },
+    {
+     "value": "C",
+     "text": "It captures the variations in the data that are not explained by the model."
+    },
+    {
+     "value": "D",
+     "text": "It normalizes the data so they can be compared across different scales."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "What is a basic assumption of linear regression regarding the relationship between the dependent and independent variables?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "The relationship must be nonlinear."
+    },
+    {
+     "value": "B",
+     "text": "The relationship must be perfectly correlated."
+    },
+    {
+     "value": "C",
+     "text": "The relationship must be linear."
+    },
+    {
+     "value": "D",
+     "text": "The relationship must be time-dependent."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "5",
+   "prompt": "What is the dependent variable in a linear regression model?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "The variable manipulated to observe effects on the independent variables."
+    },
+    {
+     "value": "B",
+     "text": "The variable held constant to measure the effect of other variables."
+    },
+    {
+     "value": "C",
+     "text": "The variable whose variation is explained by the independent variables."
+    },
+    {
+     "value": "D",
+     "text": "The variable that acts as a moderator between two other variables."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

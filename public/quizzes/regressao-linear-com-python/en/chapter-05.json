@@ -1,0 +1,127 @@
+{
+ "courseKey": "regressao-linear-com-python",
+ "moduleKey": "chapter-05",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "What is the main difference between simple linear regression and multiple linear regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Simple linear regression uses one dependent variable, whereas multiple regression uses no dependent variable."
+    },
+    {
+     "value": "B",
+     "text": "Simple linear regression uses only one independent variable, whereas multiple regression uses several independent variables."
+    },
+    {
+     "value": "C",
+     "text": "Simple linear regression is used to predict categories, whereas multiple regression is used to predict continuous values."
+    },
+    {
+     "value": "D",
+     "text": "There is no difference; both are used to predict categories."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "In which of the following cases would you use multiple linear regression instead of simple linear regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "When you want to predict temperature based on the time of day."
+    },
+    {
+     "value": "B",
+     "text": "When you want to predict the price of a house based on the size of the house."
+    },
+    {
+     "value": "C",
+     "text": "When you want to predict the price of a car based on its mileage, manufacturing year, and engine power."
+    },
+    {
+     "value": "D",
+     "text": "When you want to predict the completion time of a task based on the amount of work."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "What is an advantage of multiple linear regression compared to simple linear regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Multiple regression always provides a perfect fit to the data."
+    },
+    {
+     "value": "B",
+     "text": "Multiple regression is easier to interpret due to having fewer variables."
+    },
+    {
+     "value": "C",
+     "text": "Multiple regression can capture interaction effects among variables, providing a more comprehensive analysis."
+    },
+    {
+     "value": "D",
+     "text": "Multiple regression requires less data to produce accurate predictions."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "When can multicollinearity become a problem in multiple linear regression?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "When all independent variables are categorically different."
+    },
+    {
+     "value": "B",
+     "text": "When two or more independent variables are highly correlated with each other."
+    },
+    {
+     "value": "C",
+     "text": "When the dependent variable is not correlated with any independent variable."
+    },
+    {
+     "value": "D",
+     "text": "When the regression model is nonlinear."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "What do simple and multiple linear regression have in common?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Both can predict only categorical values."
+    },
+    {
+     "value": "B",
+     "text": "Both require that the independent variables be categorically encoded."
+    },
+    {
+     "value": "C",
+     "text": "Both assume a linear relationship between the dependent variable and the independent variables."
+    },
+    {
+     "value": "D",
+     "text": "Both always provide exact, error-free predictions."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}
