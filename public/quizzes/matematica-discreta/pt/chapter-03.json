@@ -1,0 +1,147 @@
+{
+ "courseKey": "matematica-discreta",
+ "moduleKey": "chapter-03",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Um equipamento comprado por $R\\textdollar{}\\,24.000{,}00$ sofre uma desvalorização constante de $R\\textdollar{}\\,1.800{,}00$ ao final de cada ano de uso, formando uma progressão aritmética decrescente $(a_n)$ com $a_1=24.000$ e razão $r=-1.800$. Qual é o valor do $7^{\\circ}$ termo $a_7$, correspondente ao valor do equipamento após $6$ anos de uso?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$R\\textdollar{}\\,11.400{,}00$"
+    },
+    {
+     "value": "B",
+     "text": "$R\\textdollar{}\\,13.200{,}00$"
+    },
+    {
+     "value": "C",
+     "text": "$R\\textdollar{}\\,15.000{,}00$"
+    },
+    {
+     "value": "D",
+     "text": "$R\\textdollar{}\\,16.800{,}00$"
+    },
+    {
+     "value": "E",
+     "text": "$R\\textdollar{}\\,18.600{,}00$"
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Em uma progressão aritmética crescente de razão $r=0{,}5$, o primeiro termo é $a_1=12{,}5$ e o último termo é $a_n=32{,}5$. Quantos termos possui essa progressão?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$38$"
+    },
+    {
+     "value": "B",
+     "text": "$39$"
+    },
+    {
+     "value": "C",
+     "text": "$40$"
+    },
+    {
+     "value": "D",
+     "text": "$41$"
+    },
+    {
+     "value": "E",
+     "text": "$42$"
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "id": "3",
+   "prompt": "Para formar uma reserva financeira, uma pessoa deposita $R\\textdollar{}\\,50{,}00$ no $1^{\\circ}$ mês e aumenta o depósito em $R\\textdollar{}\\,20{,}00$ a cada mês seguinte ($R\\textdollar{}\\,70{,}00$ no $2^{\\circ}$ mês, $R\\textdollar{}\\,90{,}00$ no $3^{\\circ}$ mês, e assim sucessivamente). Qual será o total depositado ao final de $12$ meses (sem considerar juros)?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$R\\textdollar{}\\,1.500{,}00$"
+    },
+    {
+     "value": "B",
+     "text": "$R\\textdollar{}\\,1.680{,}00$"
+    },
+    {
+     "value": "C",
+     "text": "$R\\textdollar{}\\,1.800{,}00$"
+    },
+    {
+     "value": "D",
+     "text": "$R\\textdollar{}\\,1.860{,}00$"
+    },
+    {
+     "value": "E",
+     "text": "$R\\textdollar{}\\,1.920{,}00$"
+    }
+   ],
+   "correct": "E"
+  },
+  {
+   "id": "4",
+   "prompt": "Considere a progressão geométrica $(-4,-12,-36,\\dots)$. Quanto à sua classificação e ao valor do seu $5^{\\circ}$ termo $a_5$, assinale a alternativa correta.",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "É decrescente, com $q=3$ e $a_5=-324$."
+    },
+    {
+     "value": "B",
+     "text": "É crescente, com $q=3$ e $a_5=-324$."
+    },
+    {
+     "value": "C",
+     "text": "É alternante, com $q=-3$ e $a_5=-324$."
+    },
+    {
+     "value": "D",
+     "text": "É decrescente, com $q=3$ e $a_5=-972$."
+    },
+    {
+     "value": "E",
+     "text": "É crescente, com $q=-3$ e $a_5=324$."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "5",
+   "prompt": "Qual é a soma dos $6$ primeiros termos da progressão geométrica $(2,6,18,\\dots)$?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$242$"
+    },
+    {
+     "value": "B",
+     "text": "$486$"
+    },
+    {
+     "value": "C",
+     "text": "$728$"
+    },
+    {
+     "value": "D",
+     "text": "$972$"
+    },
+    {
+     "value": "E",
+     "text": "$1.456$"
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

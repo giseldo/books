@@ -1,0 +1,147 @@
+{
+ "courseKey": "matematica-discreta",
+ "moduleKey": "chapter-05",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "A store sells a product for $R\\textdollar{}\\,550{,}00$ in cash, or in two equal installments of $R\\textdollar{}\\,300{,}00$, with the first paid at the time of purchase (down payment) and the second paid after $1$ month. What is the monthly interest rate effectively charged on this installment purchase?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$8{,}3\\%$ per month"
+    },
+    {
+     "value": "B",
+     "text": "$9{,}1\\%$ per month"
+    },
+    {
+     "value": "C",
+     "text": "$10{,}0\\%$ per month"
+    },
+    {
+     "value": "D",
+     "text": "$20{,}0\\%$ per month"
+    },
+    {
+     "value": "E",
+     "text": "$25{,}0\\%$ per month"
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "id": "2",
+   "prompt": "A principal of $R\\textdollar{}\\,2.000{,}00$ is invested at compound interest at a rate of $10\\%$ per year for $3$ years. What will be the accumulated amount at the end of this period, and what is the difference compared to the amount that would be obtained under simple interest at the same rate and for the same term?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Accumulated amount of $R\\textdollar{}\\,2.600{,}00$, with no difference compared to simple interest."
+    },
+    {
+     "value": "B",
+     "text": "Accumulated amount of $R\\textdollar{}\\,2.662{,}00$, which is $R\\textdollar{}\\,62{,}00$ greater than under simple interest."
+    },
+    {
+     "value": "C",
+     "text": "Accumulated amount of $R\\textdollar{}\\,2.662{,}00$, which is $R\\textdollar{}\\,62{,}00$ less than under simple interest."
+    },
+    {
+     "value": "D",
+     "text": "Accumulated amount of $R\\textdollar{}\\,2.620{,}00$, which is $R\\textdollar{}\\,20{,}00$ greater than under simple interest."
+    },
+    {
+     "value": "E",
+     "text": "Accumulated amount of $R\\textdollar{}\\,2.660{,}00$, which is $R\\textdollar{}\\,60{,}00$ greater than under simple interest."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "A loan of $R\\textdollar{}\\,12.000{,}00$ will be repaid under the Constant Amortization System (SAC) in $12$ monthly installments at an interest rate of $2\\%$ per month. What are the values of the $1\\text{st}$ and $2\\text{nd}$ installments, respectively?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$R\\textdollar{}\\,1.240{,}00$ and $R\\textdollar{}\\,1.240{,}00$"
+    },
+    {
+     "value": "B",
+     "text": "$R\\textdollar{}\\,1.220{,}00$ and $R\\textdollar{}\\,1.200{,}00$"
+    },
+    {
+     "value": "C",
+     "text": "$R\\textdollar{}\\,1.200{,}00$ and $R\\textdollar{}\\,1.180{,}00$"
+    },
+    {
+     "value": "D",
+     "text": "$R\\textdollar{}\\,1.240{,}00$ and $R\\textdollar{}\\,1.260{,}00$"
+    },
+    {
+     "value": "E",
+     "text": "$R\\textdollar{}\\,1.240{,}00$ and $R\\textdollar{}\\,1.220{,}00$"
+    }
+   ],
+   "correct": "E"
+  },
+  {
+   "id": "4",
+   "prompt": "A company discounts a trade bill with a face value of $R\\textdollar{}\\,5.000{,}00$, due in $3$ months, at a bank that applies simple bank discount (“outside discount”) at a rate of $4\\%$ per month. What is the net (present) value received by the company?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$R\\textdollar{}\\,4.400{,}00$"
+    },
+    {
+     "value": "B",
+     "text": "$R\\textdollar{}\\,4.423{,}68$"
+    },
+    {
+     "value": "C",
+     "text": "$R\\textdollar{}\\,4.464{,}29$"
+    },
+    {
+     "value": "D",
+     "text": "$R\\textdollar{}\\,4.600{,}00$"
+    },
+    {
+     "value": "E",
+     "text": "$R\\textdollar{}\\,4.800{,}00$"
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "5",
+   "prompt": "A financial investment advertises a nominal rate of $12\\%$ per year compounded semiannually. According to Theorem [5](book:chapter-05#5-4-4-the-number-e-and-financial-mathematics), what is the corresponding effective annual rate?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$12{,}00\\%$"
+    },
+    {
+     "value": "B",
+     "text": "$12{,}12\\%$"
+    },
+    {
+     "value": "C",
+     "text": "$12{,}36\\%$"
+    },
+    {
+     "value": "D",
+     "text": "$12{,}68\\%$"
+    },
+    {
+     "value": "E",
+     "text": "$14{,}40\\%$"
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

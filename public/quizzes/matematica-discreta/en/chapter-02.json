@@ -1,0 +1,147 @@
+{
+ "courseKey": "matematica-discreta",
+ "moduleKey": "chapter-02",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "On a map, a road with an actual length of $10\\text{ km}$ is represented by a segment of $5\\text{ cm}$. What is the scale used on this map?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$1:200.000$"
+    },
+    {
+     "value": "B",
+     "text": "$1:400.000$"
+    },
+    {
+     "value": "C",
+     "text": "$1:500.000$"
+    },
+    {
+     "value": "D",
+     "text": "$1:2.000.000$"
+    },
+    {
+     "value": "E",
+     "text": "$1:5.000.000$"
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "2",
+   "prompt": "A train travels the distance between two cities in $4\\text{ hours}$ at an average speed of $180\\text{ km/h}$. If another train makes the same trip at an average speed of $240\\text{ km/h}$, how long will it take?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$2\\text{ h }30\\text{ min}$"
+    },
+    {
+     "value": "B",
+     "text": "$3\\text{ h}$"
+    },
+    {
+     "value": "C",
+     "text": "$3\\text{ h }20\\text{ min}$"
+    },
+    {
+     "value": "D",
+     "text": "$4\\text{ h }30\\text{ min}$"
+    },
+    {
+     "value": "E",
+     "text": "$5\\text{ h }20\\text{ min}$"
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Three business partners invested amounts proportional to $2$, $3$, and $5$ in a small enterprise and decided to divide a total profit of $R\\textdollar{}\\,12.000{,}00$ in the same proportion. How much will the partner whose share is proportional to $3$ receive?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$R\\textdollar{}\\,2.400{,}00$"
+    },
+    {
+     "value": "B",
+     "text": "$R\\textdollar{}\\,3.000{,}00$"
+    },
+    {
+     "value": "C",
+     "text": "$R\\textdollar{}\\,3.200{,}00$"
+    },
+    {
+     "value": "D",
+     "text": "$R\\textdollar{}\\,3.600{,}00$"
+    },
+    {
+     "value": "E",
+     "text": "$R\\textdollar{}\\,6.000{,}00$"
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "id": "4",
+   "prompt": "After a $15\\%$ price increase, a household appliance costs $R\\textdollar{}\\,460{,}00$. What was the price of this product before the increase?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$R\\textdollar{}\\,391{,}00$"
+    },
+    {
+     "value": "B",
+     "text": "$R\\textdollar{}\\,395{,}00$"
+    },
+    {
+     "value": "C",
+     "text": "$R\\textdollar{}\\,400{,}00$"
+    },
+    {
+     "value": "D",
+     "text": "$R\\textdollar{}\\,415{,}00$"
+    },
+    {
+     "value": "E",
+     "text": "$R\\textdollar{}\\,445{,}00$"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "5",
+   "prompt": "The price of a product was $R\\textdollar{}\\,80{,}00$ in January and rose to $R\\textdollar{}\\,104{,}00$ in December of the same year. According to the definition of percentage change $j=\\dfrac{V_t-V_0}{V_0}$, what was the growth rate of this price over the period?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$20\\%$"
+    },
+    {
+     "value": "B",
+     "text": "$23{,}1\\%$"
+    },
+    {
+     "value": "C",
+     "text": "$24\\%$"
+    },
+    {
+     "value": "D",
+     "text": "$25\\%$"
+    },
+    {
+     "value": "E",
+     "text": "$30\\%$"
+    }
+   ],
+   "correct": "E"
+  }
+ ]
+}

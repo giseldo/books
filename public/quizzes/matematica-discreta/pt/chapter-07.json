@@ -1,0 +1,147 @@
+{
+ "courseKey": "matematica-discreta",
+ "moduleKey": "chapter-07",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Nas Considerações Finais, quais documentos do cotidiano são destacados como recursos para trabalhar a matemática comercial e abrir espaço para a discussão sobre consumo consciente em sala de aula?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Balanços patrimoniais de multinacionais e relatórios de bolsas estrangeiras."
+    },
+    {
+     "value": "B",
+     "text": "Recibos e faturas de água e energia elétrica e contracheques."
+    },
+    {
+     "value": "C",
+     "text": "Escrituras de cartório e contratos de comércio exterior."
+    },
+    {
+     "value": "D",
+     "text": "Plantas arquitetônicas e mapas rodoviários."
+    },
+    {
+     "value": "E",
+     "text": "Certidões judiciais e apólices de seguro marítimo."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Considerando a síntese apresentada ao longo do livro e retomada nas Considerações Finais, qual associação entre conteúdo matemático e aplicação financeira está correta?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Progressão aritmética — juros compostos; Progressão geométrica — juros simples."
+    },
+    {
+     "value": "B",
+     "text": "Logaritmos — cálculo exclusivo de descontos em supermercados; Razão — capitalização contínua."
+    },
+    {
+     "value": "C",
+     "text": "Progressão aritmética — juros simples e prestações do SAC; Progressão geométrica — juros compostos e séries uniformes; Logaritmos e exponenciais — cálculo de prazo, inflação e capitalização contínua."
+    },
+    {
+     "value": "D",
+     "text": "Porcentagem — exclusivamente sistema SAC; Exponenciais — exclusivamente salários e contracheques."
+    },
+    {
+     "value": "E",
+     "text": "Progressão geométrica — apenas cálculo de comissões; Progressão aritmética — apenas inflação acumulada."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "Ao final das Considerações Finais, o texto propõe questionamentos orientadores para despertar o senso crítico do estudante diante de decisões financeiras cotidianas. Qual alternativa reúne exemplos desses questionamentos?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "“Como evitar qualquer estudo de porcentagem na escola? Como substituir cálculos por estimativas aleatórias?”"
+    },
+    {
+     "value": "B",
+     "text": "“Qual é a fórmula de derivação implícita? Como integrar funções descontínuas?”"
+    },
+    {
+     "value": "C",
+     "text": "“Qual banco possui mais agências físicas? Qual cartão tem o melhor desenho?”"
+    },
+    {
+     "value": "D",
+     "text": "“Por que os juros simples sempre rendem mais que os compostos no longo prazo?”"
+    },
+    {
+     "value": "E",
+     "text": "“Esse é o momento para comprar? Os juros não estão abusivos? À vista ou a prazo? Poupança ou fundo de investimento?”"
+    }
+   ],
+   "correct": "E"
+  },
+  {
+   "id": "4",
+   "prompt": "Uma das perguntas destacadas nas Considerações Finais é “Poupança ou fundo de investimento?”. Com base no conteúdo estudado no livro, qual diferença fundamental distingue essas duas opções?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A poupança sofre cobrança de Imposto de Renda de $22{,}5\\%$ em qualquer prazo, enquanto fundos são sempre isentos."
+    },
+    {
+     "value": "B",
+     "text": "Os fundos de investimento só pagam rendimento na data-base mensal e nunca cobram taxa de administração."
+    },
+    {
+     "value": "C",
+     "text": "A poupança utiliza exclusivamente juros simples, enquanto os fundos utilizam progressão aritmética."
+    },
+    {
+     "value": "D",
+     "text": "Na poupança não há cobrança de Imposto de Renda e o rendimento só é creditado mensalmente na data-base, ao passo que fundos de investimento possuem taxa de administração e Imposto de Renda regressivo conforme o prazo da aplicação."
+    },
+    {
+     "value": "E",
+     "text": "Fundos de investimento exigem aplicações milionárias e não permitem acesso a pequenos investidores."
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "id": "5",
+   "prompt": "Qual é o propósito formativo central concluído no Capítulo [7](book:chapter-07) ao integrar a Matemática Básica e a Matemática Financeira por meio de atividades contextualizadas?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Promover a participação crítica dos alunos, formando cidadãos conscientes e autônomos diante dos problemas financeiros futuros."
+    },
+    {
+     "value": "B",
+     "text": "Limitar o papel do estudante à reprodução mecânica de cálculos bancários."
+    },
+    {
+     "value": "C",
+     "text": "Transformar o ensino médio em um curso exclusivamente voltado à contabilidade empresarial."
+    },
+    {
+     "value": "D",
+     "text": "Desvincular a disciplina de Matemática das situações vivenciadas pelos alunos fora da escola."
+    },
+    {
+     "value": "E",
+     "text": "Restringir a discussão financeira apenas aos professores, evitando debates em sala."
+    }
+   ],
+   "correct": "A"
+  }
+ ]
+}

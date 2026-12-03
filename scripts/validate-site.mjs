@@ -38,7 +38,9 @@ for (const [urlPath, { html }] of pages) {
 for (const course of courses) {
   for (const module of course.modules) {
     const markdown = fs.readFileSync(path.join("public/content", module.content_file), "utf8");
-    const prose = markdown.replace(/^([ >]*)(`{3,})[\s\S]*?^[ >]*\2[ \t]*$/gm, "").replace(/`[^`\n]*`/g, "").replace(/\$\$[\s\S]*?\$\$/g, "");
+    const prose = markdown.replace(/^([ >]*)(`{3,})[\s\S]*?^[ >]*\2[ \t]*$/gm, "")
+      .replace(/`[^`\n]*`/g, "").replace(/\$\$[\s\S]*?\$\$/g, "")
+      .replace(/(?<!\\)\$(?:\\.|[^$\\\n])+(?<!\\)\$/g, "");
     const raw = prose.match(/\\(?:ref|cite[pt]?|begin|end|textbf|textit|label|item|chapter|section)\b|<\/?(?:div|span|figure|figcaption|img|table|a|p)\b/);
     if (raw) problems.push(`${module.content_file}: sobra de LaTeX ou HTML (${raw[0]})`);
   }
@@ -48,7 +50,7 @@ for (const quiz of quizModules) {
   if (data.questions.length !== quiz.count) problems.push(`${quiz.file}: contagem de questões divergente`);
   for (const question of data.questions) {
     if (!question.prompt.trim()) problems.push(`${quiz.file}: questão ${question.id} sem enunciado`);
-    if (question.type !== "open" && question.options?.length !== 4) problems.push(`${quiz.file}: questão ${question.id} sem quatro alternativas`);
+    if (question.type !== "open" && ![4, 5].includes(question.options?.length)) problems.push(`${quiz.file}: questão ${question.id} deve ter quatro ou cinco alternativas`);
     if (question.type === "single" && !question.options.some(option => option.value === question.correct)) problems.push(`${quiz.file}: questão ${question.id} com gabarito inválido`);
   }
 }

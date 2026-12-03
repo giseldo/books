@@ -3,11 +3,12 @@
 Site para ler on-line os livros, em português e inglês, com exercícios.
 Endereço previsto: <https://giseldo.github.io/books/>.
 
-Livros publicados, de Giseldo Neo e Alana Neo:
+Livros publicados:
 
 - **Construindo Chatbots / Building Chatbots**
 - **Construindo Agentes de IA / Building AI Agents**
 - **Modelos de Linguagem com Python / Language Models with Python**
+- **Noções de Matemática Discreta / An Introduction to Discrete Mathematics**, de Aldo Agustinho Alves e Giseldo da Silva Neo.
 
 ## Desenvolvimento
 
@@ -25,8 +26,8 @@ npm run preview   # serve o site gerado
 Requer Python 3.11+ e pandoc 3. Para o desenho em TikZ, também `lualatex` e `pdftoppm`; para os diagramas Mermaid, o Chrome e o Quarto (que traz o `mermaid.js`).
 
 ```bash
-npm run import:book                              # importa os três livros, das pastas ao lado deste repositório
-npm run import:book -- agentes                  # só um livro (chatbots, agentes ou modelos)
+npm run import:book                              # importa todos os livros das pastas de origem
+npm run import:book -- agentes                  # só um livro (chatbots, agentes, modelos ou discreta)
 npm run import:book -- agentes "C:/outra/pasta"  # com a pasta do livro
 npm run build
 ```
@@ -37,6 +38,7 @@ livro e importe novamente. Depois, faça o commit do resultado.
 
 - Chatbots: `chatbots.tex` (pt) e `en/*.tex` (en). Agentes: `agentes.tex` e `en/agentes-en.tex`, com os capítulos em `txt/` e `en/txt/`.
   Modelos: `sections/*.qmd` e `en/sections/*.qmd` (Quarto), na ordem de `_quarto.yml`; sem exercícios.
+  Matemática Discreta: `main.tex` e `en/main.tex`, com gabarito lido do quadro de respostas.
 - Exercícios: cada seção `\section{Exercícios}` (ou `Exercises`) vira um quiz.
 - Gabarito: uma linha de comentário como `% B` logo depois das alternativas.
   Sem ela, a questão aparece sem correção. Questões sem alternativas são dissertativas.

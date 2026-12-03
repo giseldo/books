@@ -1,0 +1,147 @@
+{
+ "courseKey": "matematica-discreta",
+ "moduleKey": "chapter-01",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "According to the proposal presented in the Introduction, what is the main role of Financial Education in basic education?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "To completely replace traditional Algebra and Geometry topics with accounting techniques."
+    },
+    {
+     "value": "B",
+     "text": "To restrict the study of Financial Mathematics solely to university programs in Economics and Business Administration."
+    },
+    {
+     "value": "C",
+     "text": "To prioritize exclusively the memorization of formulas unrelated to students’ everyday reality."
+    },
+    {
+     "value": "D",
+     "text": "To educate critical and informed citizens capable of understanding and making well-founded decisions in everyday financial situations."
+    },
+    {
+     "value": "E",
+     "text": "To eliminate the use of mathematical calculations in everyday commercial transactions."
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "id": "2",
+   "prompt": "The Introduction highlights that the study of Financial Mathematics intensified after its inclusion was recommended in the National Curriculum Parameters (PCNs). Which everyday situation is cited as an example of a trap that can cause financial losses to an inattentive consumer?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "The mandatory charging of extra fees on purchases paid exclusively in cash."
+    },
+    {
+     "value": "B",
+     "text": "The impossibility of checking whether the installments of a loan are calculated correctly."
+    },
+    {
+     "value": "C",
+     "text": "Offers advertised at a “zero interest rate,” in which the long-term payment total is presented as equal to the cash price, concealing financial costs."
+    },
+    {
+     "value": "D",
+     "text": "The exclusive use of simple interest in all bank loans."
+    },
+    {
+     "value": "E",
+     "text": "The lack of any relationship between interest accrual and the outstanding balance of a debt."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "According to Chapter [1](book:chapter-01), which practical skills are highlighted as necessary for the full exercise of citizenship in financial matters?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Deciding between paying in cash or in installments, checking whether advertised rates match the rates actually charged, and understanding how interest accrues on the outstanding balance."
+    },
+    {
+     "value": "B",
+     "text": "Trading exclusively in international stock markets and financial derivatives."
+    },
+    {
+     "value": "C",
+     "text": "Avoiding every form of installment purchase, regardless of the terms offered."
+    },
+    {
+     "value": "D",
+     "text": "Calculating federal taxes without using basic mathematical concepts."
+    },
+    {
+     "value": "E",
+     "text": "Memorizing ready-made banking tables without understanding the underlying mathematics."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "4",
+   "prompt": "In the structure of this book, the concepts of Financial Mathematics (Chapter [5](book:chapter-05)) are introduced naturally as applications of mathematical topics developed in earlier chapters. Which topics are these?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Only solid geometry and right-triangle trigonometry."
+    },
+    {
+     "value": "B",
+     "text": "Only matrices, determinants, and linear systems."
+    },
+    {
+     "value": "C",
+     "text": "Only descriptive statistics and combinatorics."
+    },
+    {
+     "value": "D",
+     "text": "Only multivariable differential calculus and differential equations."
+    },
+    {
+     "value": "E",
+     "text": "Ratio, proportion, percentage, arithmetic and geometric progressions, logarithms, and exponentials."
+    }
+   ],
+   "correct": "E"
+  },
+  {
+   "id": "5",
+   "prompt": "According to the Introduction, at which stages of basic schooling is the contextualized study of Financial Mathematics fundamentally important for developing students’ critical analysis?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Exclusively in early childhood education."
+    },
+    {
+     "value": "B",
+     "text": "Both in middle school and in high school."
+    },
+    {
+     "value": "C",
+     "text": "Only in the final year of high school, focused on entrance exams."
+    },
+    {
+     "value": "D",
+     "text": "Only in post-secondary vocational training programs."
+    },
+    {
+     "value": "E",
+     "text": "Only in graduate programs in Mathematics Education."
+    }
+   ],
+   "correct": "B"
+  }
+ ]
+}

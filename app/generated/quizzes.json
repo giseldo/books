@@ -551,6 +551,160 @@
     "4"
    ],
    "open": []
+  },
+  {
+   "courseKey": "matematica-discreta",
+   "moduleKey": "chapter-01",
+   "language": "pt",
+   "file": "matematica-discreta/pt/chapter-01.json",
+   "count": 5,
+   "hash": "3a9f3fe5aa8874c1f5d8d0e43c3bd8106687a4471b730378ffdafed617fe0dd5",
+   "revision": "b3eefd3f0ad9",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "matematica-discreta",
+   "moduleKey": "chapter-02",
+   "language": "pt",
+   "file": "matematica-discreta/pt/chapter-02.json",
+   "count": 5,
+   "hash": "5e4db4d125c70c41f6d90617b77a678ea25c89dc074e6ce7366af69150e07db4",
+   "revision": "6070f4a5fc03",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "matematica-discreta",
+   "moduleKey": "chapter-03",
+   "language": "pt",
+   "file": "matematica-discreta/pt/chapter-03.json",
+   "count": 5,
+   "hash": "716eb53a6cd4678fdf6d0c165c1958567fe855ead3101c193a86ce6c68bf3822",
+   "revision": "9de8006e94b6",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "matematica-discreta",
+   "moduleKey": "chapter-04",
+   "language": "pt",
+   "file": "matematica-discreta/pt/chapter-04.json",
+   "count": 5,
+   "hash": "c1ab40fc81eef9959e556c40ff399393b83153149b038637f32111a01ab906b0",
+   "revision": "36b4cb1ccd97",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "matematica-discreta",
+   "moduleKey": "chapter-05",
+   "language": "pt",
+   "file": "matematica-discreta/pt/chapter-05.json",
+   "count": 5,
+   "hash": "3f1da3cd6bb291b7fbc1c3586da8ff62c5cb8def14bbb222d74eb405025b9117",
+   "revision": "f28565340c17",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "matematica-discreta",
+   "moduleKey": "chapter-06",
+   "language": "pt",
+   "file": "matematica-discreta/pt/chapter-06.json",
+   "count": 5,
+   "hash": "0eafaf52308320f3a15f9da0f5d4c0a7f8ed03453817ff7277575dcaf990731a",
+   "revision": "2cc3edbc4472",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "matematica-discreta",
+   "moduleKey": "chapter-07",
+   "language": "pt",
+   "file": "matematica-discreta/pt/chapter-07.json",
+   "count": 5,
+   "hash": "c5a2f027f3d8ff90085cf96b8f16331214b6c54dee393040de47decee546ed07",
+   "revision": "c389c44d9bab",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "matematica-discreta",
+   "moduleKey": "chapter-01",
+   "language": "en",
+   "file": "matematica-discreta/en/chapter-01.json",
+   "count": 5,
+   "hash": "e930c7faa36357bbb2bc6f33a174950b237adc5acb24cf85fe2cbbb5b70c483c",
+   "revision": "c1b806eef6f9",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "matematica-discreta",
+   "moduleKey": "chapter-02",
+   "language": "en",
+   "file": "matematica-discreta/en/chapter-02.json",
+   "count": 5,
+   "hash": "a87525cd0879c361136e83e9bce641e013da74d5cff9a12113fc27770c69f90e",
+   "revision": "5252ddfa09bf",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "matematica-discreta",
+   "moduleKey": "chapter-03",
+   "language": "en",
+   "file": "matematica-discreta/en/chapter-03.json",
+   "count": 5,
+   "hash": "8ef9336a873bbdb6c63c5b1cd8004fbfd99b05ce00891e9f034bfc256da80404",
+   "revision": "ca27ea860355",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "matematica-discreta",
+   "moduleKey": "chapter-04",
+   "language": "en",
+   "file": "matematica-discreta/en/chapter-04.json",
+   "count": 5,
+   "hash": "49cef9aec4abbdf08cd8a4a23620ef4fee287f72c0a2529ec256dec791e57ab3",
+   "revision": "393305e31c18",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "matematica-discreta",
+   "moduleKey": "chapter-05",
+   "language": "en",
+   "file": "matematica-discreta/en/chapter-05.json",
+   "count": 5,
+   "hash": "3d634edcf6a30ab6b33b3146b112f5f54af9d8a3aa55c122929cfb8aa59a6d48",
+   "revision": "01a5d1d4554a",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "matematica-discreta",
+   "moduleKey": "chapter-06",
+   "language": "en",
+   "file": "matematica-discreta/en/chapter-06.json",
+   "count": 5,
+   "hash": "ffbc9e7b30dd41d06ff34a8ba433af7f5d9557dc9c04517c047061553d03bc79",
+   "revision": "1e880800abaa",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "matematica-discreta",
+   "moduleKey": "chapter-07",
+   "language": "en",
+   "file": "matematica-discreta/en/chapter-07.json",
+   "count": 5,
+   "hash": "b9e338f04e177912c379bfa2d622c331ff4f35b1724608f5a2cab43c5a1c82f2",
+   "revision": "1aa430d23cba",
+   "unscored": [],
+   "open": []
   }
  ]
 }

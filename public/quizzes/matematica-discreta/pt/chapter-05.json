@@ -1,0 +1,147 @@
+{
+ "courseKey": "matematica-discreta",
+ "moduleKey": "chapter-05",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Uma loja vende um produto por $R\\textdollar{}\\,550{,}00$ à vista, ou em duas parcelas iguais de $R\\textdollar{}\\,300{,}00$, sendo a primeira paga no ato da compra (entrada) e a segunda após $1$ mês. Qual é a taxa mensal de juros efetivamente cobrada nessa compra a prazo?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$8{,}3\\%$ ao mês"
+    },
+    {
+     "value": "B",
+     "text": "$9{,}1\\%$ ao mês"
+    },
+    {
+     "value": "C",
+     "text": "$10{,}0\\%$ ao mês"
+    },
+    {
+     "value": "D",
+     "text": "$20{,}0\\%$ ao mês"
+    },
+    {
+     "value": "E",
+     "text": "$25{,}0\\%$ ao mês"
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "id": "2",
+   "prompt": "Um capital de $R\\textdollar{}\\,2.000{,}00$ é aplicado a juros compostos à taxa de $10\\%$ ao ano durante $3$ anos. Qual será o montante ao final desse período e qual é a diferença em relação ao montante que seria obtido a juros simples com a mesma taxa e o mesmo prazo?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Montante de $R\\textdollar{}\\,2.600{,}00$, sem diferença em relação aos juros simples."
+    },
+    {
+     "value": "B",
+     "text": "Montante de $R\\textdollar{}\\,2.662{,}00$, sendo $R\\textdollar{}\\,62{,}00$ maior que nos juros simples."
+    },
+    {
+     "value": "C",
+     "text": "Montante de $R\\textdollar{}\\,2.662{,}00$, sendo $R\\textdollar{}\\,62{,}00$ menor que nos juros simples."
+    },
+    {
+     "value": "D",
+     "text": "Montante de $R\\textdollar{}\\,2.620{,}00$, sendo $R\\textdollar{}\\,20{,}00$ maior que nos juros simples."
+    },
+    {
+     "value": "E",
+     "text": "Montante de $R\\textdollar{}\\,2.660{,}00$, sendo $R\\textdollar{}\\,60{,}00$ maior que nos juros simples."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Um empréstimo de $R\\textdollar{}\\,12.000{,}00$ será liquidado pelo Sistema de Amortização Constante (SAC) em $12$ parcelas mensais, com taxa de juros de $2\\%$ ao mês. Qual é o valor da $1^{\\underline a}$ prestação e da $2^{\\underline a}$ prestação, respectivamente?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$R\\textdollar{}\\,1.240{,}00$ e $R\\textdollar{}\\,1.240{,}00$"
+    },
+    {
+     "value": "B",
+     "text": "$R\\textdollar{}\\,1.220{,}00$ e $R\\textdollar{}\\,1.200{,}00$"
+    },
+    {
+     "value": "C",
+     "text": "$R\\textdollar{}\\,1.200{,}00$ e $R\\textdollar{}\\,1.180{,}00$"
+    },
+    {
+     "value": "D",
+     "text": "$R\\textdollar{}\\,1.240{,}00$ e $R\\textdollar{}\\,1.260{,}00$"
+    },
+    {
+     "value": "E",
+     "text": "$R\\textdollar{}\\,1.240{,}00$ e $R\\textdollar{}\\,1.220{,}00$"
+    }
+   ],
+   "correct": "E"
+  },
+  {
+   "id": "4",
+   "prompt": "Uma empresa desconta uma duplicata de valor nominal $R\\textdollar{}\\,5.000{,}00$, com vencimento em $3$ meses, em um banco que opera com desconto simples bancário (“por fora”) à taxa de $4\\%$ ao mês. Qual é o valor líquido (atual) recebido pela empresa?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$R\\textdollar{}\\,4.400{,}00$"
+    },
+    {
+     "value": "B",
+     "text": "$R\\textdollar{}\\,4.423{,}68$"
+    },
+    {
+     "value": "C",
+     "text": "$R\\textdollar{}\\,4.464{,}29$"
+    },
+    {
+     "value": "D",
+     "text": "$R\\textdollar{}\\,4.600{,}00$"
+    },
+    {
+     "value": "E",
+     "text": "$R\\textdollar{}\\,4.800{,}00$"
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "5",
+   "prompt": "Uma aplicação financeira anuncia taxa nominal de $12\\%$ ao ano com capitalização semestral. De acordo com o Teorema [5](book:chapter-05#5-4-4-o-número-e-e-a-matemática-financeira), qual é a taxa efetiva anual correspondente?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$12{,}00\\%$"
+    },
+    {
+     "value": "B",
+     "text": "$12{,}12\\%$"
+    },
+    {
+     "value": "C",
+     "text": "$12{,}36\\%$"
+    },
+    {
+     "value": "D",
+     "text": "$12{,}68\\%$"
+    },
+    {
+     "value": "E",
+     "text": "$14{,}40\\%$"
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "courseKey": "matematica-discreta",
+ "moduleKey": "chapter-04",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Sabendo que $\\log_a 2=0{,}30$ e $\\log_a 3=0{,}48$ (em certa base $a>1$), qual é o valor de $\\log_a\\!\\left(\\dfrac{12}{\\sqrt{3}}\\right)$?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$0{,}36$"
+    },
+    {
+     "value": "B",
+     "text": "$0{,}54$"
+    },
+    {
+     "value": "C",
+     "text": "$0{,}84$"
+    },
+    {
+     "value": "D",
+     "text": "$1{,}08$"
+    },
+    {
+     "value": "E",
+     "text": "$1{,}32$"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "2",
+   "prompt": "Seja $\\log_a:\\mathbb{R}^+\\to\\mathbb{R}$ uma função logarítmica com base $a>1$. Assinale a afirmação correta sobre suas propriedades.",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$\\log_a 0=1$, pois todo número elevado a zero resulta em $1$."
+    },
+    {
+     "value": "B",
+     "text": "Para todo $x$ com $0<x<1$, tem-se $\\log_a x>0$."
+    },
+    {
+     "value": "C",
+     "text": "A função $\\log_a$ é limitada superiormente, não podendo assumir valores arbitrariamente grandes."
+    },
+    {
+     "value": "D",
+     "text": "Números reais positivos menores do que $1$ têm logaritmos negativos, $\\log_a 1=0$, e números maiores do que $1$ têm logaritmos positivos."
+    },
+    {
+     "value": "E",
+     "text": "Existem dois números reais positivos distintos que possuem o mesmo logaritmo na base $a$."
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "id": "3",
+   "prompt": "Segundo o Teorema [4](book:chapter-04#4-2-logaritmos), dadas duas funções logarítmicas $L,M:\\mathbb{R}^+\\to\\mathbb{R}$, existe uma constante $c>0$ tal que $M(x)=c\\cdot L(x)$ para todo $x>0$. Se $L(2)=0{,}30$, $L(5)=0{,}70$ e $M(2)=0{,}60$, qual é o valor de $M(5)$?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$0{,}35$"
+    },
+    {
+     "value": "B",
+     "text": "$0{,}70$"
+    },
+    {
+     "value": "C",
+     "text": "$1{,}00$"
+    },
+    {
+     "value": "D",
+     "text": "$1{,}20$"
+    },
+    {
+     "value": "E",
+     "text": "$1{,}40$"
+    }
+   ],
+   "correct": "E"
+  },
+  {
+   "id": "4",
+   "prompt": "Seja $E(x)=a^x$ uma função exponencial (com $a>0$ e $a\\neq 1$) tal que $E(3)=8$ e $E(2)=4$. Usando a relação inversa entre exponencial e logaritmo e a propriedade $E(x+y)=E(x)\\cdot E(y)$, qual é o valor de $E(5)+\\log_a 8$?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$15$"
+    },
+    {
+     "value": "B",
+     "text": "$35$"
+    },
+    {
+     "value": "C",
+     "text": "$38$"
+    },
+    {
+     "value": "D",
+     "text": "$40$"
+    },
+    {
+     "value": "E",
+     "text": "$64$"
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "A respeito da função exponencial $E:\\mathbb{R}\\to\\mathbb{R}^+$ dada por $E(x)=a^x$, com $a>0$ e $a\\neq 1$, assinale a alternativa correta.",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "É crescente quando $a>1$, decrescente quando $0<a<1$, e satisfaz $E(x)>0$ para todo $x\\in\\mathbb{R}$."
+    },
+    {
+     "value": "B",
+     "text": "É crescente para todo $a>0$, inclusive quando $0<a<1$."
+    },
+    {
+     "value": "C",
+     "text": "Assume o valor zero em $x=0$, isto é, $E(0)=0$."
+    },
+    {
+     "value": "D",
+     "text": "Assume valores negativos sempre que $x<0$."
+    },
+    {
+     "value": "E",
+     "text": "Não é sobrejetiva sobre $\\mathbb{R}^+$, pois existem números reais positivos que não são potências de $a$."
+    }
+   ],
+   "correct": "A"
+  }
+ ]
+}

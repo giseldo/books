@@ -1,0 +1,147 @@
+{
+ "courseKey": "matematica-discreta",
+ "moduleKey": "chapter-04",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Given that $\\log_a 2=0{,}30$ and $\\log_a 3=0{,}48$ (for some base $a>1$), what is the value of $\\log_a\\!\\left(\\dfrac{12}{\\sqrt{3}}\\right)$?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$0{,}36$"
+    },
+    {
+     "value": "B",
+     "text": "$0{,}54$"
+    },
+    {
+     "value": "C",
+     "text": "$0{,}84$"
+    },
+    {
+     "value": "D",
+     "text": "$1{,}08$"
+    },
+    {
+     "value": "E",
+     "text": "$1{,}32$"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "2",
+   "prompt": "Let $\\log_a:\\mathbb{R}^+\\to\\mathbb{R}$ be a logarithmic function with base $a>1$. Select the correct statement regarding its properties.",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$\\log_a 0=1$, because any number raised to the power zero equals $1$."
+    },
+    {
+     "value": "B",
+     "text": "For every $x$ with $0<x<1$, we have $\\log_a x>0$."
+    },
+    {
+     "value": "C",
+     "text": "The function $\\log_a$ is bounded above and cannot take arbitrarily large values."
+    },
+    {
+     "value": "D",
+     "text": "Positive real numbers smaller than $1$ have negative logarithms, $\\log_a 1=0$, and numbers greater than $1$ have positive logarithms."
+    },
+    {
+     "value": "E",
+     "text": "There exist two distinct positive real numbers with the same base-$a$ logarithm."
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "id": "3",
+   "prompt": "By Theorem [4](book:chapter-04#4-2-logarithms), given two logarithmic functions $L,M:\\mathbb{R}^+\\to\\mathbb{R}$, there exists a constant $c>0$ such that $M(x)=c\\cdot L(x)$ for all $x>0$. If $L(2)=0{,}30$, $L(5)=0{,}70$, and $M(2)=0{,}60$, what is the value of $M(5)$?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$0{,}35$"
+    },
+    {
+     "value": "B",
+     "text": "$0{,}70$"
+    },
+    {
+     "value": "C",
+     "text": "$1{,}00$"
+    },
+    {
+     "value": "D",
+     "text": "$1{,}20$"
+    },
+    {
+     "value": "E",
+     "text": "$1{,}40$"
+    }
+   ],
+   "correct": "E"
+  },
+  {
+   "id": "4",
+   "prompt": "Let $E(x)=a^x$ be an exponential function (with $a>0$ and $a\\neq 1$) such that $E(3)=8$ and $E(2)=4$. Using the inverse relationship between exponential and logarithmic functions and the property $E(x+y)=E(x)\\cdot E(y)$, what is the value of $E(5)+\\log_a 8$?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$15$"
+    },
+    {
+     "value": "B",
+     "text": "$35$"
+    },
+    {
+     "value": "C",
+     "text": "$38$"
+    },
+    {
+     "value": "D",
+     "text": "$40$"
+    },
+    {
+     "value": "E",
+     "text": "$64$"
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "Regarding the exponential function $E:\\mathbb{R}\\to\\mathbb{R}^+$ given by $E(x)=a^x$, with $a>0$ and $a\\neq 1$, select the correct statement.",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "It is increasing when $a>1$, decreasing when $0<a<1$, and satisfies $E(x)>0$ for every $x\\in\\mathbb{R}$."
+    },
+    {
+     "value": "B",
+     "text": "It is increasing for every $a>0$, including when $0<a<1$."
+    },
+    {
+     "value": "C",
+     "text": "It equals zero at $x=0$, that is, $E(0)=0$."
+    },
+    {
+     "value": "D",
+     "text": "It takes negative values whenever $x<0$."
+    },
+    {
+     "value": "E",
+     "text": "It is not surjective onto $\\mathbb{R}^+$, because there are positive real numbers that are not powers of $a$."
+    }
+   ],
+   "correct": "A"
+  }
+ ]
+}

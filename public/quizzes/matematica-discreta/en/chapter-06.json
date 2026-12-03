@@ -1,0 +1,147 @@
+{
+ "courseKey": "matematica-discreta",
+ "moduleKey": "chapter-06",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "In the activity “Let’s go shopping” (Workshop 1), students compare the price of an item at two supermarkets using the formula $p=\\dfrac{\\Delta p}{p_m}\\cdot 100\\%$, where $p_m$ is the lower price. If a bag of rice costs $R\\textdollar{}\\,20{,}00$ at Market 1 and $R\\textdollar{}\\,25{,}00$ at Market 2, what is the percentage $p$ and what does it represent?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$20\\%$, indicating that Market 2 is $20\\%$ more expensive than Market 1."
+    },
+    {
+     "value": "B",
+     "text": "$25\\%$, indicating that the price at Market 2 is $25\\%$ higher than the lower price (Market 1)."
+    },
+    {
+     "value": "C",
+     "text": "$5\\%$, indicating the price difference in reais converted directly into a percentage."
+    },
+    {
+     "value": "D",
+     "text": "$80\\%$, indicating the percentage difference between the two markets."
+    },
+    {
+     "value": "E",
+     "text": "$125\\%$, indicating the percentage increase of Market 2 relative to Market 1."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "In the remarks to the activity “Financial mathematics on a pay stub” (Workshop 1), an important feature of Brazil’s Severance Guarantee Fund (FGTS) is emphasized. For an employee with a gross salary of $R\\textdollar{}\\,2.500{,}00$, what is the monthly FGTS deposit ($8\\%$) and how does it affect net pay?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$R\\textdollar{}\\,200{,}00$, deducted directly from the employee’s gross salary."
+    },
+    {
+     "value": "B",
+     "text": "$R\\textdollar{}\\,225{,}00$, split equally between employer and employee."
+    },
+    {
+     "value": "C",
+     "text": "$R\\textdollar{}\\,150{,}00$, deducted only when sales commissions are paid."
+    },
+    {
+     "value": "D",
+     "text": "$R\\textdollar{}\\,250{,}00$, withheld together with income tax at the source."
+    },
+    {
+     "value": "E",
+     "text": "$R\\textdollar{}\\,200{,}00$, deposited by the employer and not deducted from the worker’s salary."
+    }
+   ],
+   "correct": "E"
+  },
+  {
+   "id": "3",
+   "prompt": "Inspired by the activity “School tuition” (Workshop 1), suppose a school uses $80\\%$ of its tuition revenue to pay teacher payroll. If the school plans to raise teachers’ salaries by $20\\%$ and cap payroll at exactly $60\\%$ of the new revenue, what must the percentage increase in tuition be?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$20\\%$"
+    },
+    {
+     "value": "B",
+     "text": "$40\\%$"
+    },
+    {
+     "value": "C",
+     "text": "$50\\%$"
+    },
+    {
+     "value": "D",
+     "text": "$60\\%$"
+    },
+    {
+     "value": "E",
+     "text": "$80\\%$"
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "id": "4",
+   "prompt": "In Workshop 2 (“Dreaming of a home of your own”), a home loan is compared under the Price Table and the SAC system. Which statement accurately describes the difference between the two systems presented in that workshop?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Under SAC, the initial installment is higher than under Price, but the installments decrease over time and the total amount paid at the end is lower."
+    },
+    {
+     "value": "B",
+     "text": "Under Price, installments decrease linearly each month, resulting in less total interest paid."
+    },
+    {
+     "value": "C",
+     "text": "Under SAC, all installments have the exact same value from start to finish."
+    },
+    {
+     "value": "D",
+     "text": "Under Price, amortization is constant across all installments and interest increases each month."
+    },
+    {
+     "value": "E",
+     "text": "Both systems result in the exact same total amount paid at the end of a long-term loan."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "5",
+   "prompt": "In the introductory section of Chapter [6](book:chapter-06), when suggesting how the teacher should conduct the workshops in class (the *Before* and *After* stages), what pedagogical approach is recommended?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Providing the finished solution immediately to the groups to save class time."
+    },
+    {
+     "value": "B",
+     "text": "Working exclusively individually, without written submissions or class discussion."
+    },
+    {
+     "value": "C",
+     "text": "Encouraging groups to search for solutions independently without giving immediate answers, then acting as a facilitator in an organized discussion to reach consensus."
+    },
+    {
+     "value": "D",
+     "text": "Preventing students from raising their own questions during the final stage of the activity."
+    },
+    {
+     "value": "E",
+     "text": "Focusing on decontextualized drills unrelated to shopping, budgeting, or loans."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+# Final Remarks
+
+The goal of this work was to serve as a suggestion to help mathematics teachers with educational activities set in a concrete context in which students naturally see themselves. In this way, their participation in discussions of the content becomes effective, because subjects such as commercial mathematics, that is, ratio, proportion, and percentage, are part of their daily lives.
+
+It brings contextualized learning to these topics, using water and electricity bills and pay stubs and discussing all the commercial mathematics embedded in them, thus making room in the classroom for a discussion about conscious consumption and turning students into agents who spread this idea. Starting from financial mathematics, we addressed basic topics such as progressions, logarithms, and exponentials applied to subjects such as simple and compound interest and discounting, within themes such as credit, loans, investments, payment plans, and inflation. These topics invite reflection and arouse students’ curiosity, so the motivating problems in this work are offered as one more set of suggested activities for teachers to explore, raising questions such as: Is this the time to buy? Are the interest rates excessive? Cash or installments? A savings account or an investment fund?
+
+In this way, it promotes students’ critical participation, forming informed and independent citizens in the face of the problems they will encounter in the future.

@@ -1,0 +1,7 @@
+# Considerações Finais
+
+O objetivo deste trabalho foi de servir como sugestão para auxiliar o professor de matemática com atividades educacionais dentro de um contexto concreto no qual o aluno se veja naturalmente inserido. Assim, a participação dele nas discussões do conteúdo se tornará efetiva, porque fazem parte do seu cotidiano assuntos como matemática comercial, isto é, razão, proporção e porcentagem.
+
+Trazendo uma aprendizagem contextualizada com os temas, usando recibos de água, energia e contracheque, discutindo toda a matemática comercial neles embutida, abrindo assim espaço em sala de aula para uma discussão sobre consumo consciente e o transformando em um agente multiplicador dessa ideia. A partir da matemática financeira, falamos de temas básicos como progressões, logaritmos e exponenciais aplicados a assuntos como juros simples e compostos e descontos, dentro de temas como: créditos, empréstimos, investimentos, planos de pagamentos e inflação. São temas que proporcionam uma reflexão e despertam curiosidade no aluno, então os problemas motivadores contidos neste trabalho vêm como mais uma sugestão de atividades para o professor explorar, fazer questionamentos como: Esse é o momento para comprar? Os juros não estão abusivos? À vista ou a prazo? Poupança ou fundo de investimento?
+
+Logo, promovendo a participação crítica dos alunos, formando cidadãos conscientes e autônomos diante dos problemas futuros a serem enfrentados.

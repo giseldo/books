@@ -1075,6 +1075,295 @@
      "image_count": 0
     }
    ]
+  },
+  {
+   "course_key": "matematica-discreta",
+   "language": "pt",
+   "title": "Noções de Matemática Discreta",
+   "subtitle": "Aplicada à Matemática Financeira",
+   "description": "Razão, proporção, porcentagem, progressões, logaritmos e suas aplicações em juros, descontos e financiamentos.",
+   "authors": [
+    "Aldo Agustinho Alves",
+    "Giseldo da Silva Neo"
+   ],
+   "code_url": "",
+   "links": [],
+   "module_count": 12,
+   "characters": 125131,
+   "modules": [
+    {
+     "id": "matematica-discreta:pt:acknowledgments",
+     "module_key": "acknowledgments",
+     "position": 1,
+     "number": "",
+     "title": "Agradecimentos",
+     "content_file": "matematica-discreta/pt/acknowledgments.md",
+     "content_hash": "1ff0e904260a1ac6f6fa87abb8e358f93db592677b0d5b4456f3eacd7cf384b1",
+     "characters": 1082,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:pt:overview",
+     "module_key": "overview",
+     "position": 2,
+     "number": "",
+     "title": "Resumo",
+     "content_file": "matematica-discreta/pt/overview.md",
+     "content_hash": "c6f63a9f29864489dcf6ed0999582b6d4b6cfe83d86b548b6e021ff3e4df649e",
+     "characters": 685,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:pt:abstract",
+     "module_key": "abstract",
+     "position": 3,
+     "number": "",
+     "title": "Abstract",
+     "content_file": "matematica-discreta/pt/abstract.md",
+     "content_hash": "853dc23d2c6267d2cfbceee9588bab9be2d0ec5f006f3fde9d4362edb314a072",
+     "characters": 688,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:pt:chapter-01",
+     "module_key": "chapter-01",
+     "position": 4,
+     "number": "1",
+     "title": "Introdução",
+     "content_file": "matematica-discreta/pt/chapter-01.md",
+     "content_hash": "6a4edd5e286b871eb8f35f3d952e836f9a8164b0932c9198728bb586bd139183",
+     "characters": 4159,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:pt:chapter-02",
+     "module_key": "chapter-02",
+     "position": 5,
+     "number": "2",
+     "title": "Fundamentos de Razão, Proporção e Porcentagem",
+     "content_file": "matematica-discreta/pt/chapter-02.md",
+     "content_hash": "b9ac6829b97481e13b3c290b54738524394d8265a119ace0f3895dad837253cb",
+     "characters": 10345,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:pt:chapter-03",
+     "module_key": "chapter-03",
+     "position": 6,
+     "number": "3",
+     "title": "Fundamentos de Progressões Aritméticas e Geométricas",
+     "content_file": "matematica-discreta/pt/chapter-03.md",
+     "content_hash": "a8ebffaf186556b9282a65ca862618b6d5c86f56a8ef7be3ad4fc8cec30b7ebc",
+     "characters": 13559,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:pt:chapter-04",
+     "module_key": "chapter-04",
+     "position": 7,
+     "number": "4",
+     "title": "Fundamentos de Logaritmos e Exponenciais",
+     "content_file": "matematica-discreta/pt/chapter-04.md",
+     "content_hash": "e13da49e206bf51e39e2f7bde4b189828e114560efcdc4ccb450b54ef6d87797",
+     "characters": 17469,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:pt:chapter-05",
+     "module_key": "chapter-05",
+     "position": 8,
+     "number": "5",
+     "title": "Noções Básicas de Matemática Financeira",
+     "content_file": "matematica-discreta/pt/chapter-05.md",
+     "content_hash": "88d1f402e0989f11a0df8a6e436fc1022a581330284492961435781f95130a65",
+     "characters": 49769,
+     "image_count": 5
+    },
+    {
+     "id": "matematica-discreta:pt:chapter-06",
+     "module_key": "chapter-06",
+     "position": 9,
+     "number": "6",
+     "title": "Atividades Sugeridas",
+     "content_file": "matematica-discreta/pt/chapter-06.md",
+     "content_hash": "2a7216e7106f1f7690c8f7476aadca49ac5b238b6a34fbbe00dc107f90389264",
+     "characters": 18029,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:pt:chapter-07",
+     "module_key": "chapter-07",
+     "position": 10,
+     "number": "7",
+     "title": "Considerações Finais",
+     "content_file": "matematica-discreta/pt/chapter-07.md",
+     "content_hash": "d8ec1f5c08c8e8793cc2a9c2371056a009d0f33cfa985d599622567360033ad3",
+     "characters": 1456,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:pt:answer-key",
+     "module_key": "answer-key",
+     "position": 11,
+     "number": "",
+     "title": "Gabarito dos Exercícios",
+     "content_file": "matematica-discreta/pt/answer-key.md",
+     "content_hash": "26d8f824c7da69cb0fc924f729892ab796d8301b5405a25124aa980611e8c122",
+     "characters": 6874,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:pt:references",
+     "module_key": "references",
+     "position": 12,
+     "number": "",
+     "title": "Referências",
+     "content_file": "matematica-discreta/pt/references.md",
+     "content_hash": "07dda14aa594f3009992a9f37b06e765548acf6b2b069143c07f99932f34b27a",
+     "characters": 1016,
+     "image_count": 0
+    }
+   ],
+   "cover": "assets/matematica-discreta/cover.jpg"
+  },
+  {
+   "course_key": "matematica-discreta",
+   "language": "en",
+   "title": "An Introduction to Discrete Mathematics",
+   "subtitle": "With Applications to Financial Mathematics",
+   "description": "Ratios, proportions, percentages, sequences and logarithms, with applications to interest, discounts and loans.",
+   "authors": [
+    "Aldo Agustinho Alves",
+    "Giseldo da Silva Neo"
+   ],
+   "code_url": "",
+   "links": [],
+   "module_count": 11,
+   "characters": 121237,
+   "modules": [
+    {
+     "id": "matematica-discreta:en:acknowledgments",
+     "module_key": "acknowledgments",
+     "position": 1,
+     "number": "",
+     "title": "Acknowledgements",
+     "content_file": "matematica-discreta/en/acknowledgments.md",
+     "content_hash": "8b2043a556c55167614f3a3577d784b20d26c46f4a834625340d761ed2ac793f",
+     "characters": 1042,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:en:overview",
+     "module_key": "overview",
+     "position": 2,
+     "number": "",
+     "title": "Abstract",
+     "content_file": "matematica-discreta/en/overview.md",
+     "content_hash": "f92781722188476e3573c186a8cdb25f5bb2af87d8875f2ae0271606adcf8d59",
+     "characters": 690,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:en:chapter-01",
+     "module_key": "chapter-01",
+     "position": 3,
+     "number": "1",
+     "title": "Introduction",
+     "content_file": "matematica-discreta/en/chapter-01.md",
+     "content_hash": "1ca34e9610b5232186af7e596adc6cca687937aee5617c5c73edb56b40f18325",
+     "characters": 3901,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:en:chapter-02",
+     "module_key": "chapter-02",
+     "position": 4,
+     "number": "2",
+     "title": "Fundamentals of Ratio, Proportion, and Percentage",
+     "content_file": "matematica-discreta/en/chapter-02.md",
+     "content_hash": "56b4d3d45e71122fd5cf0e9850806c79404f4b3c34e9cbb9404e1a9f1e7ba18f",
+     "characters": 9996,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:en:chapter-03",
+     "module_key": "chapter-03",
+     "position": 5,
+     "number": "3",
+     "title": "Fundamentals of Arithmetic and Geometric Progressions",
+     "content_file": "matematica-discreta/en/chapter-03.md",
+     "content_hash": "fa1ecd7cf292beb49e2ab671ac72d27896cf5dc92152e3368f9bd5a2315e44b6",
+     "characters": 13590,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:en:chapter-04",
+     "module_key": "chapter-04",
+     "position": 6,
+     "number": "4",
+     "title": "Fundamentals of Logarithms and Exponentials",
+     "content_file": "matematica-discreta/en/chapter-04.md",
+     "content_hash": "fa445a42c44d3e77e1e23ce4f1e1a8e760791148b1d62b08b4d84ce9bc7d4c4e",
+     "characters": 17130,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:en:chapter-05",
+     "module_key": "chapter-05",
+     "position": 7,
+     "number": "5",
+     "title": "Basic Concepts of Financial Mathematics",
+     "content_file": "matematica-discreta/en/chapter-05.md",
+     "content_hash": "d945773a11431b012abd38b45a7bc82084be765bbc839d8cdb8c91ae721e4804",
+     "characters": 48619,
+     "image_count": 5
+    },
+    {
+     "id": "matematica-discreta:en:chapter-06",
+     "module_key": "chapter-06",
+     "position": 8,
+     "number": "6",
+     "title": "Suggested Activities",
+     "content_file": "matematica-discreta/en/chapter-06.md",
+     "content_hash": "5d9e2e462816d4fd66d8943ed4539fc35d612ce12e23197493799f84b72ad6d2",
+     "characters": 16831,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:en:chapter-07",
+     "module_key": "chapter-07",
+     "position": 9,
+     "number": "7",
+     "title": "Final Remarks",
+     "content_file": "matematica-discreta/en/chapter-07.md",
+     "content_hash": "1d38637666e6cd4c526f75dc35bc1d4a4a420e0d4eb197b909d469b94a3f14e5",
+     "characters": 1461,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:en:answer-key",
+     "module_key": "answer-key",
+     "position": 10,
+     "number": "",
+     "title": "Answer Key",
+     "content_file": "matematica-discreta/en/answer-key.md",
+     "content_hash": "f12ad96a1d148fdeec2b35a3dc987f048ad801b56f0f5110ca6b215b59bda016",
+     "characters": 6962,
+     "image_count": 0
+    },
+    {
+     "id": "matematica-discreta:en:references",
+     "module_key": "references",
+     "position": 11,
+     "number": "",
+     "title": "References",
+     "content_file": "matematica-discreta/en/references.md",
+     "content_hash": "044af6d1a2eec14e05ad351e8c05d652f92d88c15797b282666c90d7332837a8",
+     "characters": 1015,
+     "image_count": 0
+    }
+   ],
+   "cover": "assets/matematica-discreta/cover-en.jpg"
   }
  ]
 }

@@ -1,0 +1,147 @@
+{
+ "courseKey": "matematica-discreta",
+ "moduleKey": "chapter-07",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "In the Final Remarks, which everyday documents are highlighted as resources for teaching commercial mathematics and opening classroom discussions on conscious consumption?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Multinational balance sheets and foreign stock exchange reports."
+    },
+    {
+     "value": "B",
+     "text": "Water and electricity bills and pay stubs."
+    },
+    {
+     "value": "C",
+     "text": "Notary deeds and international trade contracts."
+    },
+    {
+     "value": "D",
+     "text": "Architectural blueprints and highway maps."
+    },
+    {
+     "value": "E",
+     "text": "Court certificates and marine insurance policies."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Considering the synthesis developed throughout the book and revisited in the Final Remarks, which pairing of mathematical topics with financial applications is correct?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Arithmetic progression — compound interest; Geometric progression — simple interest."
+    },
+    {
+     "value": "B",
+     "text": "Logarithms — supermarket discounts only; Ratio — continuous compounding."
+    },
+    {
+     "value": "C",
+     "text": "Arithmetic progression — simple interest and SAC installments; Geometric progression — compound interest and uniform payment series; Logarithms and exponentials — term length, inflation, and continuous compounding."
+    },
+    {
+     "value": "D",
+     "text": "Percentage — SAC system only; Exponentials — pay stubs and salaries only."
+    },
+    {
+     "value": "E",
+     "text": "Geometric progression — sales commissions only; Arithmetic progression — cumulative inflation only."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "Toward the end of the Final Remarks, the text proposes guiding questions to spark students’ critical thinking about everyday financial decisions. Which option lists examples of those questions?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "“How can we avoid studying percentages in school? How can we replace calculations with random guesses?”"
+    },
+    {
+     "value": "B",
+     "text": "“What is the formula for implicit differentiation? How do we integrate discontinuous functions?”"
+    },
+    {
+     "value": "C",
+     "text": "“Which bank has the most physical branches? Which card has the best design?”"
+    },
+    {
+     "value": "D",
+     "text": "“Why does simple interest always yield more than compound interest in the long run?”"
+    },
+    {
+     "value": "E",
+     "text": "“Is this the time to buy? Are the interest rates excessive? Cash or installments? A savings account or an investment fund?”"
+    }
+   ],
+   "correct": "E"
+  },
+  {
+   "id": "4",
+   "prompt": "One of the questions highlighted in the Final Remarks is “A savings account or an investment fund?”. Based on the material covered in the book, what fundamental difference distinguishes these two options?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Savings accounts are taxed at $22{,}5\\%$ income tax regardless of term, whereas investment funds are always tax-exempt."
+    },
+    {
+     "value": "B",
+     "text": "Investment funds credit returns only on a monthly anniversary date and never charge an administration fee."
+    },
+    {
+     "value": "C",
+     "text": "Savings accounts use simple interest exclusively, whereas investment funds follow an arithmetic progression."
+    },
+    {
+     "value": "D",
+     "text": "Savings accounts are exempt from income tax and credit returns only on the monthly anniversary date, whereas investment funds charge an administration fee and apply regressive income tax rates based on the investment term."
+    },
+    {
+     "value": "E",
+     "text": "Investment funds require multi-million-real deposits and are inaccessible to small investors."
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "id": "5",
+   "prompt": "What is the central educational goal concluded in Chapter [7](book:chapter-07) from integrating Basic Mathematics and Financial Mathematics through contextualized activities?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Promoting students’ critical participation, forming informed and independent citizens in the face of future financial problems."
+    },
+    {
+     "value": "B",
+     "text": "Limiting students to mechanically reproducing banking calculations."
+    },
+    {
+     "value": "C",
+     "text": "Turning high school into a program devoted exclusively to corporate accounting."
+    },
+    {
+     "value": "D",
+     "text": "Separating the subject of Mathematics from situations students experience outside school."
+    },
+    {
+     "value": "E",
+     "text": "Restricting financial discussions to teachers alone, avoiding classroom debate."
+    }
+   ],
+   "correct": "A"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "courseKey": "matematica-discreta",
+ "moduleKey": "chapter-03",
+ "language": "en",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "A piece of equipment purchased for $R\\textdollar{}\\,24.000{,}00$ depreciates by a constant amount of $R\\textdollar{}\\,1.800{,}00$ at the end of each year of use, forming a decreasing arithmetic progression $(a_n)$ with $a_1=24.000$ and common difference $r=-1.800$. What is the value of the $7\\text{th}$ term $a_7$, corresponding to the value of the equipment after $6$ years of use?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$R\\textdollar{}\\,11.400{,}00$"
+    },
+    {
+     "value": "B",
+     "text": "$R\\textdollar{}\\,13.200{,}00$"
+    },
+    {
+     "value": "C",
+     "text": "$R\\textdollar{}\\,15.000{,}00$"
+    },
+    {
+     "value": "D",
+     "text": "$R\\textdollar{}\\,16.800{,}00$"
+    },
+    {
+     "value": "E",
+     "text": "$R\\textdollar{}\\,18.600{,}00$"
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "In an increasing arithmetic progression with common difference $r=0{,}5$, the first term is $a_1=12{,}5$ and the last term is $a_n=32{,}5$. How many terms does this progression have?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$38$"
+    },
+    {
+     "value": "B",
+     "text": "$39$"
+    },
+    {
+     "value": "C",
+     "text": "$40$"
+    },
+    {
+     "value": "D",
+     "text": "$41$"
+    },
+    {
+     "value": "E",
+     "text": "$42$"
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "id": "3",
+   "prompt": "To build a financial reserve, a person deposits $R\\textdollar{}\\,50{,}00$ in the $1\\text{st}$ month and increases the deposit by $R\\textdollar{}\\,20{,}00$ in each following month ($R\\textdollar{}\\,70{,}00$ in the $2\\text{nd}$ month, $R\\textdollar{}\\,90{,}00$ in the $3\\text{rd}$ month, and so on). What will be the total amount deposited at the end of $12$ months (ignoring interest)?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$R\\textdollar{}\\,1.500{,}00$"
+    },
+    {
+     "value": "B",
+     "text": "$R\\textdollar{}\\,1.680{,}00$"
+    },
+    {
+     "value": "C",
+     "text": "$R\\textdollar{}\\,1.800{,}00$"
+    },
+    {
+     "value": "D",
+     "text": "$R\\textdollar{}\\,1.860{,}00$"
+    },
+    {
+     "value": "E",
+     "text": "$R\\textdollar{}\\,1.920{,}00$"
+    }
+   ],
+   "correct": "E"
+  },
+  {
+   "id": "4",
+   "prompt": "Consider the geometric progression $(-4,-12,-36,\\dots)$. Regarding its classification and the value of its $5\\text{th}$ term $a_5$, select the correct option.",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "It is decreasing, with $q=3$ and $a_5=-324$."
+    },
+    {
+     "value": "B",
+     "text": "It is increasing, with $q=3$ and $a_5=-324$."
+    },
+    {
+     "value": "C",
+     "text": "It is alternating, with $q=-3$ and $a_5=-324$."
+    },
+    {
+     "value": "D",
+     "text": "It is decreasing, with $q=3$ and $a_5=-972$."
+    },
+    {
+     "value": "E",
+     "text": "It is increasing, with $q=-3$ and $a_5=324$."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "5",
+   "prompt": "What is the sum of the first $6$ terms of the geometric progression $(2,6,18,\\dots)$?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$242$"
+    },
+    {
+     "value": "B",
+     "text": "$486$"
+    },
+    {
+     "value": "C",
+     "text": "$728$"
+    },
+    {
+     "value": "D",
+     "text": "$972$"
+    },
+    {
+     "value": "E",
+     "text": "$1.456$"
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

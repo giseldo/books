@@ -1,0 +1,147 @@
+{
+ "courseKey": "matematica-discreta",
+ "moduleKey": "chapter-01",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "De acordo com a proposta apresentada na Introdução, qual é o papel principal da Educação Financeira no ensino básico?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Substituir integralmente os conteúdos tradicionais de Álgebra e Geometria por técnicas contábeis."
+    },
+    {
+     "value": "B",
+     "text": "Restringir o estudo da Matemática Financeira apenas aos cursos superiores de Economia e Administração."
+    },
+    {
+     "value": "C",
+     "text": "Priorizar exclusivamente a memorização de fórmulas sem relação com a realidade do estudante."
+    },
+    {
+     "value": "D",
+     "text": "Formar cidadãos críticos e conscientes, capazes de compreender e tomar decisões fundamentadas em situações financeiras do cotidiano."
+    },
+    {
+     "value": "E",
+     "text": "Eliminar o uso de cálculos matemáticos em operações comerciais do dia a dia."
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "id": "2",
+   "prompt": "A Introdução destaca que o estudo da Matemática Financeira se intensificou com sua recomendação nos Parâmetros Curriculares Nacionais (PCN’s). Qual situação cotidiana é citada como exemplo de armadilha que pode gerar prejuízo ao consumidor desatento?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A obrigatoriedade de pagar tarifas extras em compras feitas exclusivamente à vista."
+    },
+    {
+     "value": "B",
+     "text": "A impossibilidade de verificar se as prestações de um financiamento estão corretas."
+    },
+    {
+     "value": "C",
+     "text": "Ofertas anunciadas com “taxa zero de juros”, nas quais o pagamento a longo prazo é apresentado como igual ao pagamento à vista, ocultando custos financeiros."
+    },
+    {
+     "value": "D",
+     "text": "O uso exclusivo da capitalização simples em todos os financiamentos bancários."
+    },
+    {
+     "value": "E",
+     "text": "A ausência de relação entre a incidência de juros e o saldo devedor de uma dívida."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "Segundo o Capítulo [1](book:chapter-01), quais habilidades práticas são apontadas como necessárias para o pleno exercício da cidadania nas relações financeiras?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Decidir entre comprar à vista ou a prazo, verificar se as taxas anunciadas coincidem com as realmente aplicadas e compreender a incidência de juros sobre o saldo devedor."
+    },
+    {
+     "value": "B",
+     "text": "Operar exclusivamente no mercado internacional de ações e derivativos financeiros."
+    },
+    {
+     "value": "C",
+     "text": "Evitar qualquer forma de compra parcelada, independentemente das condições oferecidas."
+    },
+    {
+     "value": "D",
+     "text": "Calcular impostos federais sem recorrer a conceitos de matemática básica."
+    },
+    {
+     "value": "E",
+     "text": "Decorar tabelas bancárias prontas sem compreender os fundamentos matemáticos envolvidos."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "4",
+   "prompt": "Na organização deste livro, os conceitos de Matemática Financeira (Capítulo [5](book:chapter-05)) são introduzidos de modo natural como aplicações de conteúdos matemáticos estudados nos capítulos anteriores. Quais são esses fundamentos?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Apenas geometria espacial e trigonometria no triângulo retângulo."
+    },
+    {
+     "value": "B",
+     "text": "Apenas matrizes, determinantes e sistemas lineares."
+    },
+    {
+     "value": "C",
+     "text": "Apenas estatística descritiva e análise combinatória."
+    },
+    {
+     "value": "D",
+     "text": "Apenas cálculo diferencial de várias variáveis e equações diferenciais."
+    },
+    {
+     "value": "E",
+     "text": "Razão, proporção, porcentagem, progressões aritméticas e geométricas, logaritmos e exponenciais."
+    }
+   ],
+   "correct": "E"
+  },
+  {
+   "id": "5",
+   "prompt": "De acordo com a Introdução, em quais etapas da escolaridade básica o estudo contextualizado da Matemática Financeira tem importância fundamental para desenvolver a análise crítica do aluno?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Exclusivamente na Educação Infantil."
+    },
+    {
+     "value": "B",
+     "text": "Tanto no Ensino Fundamental quanto no Ensino Médio."
+    },
+    {
+     "value": "C",
+     "text": "Apenas na última série do Ensino Médio, com foco em vestibulares."
+    },
+    {
+     "value": "D",
+     "text": "Somente em cursos técnicos profissionalizantes de nível pós-médio."
+    },
+    {
+     "value": "E",
+     "text": "Apenas nos cursos de pós-graduação em Educação Matemática."
+    }
+   ],
+   "correct": "B"
+  }
+ ]
+}

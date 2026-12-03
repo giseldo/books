@@ -1,0 +1,147 @@
+{
+ "courseKey": "matematica-discreta",
+ "moduleKey": "chapter-02",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Em um mapa, uma estrada de $10\\text{ km}$ de comprimento real está representada por um segmento de $5\\text{ cm}$. Qual é a escala utilizada nesse mapa?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$1:200.000$"
+    },
+    {
+     "value": "B",
+     "text": "$1:400.000$"
+    },
+    {
+     "value": "C",
+     "text": "$1:500.000$"
+    },
+    {
+     "value": "D",
+     "text": "$1:2.000.000$"
+    },
+    {
+     "value": "E",
+     "text": "$1:5.000.000$"
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "2",
+   "prompt": "Um trem percorre a distância entre duas cidades em $4\\text{ horas}$ a uma velocidade média de $180\\text{ km/h}$. Se outro trem fizer o mesmo percurso a uma velocidade média de $240\\text{ km/h}$, quanto tempo levará?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$2\\text{ h }30\\text{ min}$"
+    },
+    {
+     "value": "B",
+     "text": "$3\\text{ h}$"
+    },
+    {
+     "value": "C",
+     "text": "$3\\text{ h }20\\text{ min}$"
+    },
+    {
+     "value": "D",
+     "text": "$4\\text{ h }30\\text{ min}$"
+    },
+    {
+     "value": "E",
+     "text": "$5\\text{ h }20\\text{ min}$"
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Três sócios investiram quantias proporcionais a $2$, $3$ e $5$ em um pequeno negócio e decidiram dividir um lucro total de $R\\textdollar{}\\,12.000{,}00$ na mesma proporção. Quanto receberá o sócio que contribuiu com a parte proporcional a $3$?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$R\\textdollar{}\\,2.400{,}00$"
+    },
+    {
+     "value": "B",
+     "text": "$R\\textdollar{}\\,3.000{,}00$"
+    },
+    {
+     "value": "C",
+     "text": "$R\\textdollar{}\\,3.200{,}00$"
+    },
+    {
+     "value": "D",
+     "text": "$R\\textdollar{}\\,3.600{,}00$"
+    },
+    {
+     "value": "E",
+     "text": "$R\\textdollar{}\\,6.000{,}00$"
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "id": "4",
+   "prompt": "Após sofrer um reajuste de $15\\%$, o preço de um eletrodoméstico passou a ser $R\\textdollar{}\\,460{,}00$. Qual era o preço desse produto antes do reajuste?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$R\\textdollar{}\\,391{,}00$"
+    },
+    {
+     "value": "B",
+     "text": "$R\\textdollar{}\\,395{,}00$"
+    },
+    {
+     "value": "C",
+     "text": "$R\\textdollar{}\\,400{,}00$"
+    },
+    {
+     "value": "D",
+     "text": "$R\\textdollar{}\\,415{,}00$"
+    },
+    {
+     "value": "E",
+     "text": "$R\\textdollar{}\\,445{,}00$"
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "5",
+   "prompt": "O preço de um produto era $R\\textdollar{}\\,80{,}00$ em janeiro e passou para $R\\textdollar{}\\,104{,}00$ em dezembro do mesmo ano. De acordo com a definição de variação percentual $j=\\dfrac{V_t-V_0}{V_0}$, qual foi a taxa de crescimento desse preço no período?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$20\\%$"
+    },
+    {
+     "value": "B",
+     "text": "$23{,}1\\%$"
+    },
+    {
+     "value": "C",
+     "text": "$24\\%$"
+    },
+    {
+     "value": "D",
+     "text": "$25\\%$"
+    },
+    {
+     "value": "E",
+     "text": "$30\\%$"
+    }
+   ],
+   "correct": "E"
+  }
+ ]
+}

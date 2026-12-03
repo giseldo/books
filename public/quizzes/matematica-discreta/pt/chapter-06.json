@@ -1,0 +1,147 @@
+{
+ "courseKey": "matematica-discreta",
+ "moduleKey": "chapter-06",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Na atividade “Vamos às compras” (Oficina 1), os alunos comparam o preço de um produto em dois supermercados usando a fórmula $p=\\dfrac{\\Delta p}{p_m}\\cdot 100\\%$, em que $p_m$ é o preço menor. Se um pacote de arroz custa $R\\textdollar{}\\,20{,}00$ no Mercado 1 e $R\\textdollar{}\\,25{,}00$ no Mercado 2, qual é o valor percentual $p$ e o que ele representa?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$20\\%$, indicando que o Mercado 2 é $20\\%$ mais caro que o Mercado 1."
+    },
+    {
+     "value": "B",
+     "text": "$25\\%$, indicando que o preço no Mercado 2 é $25\\%$ maior do que o menor preço (Mercado 1)."
+    },
+    {
+     "value": "C",
+     "text": "$5\\%$, indicando a diferença em reais convertida diretamente em porcentagem."
+    },
+    {
+     "value": "D",
+     "text": "$80\\%$, indicando a diferença percentual entre os dois mercados."
+    },
+    {
+     "value": "E",
+     "text": "$125\\%$, indicando o aumento percentual do Mercado 2 em relação ao Mercado 1."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Nos comentários da atividade “A matemática financeira no contracheque” (Oficina 1), destaca-se uma característica importante do Fundo de Garantia do Tempo de Serviço (FGTS). Para um funcionário com salário bruto de $R\\textdollar{}\\,2.500{,}00$, qual é o valor do recolhimento mensal do FGTS ($8\\%$) e como ele afeta o salário líquido?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$R\\textdollar{}\\,200{,}00$, valor descontado diretamente do salário bruto do empregado."
+    },
+    {
+     "value": "B",
+     "text": "$R\\textdollar{}\\,225{,}00$, valor dividido igualmente entre empregador e empregado."
+    },
+    {
+     "value": "C",
+     "text": "$R\\textdollar{}\\,150{,}00$, valor descontado apenas quando há comissões sobre vendas."
+    },
+    {
+     "value": "D",
+     "text": "$R\\textdollar{}\\,250{,}00$, valor retido junto com o Imposto de Renda na fonte."
+    },
+    {
+     "value": "E",
+     "text": "$R\\textdollar{}\\,200{,}00$, valor recolhido pelo empregador e que não é descontado do salário do trabalhador."
+    }
+   ],
+   "correct": "E"
+  },
+  {
+   "id": "3",
+   "prompt": "Inspirado na atividade “Mensalidades escolares” (Oficina 1), suponha que uma escola utilize $80\\%$ de sua receita de mensalidades para pagar a folha de professores. Se a escola pretende reajustar o salário dos professores em $20\\%$ e limitar esse gasto a exatamente $60\\%$ da nova receita, qual deve ser o reajuste percentual das mensalidades?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "$20\\%$"
+    },
+    {
+     "value": "B",
+     "text": "$40\\%$"
+    },
+    {
+     "value": "C",
+     "text": "$50\\%$"
+    },
+    {
+     "value": "D",
+     "text": "$60\\%$"
+    },
+    {
+     "value": "E",
+     "text": "$80\\%$"
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "id": "4",
+   "prompt": "Na Oficina 2 (“Sonhando com a casa própria”), compara-se um financiamento imobiliário pela Tabela Price e pelo Sistema SAC. Qual afirmação descreve corretamente a diferença entre os dois sistemas apresentada nessa oficina?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "No SAC, a prestação inicial é maior que na Price, porém as parcelas decrescem ao longo do tempo e o total pago ao final é menor."
+    },
+    {
+     "value": "B",
+     "text": "Na Price, as prestações decrescem linearmente a cada mês, resultando em menos juros pagos no total."
+    },
+    {
+     "value": "C",
+     "text": "No SAC, todas as prestações têm o mesmo valor do início ao fim do financiamento."
+    },
+    {
+     "value": "D",
+     "text": "Na Price, a amortização é constante em todas as parcelas e os juros aumentam a cada mês."
+    },
+    {
+     "value": "E",
+     "text": "Os dois sistemas produzem exatamente o mesmo valor total pago ao final de um financiamento de longo prazo."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "5",
+   "prompt": "Na seção introdutória do Capítulo [6](book:chapter-06), ao sugerir como o professor deve conduzir as oficinas em sala de aula (momentos *Antes* e *Depois*), qual postura pedagógica é recomendada?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Fornecer imediatamente a solução pronta aos grupos para otimizar o tempo da aula."
+    },
+    {
+     "value": "B",
+     "text": "Trabalhar exclusivamente de forma individual, sem entrega escrita nem discussão coletiva."
+    },
+    {
+     "value": "C",
+     "text": "Estimular a busca autônoma de soluções em grupo sem dar respostas imediatas, atuando depois como orientador em uma discussão organizada para buscar consenso."
+    },
+    {
+     "value": "D",
+     "text": "Evitar que os alunos formulem questionamentos próprios durante a etapa final da atividade."
+    },
+    {
+     "value": "E",
+     "text": "Priorizar exercícios descontextualizados sem relação com compras, orçamento ou financiamentos."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

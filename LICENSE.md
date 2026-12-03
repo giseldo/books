@@ -2,7 +2,8 @@
 
 | Material | Licença |
 |---|---|
-| Texto, exercícios, figuras, capa e descrições dos livros | © Giseldo Neo e Alana Neo. Todos os direitos reservados. |
+| Texto, exercícios, figuras, capa e descrições dos livros, exceto Noções de Matemática Discreta | © Giseldo Neo e Alana Neo. Todos os direitos reservados. |
+| Noções de Matemática Discreta aplicada à Matemática Financeira | © Aldo Agustinho Alves e Giseldo da Silva Neo. Todos os direitos reservados. |
 | Código do site e dos scripts | [Apache License 2.0](LICENSE-CODE), com os avisos de [NOTICE](NOTICE) |
 
 ## Conteúdo dos livros

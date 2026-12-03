@@ -3,8 +3,8 @@
 
 Uso:  npm run import:book -- [livro] [pasta]
 
-  livro  chatbots, agentes ou modelos; sem ele, importa todos
-  pasta  pasta do livro; por padrão, "../Construindo Chatbots", "../Construindo Agentes" ou "../Modelos de linguagem"
+  livro  chatbots, agentes, modelos ou discreta; sem ele, importa todos
+  pasta  pasta do livro; por padrão, a pasta de origem configurada em BOOKS
 
 A pasta do livro é apenas lida. Requer pandoc; o desenho em TikZ também requer
 lualatex e pdftoppm, e os diagramas Mermaid requerem o Chrome e o Quarto (que traz
@@ -29,6 +29,8 @@ ROLES = {
     "prefácio": "preface", "preface": "preface", "informações": "information", "information": "information",
     "publication-information": "information", "resumo": "overview", "overview": "overview", "abstract": "overview",
     "agradecimentos": "acknowledgments", "acknowledgments": "acknowledgments",
+    "acknowledgements": "acknowledgments", "cap:gabarito": "answer-key",
+    "references-web": "references",
     "sobre-os-autores": "authors", "about-the-authors": "authors", "references": "references",
 }
 warnings: list[str] = []
@@ -106,6 +108,42 @@ def load_agentes(root, language):
         answers[chapter] = [letter for _, _, letter in pairs]
     text = text.replace(section.group(0), "")
     return BOOK_HEADER + mark_listing_captions(text) + "\n", answers
+
+
+def load_discreta(root, language):
+    """Lê a edição e associa as respostas do quadro aos capítulos identificados por rótulo."""
+    path = root / ("main.tex" if language == "pt" else "en/main.tex")
+    text = path.read_text(encoding="utf-8")
+    text = re.sub(r"\\begin\{tikzpicture\}\[remember picture,overlay\].*?\\end\{tikzpicture\}", "", text, count=1, flags=re.S)
+    # Reproduz só os valores usados nos exercícios, sem os dados dos documentos.
+    examples = {
+        "faturas": (
+            "Energia: total de R$ 146,20, com R$ 19,23 de iluminação pública. Água: total de R$ 41,21, com R$ 3,81 de PIS e COFINS.",
+            "Electricity: R$ 146.20 total, including R$ 19.23 for public lighting. Water: R$ 41.21 total, including R$ 3.81 in PIS and COFINS taxes.",
+        ),
+        "boleto": (
+            "Parcela: R$ 543,83. Vencimento: 4 de outubro de 2015. Multa após o vencimento: R$ 10,88. Juros diários de mora: R$ 2,36.",
+            "Installment: R$ 543.83. Due October 4, 2015. Late fee: R$ 10.88. Daily late interest: R$ 2.36.",
+        ),
+    }
+    for name, summaries in examples.items():
+        summary = summaries[0 if language == "pt" else 1].replace("R$", "BRL")
+        text = re.sub(rf"\\includegraphics\[[^\]]*\]\{{fig/{name}\.png\}}", lambda _: summary, text)
+    if language == "pt":
+        text = text.replace(r"\chapter*{Abstract}", r"\chapter*{Abstract}\label{abstract-en}")
+    chapters = re.findall(r"(?m)^\\chapter\{[^}]+\}\\label\{([^}]+)\}", text)
+    rows = re.findall(r"(?m)^(?:Capítulo|Chapter)~\\ref\{([^}]+)\}((?:\s*&\s*\([A-E]\)){5})\s*\\\\", text)
+    answers = {label: re.findall(r"\(([A-E])\)", row) for label, row in rows}
+    if not chapters or len(rows) != len(chapters) or set(chapters) != answers.keys():
+        raise RuntimeError(f"[{language}] gabarito de matemática discreta não corresponde aos capítulos")
+    title = "Referências" if language == "pt" else "References"
+    text = re.sub(r"\\begin\{thebibliography\}\{[^}]*\}",
+                  lambda _: rf"\chapter*{{{title}}}\label{{references-web}}\begin{{itemize}}", text)
+    text = re.sub(r"\\bibitem(?:\[[^\]]*\])?\{([^}]+)\}", lambda m: rf"\item \texttt{{{m[1]}}}", text)
+    text = text.replace(r"\end{thebibliography}", r"\end{itemize}")
+    text = re.sub(r"\\cite\{([^}]+)\}", lambda m: rf"\href{{book:references}}{{[{m[1]}]}}", text)
+    text = text.replace(r"R\$", r"R\textdollar{}")
+    return text, {str(index): answers[label] for index, label in enumerate(chapters, 1)}
 
 
 def load_modelos(root, language):
@@ -191,6 +229,26 @@ BOOKS = {
             },
         },
     },
+    "discreta": {
+        "key": "matematica-discreta", "folder": "Noçoes de matemática discreta", "load": load_discreta,
+        "authors": ["Aldo Agustinho Alves", "Giseldo da Silva Neo"],
+        "code_url": "",
+        "answer_sheet": True,
+        "quiz_preamble": True,
+        "cover": {"pt": "fig/capa.jpg", "en": "en/capa.jpg"},
+        "editions": {
+            "pt": {
+                "title": "Noções de Matemática Discreta",
+                "subtitle": "Aplicada à Matemática Financeira",
+                "description": "Razão, proporção, porcentagem, progressões, logaritmos e suas aplicações em juros, descontos e financiamentos.",
+            },
+            "en": {
+                "title": "An Introduction to Discrete Mathematics",
+                "subtitle": "With Applications to Financial Mathematics",
+                "description": "Ratios, proportions, percentages, sequences and logarithms, with applications to interest, discounts and loans.",
+            },
+        },
+    },
 }
 WORDS = {
     "pt": {"references": "Referências", "figure": "Figura", "listing": "Lista", "table": "Tabela", "diagram": "Diagrama"},
@@ -241,7 +299,7 @@ def parse_exercises(block):
 
 def extract_exercises(source):
     """Retira as seções de exercícios e devolve-as por posição do capítulo."""
-    heading = re.compile(r"(?m)^[ \t]*\\section\*?\{(?:Exercícios|Exercises)\}")
+    heading = re.compile(r"(?m)^[ \t]*\\section\*?\{(?:Exercícios(?: de Múltipla Escolha)?|(?:Multiple-Choice )?Exercises)\}")
     boundary = re.compile(r"(?m)^[ \t]*\\(?:chapter|section|end\{document\}|bibliography|begin\{appendices\}|end\{appendices\})")
     blocks = []
     while match := heading.search(source):
@@ -388,7 +446,8 @@ def slugify(value):
 def dollar_math(text):
     """O gfm escreve $`x`$ e blocos math; o leitor (remark-math) entende $x$ e $$."""
     text = re.sub(r"\$`([^`\n]+)`\$", r"$\1$", text)
-    return re.sub(r"(?m)^```+ ?math\n(.*?)\n```+$", lambda m: f"$$\n{m.group(1)}\n$$", text, flags=re.S)
+    text = re.sub(r"\\\(([^\n]+?)\\\)", r"$\1$", text)
+    return re.sub(r"(?ms)^([ >]*)(`{3,}) ?math\n(.*?)\n\1\2$", r"\1$$\n\3\n\1$$", text)
 
 
 def to_markdown(api, blocks):
@@ -397,13 +456,17 @@ def to_markdown(api, blocks):
                            document.encode()))
 
 
-def fragments(api_source, items):
+def fragments(edition, items):
     """Converte vários trechos LaTeX em Markdown com uma única chamada ao pandoc."""
     if not items:
         return []
     body = "\n\nFRAGMENTSPLIT\n\n".join(items)
-    text = dollar_math(run(["pandoc", "-f", "latex", "-t", "gfm-raw_html+tex_math_dollars", "--wrap=none"],
-                           ("\\begin{document}\n" + body + "\n\\end{document}\n").encode()))
+    source = (edition.quiz_preamble + "\\begin{document}\n" + body + "\n\\end{document}\n").encode()
+    if edition.quiz_preamble:
+        document = json.loads(run(["pandoc", "-f", "latex", "-t", "json"], source))
+        text = to_markdown(edition.api, edition.blocks_of(document["blocks"], ""))
+    else:
+        text = dollar_math(run(["pandoc", "-f", "latex", "-t", "gfm-raw_html+tex_math_dollars", "--wrap=none"], source))
     result = [part.strip() for part in re.split(r"(?m)^FRAGMENTSPLIT$", text)]
     if len(result) != len(items):
         raise RuntimeError("Não foi possível separar os trechos dos exercícios.")
@@ -417,6 +480,7 @@ class Edition:
         self.words = {**WORDS[language], **book["editions"][language]}
         self.assets = SITE / "public" / "assets" / self.slug
         text, answers = book["load"](root, language)
+        self.quiz_preamble = text.partition(r"\begin{document}")[0] if book.get("quiz_preamble") else ""
         # Só usa o gabarito do fim do livro quando o autor o confirmou (answer_sheet).
         self.answers = answers if book.get("answer_sheet") else {}
         lang = ["-M", f"lang={'pt-BR' if language == 'pt' else 'en-US'}"]
@@ -433,7 +497,9 @@ class Edition:
                 "figures": len(re.findall(r"(?m)^[^%\n]*\\includegraphics", source)),
                 "code": len(re.findall(r"(?m)^[^%\n]*\\begin\{(?:minted|verbatim)\}", source)),
             }
-            command = ["pandoc", "-f", "latex", "-t", "json", "--citeproc", f"--bibliography={book['bib'][language]}", *lang]
+            command = ["pandoc", "-f", "latex", "-t", "json", *lang]
+            if "bib" in book:
+                command.extend(["--citeproc", f"--bibliography={book['bib'][language]}"])
         document = json.loads(run(command, source.encode(), cwd=root))
         self.api, self.blocks = document["pandoc-api-version"], document["blocks"]
         self.chapters, self.labels, self.cites = [], {}, 0
@@ -479,7 +545,7 @@ class Edition:
     def number(self):
         for chapter in self.chapters:
             counters = [0, 0]
-            figures = listings = tables = 0
+            figures = listings = tables = equations = 0
             holder = ""
             anchor, used = "", {}
             prefix = chapter["number"]
@@ -487,7 +553,7 @@ class Edition:
                 self.labels[chapter["id"]] = (prefix, chapter["key"], "")
 
             def walk(value):
-                nonlocal anchor, figures, listings, tables, holder
+                nonlocal anchor, figures, listings, tables, equations, holder
                 if isinstance(value, list):
                     for item in value:
                         walk(item)
@@ -527,6 +593,12 @@ class Edition:
                     value["number"] = label
                     if content[0][0]:
                         self.labels[content[0][0]] = (label, chapter["key"], anchor)
+                    return
+                elif kind == "Math" and (match := re.search(r"\\label\{([^}]+)\}", content[1])):
+                    equations += 1
+                    label = f"{prefix}.{equations}" if prefix else str(equations)
+                    self.labels[match[1]] = (f"({label})", chapter["key"], anchor)
+                    content[1] = content[1].replace(match[0], "") + rf"\tag{{{label}}}"
                     return
                 elif kind in ("Div", "Span"):
                     outer = holder
@@ -649,6 +721,11 @@ class Edition:
                     heading = node("Strong", [node("Str", f"{self.words['table']} {item['number']}.")])
                     caption[0]["c"] = [heading, node("Space"), *caption[0]["c"]]
                 caption[:] = self.blocks_of(caption, current)
+                head, bodies, foot = content[3:]
+                rows = head[1] + [row for body in bodies for row in body[2] + body[3]] + foot[1]
+                for _, cells in rows:
+                    for cell in cells:
+                        cell[4] = self.blocks_of(cell[4], current)
                 content[0] = ["", [], []]  # sem o id, o pandoc não escreve {#tab:...} na legenda
                 result.append(item)
             elif kind == "Div" and "diagram" in content[0][1]:
@@ -749,7 +826,7 @@ class Edition:
             # Um prompt em negrito no livro não precisa continuar em negrito no quiz.
             texts.append(re.sub(r"^\s*\\textbf\{(.*)\}\s*$", r"\1", question["prompt"], flags=re.S))
             texts.extend(options)
-        converted = iter(fragments(self.api, texts))
+        converted = iter(fragments(self, texts))
         questions = []
         for number, question in enumerate(parsed, 1):
             prompt = next(converted)
@@ -807,7 +884,7 @@ class Edition:
         course = {
             "course_key": self.slug, "language": self.language, "title": self.words["title"],
             "subtitle": self.words["subtitle"], "description": self.words["description"],
-            "authors": ["Giseldo Neo", "Alana Neo"], "cover": f"assets/{self.slug}/cover.png",
+            "authors": self.book.get("authors", ["Giseldo Neo", "Alana Neo"]),
             "code_url": self.book["code_url"], "links": [], "module_count": len(modules),
             "characters": sum(module["characters"] for module in modules), "modules": modules,
         }
@@ -841,9 +918,10 @@ def main():
         for language in ("pt", "en"):
             course, entries = Edition(book, root, language).export()
             cover = root / book["cover"][language]
-            course["cover"] = f"assets/{book['key']}/cover{'' if language == 'pt' else '-en'}.png"
-            if language == "en" and cover == root / book["cover"]["pt"]:
-                course["cover"] = f"assets/{book['key']}/cover.png"
+            shared_cover = cover == root / book["cover"]["pt"]
+            course["cover"] = f"assets/{book['key']}/cover{'' if shared_cover else '-en'}{cover.suffix}"
+            if language == "en" and shared_cover:
+                course["cover"] = courses[-1]["cover"]
             else:
                 target = SITE / "public" / course["cover"]
                 target.parent.mkdir(parents=True, exist_ok=True)
