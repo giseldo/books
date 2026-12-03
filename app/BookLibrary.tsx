@@ -569,6 +569,9 @@ export function BookLibrary({ initialLanguage = "pt", initialPage, initialMarkdo
                       if (internal) {
                         return <a {...props} href={`${buildLocation(language, courseKey, internal[1])}${internal[2] ?? ""}`}>{children}</a>;
                       }
+                      if (href?.startsWith("assets/")) {
+                        return <a {...props} href={`${basePath}${href}`}>{children}</a>;
+                      }
                       const external = Boolean(href && /^https?:/.test(href));
                       return <a {...props} href={href} target={external ? "_blank" : undefined} rel={external ? "noreferrer" : undefined}>{children}</a>;
                     },

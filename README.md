@@ -12,6 +12,7 @@ Livros publicados:
 - **Regressão Linear com Python / Linear Regression with Python**
 - **Fundamentos de Matemática para Aprendizagem de Máquina / Mathematical Foundations for Machine Learning**, de Giseldo Neo e Enno Nagel.
 - **Flutter Básico**, em português.
+- **Introdução à Programação em Java / Introduction to Programming in Java**
 
 ## Desenvolvimento
 
@@ -45,6 +46,7 @@ livro e importe novamente. Depois, faça o commit do resultado.
   Regressão Linear: `reg.tex` e `en/linear-regression-with-python.tex`, com gabarito lido da lista de respostas.
   Fundamentos: capítulos Quarto na ordem de `_quarto.yml`, com exercícios e gabaritos mantidos no texto.
   Flutter Básico: `index.qmd` e os capítulos e apêndices de `_quarto.yml`, com exercícios e respostas sugeridas no texto.
+  Java: `index.qmd` e os capítulos Quarto de `_quarto.yml`, com respostas no apêndice e exemplos Java para baixar.
 - Exercícios: cada seção `\section{Exercícios}` (ou `Exercises`) vira um quiz.
 - Gabarito: uma linha de comentário como `% B` logo depois das alternativas.
   Sem ela, a questão aparece sem correção. Questões sem alternativas são dissertativas.

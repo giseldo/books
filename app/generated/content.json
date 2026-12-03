@@ -2212,6 +2212,592 @@
     }
    ],
    "cover": "assets/flutter-basico/cover.png"
+  },
+  {
+   "course_key": "introducao-a-programacao-em-java",
+   "language": "pt",
+   "title": "Introdução à Programação em Java",
+   "subtitle": "Aprendendo com chatbots",
+   "description": "Aprenda Java 21, orientação a objetos e processamento de linguagem natural enquanto desenvolve o chatbot TutorJavaBot.",
+   "authors": [
+    "Giseldo Neo",
+    "Alana Neo"
+   ],
+   "code_url": "https://github.com/giseldo/livro-java",
+   "links": [],
+   "module_count": 25,
+   "characters": 209132,
+   "modules": [
+    {
+     "id": "introducao-a-programacao-em-java:pt:overview",
+     "module_key": "overview",
+     "position": 1,
+     "number": "",
+     "title": "Apresentação",
+     "content_file": "introducao-a-programacao-em-java/pt/overview.md",
+     "content_hash": "f206c90f46a0ae627ce9072eeb78e5d63de8a541803f38b0886524554ac84fdd",
+     "characters": 2917,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-01",
+     "module_key": "chapter-01",
+     "position": 2,
+     "number": "1",
+     "title": "Primeiros passos com Java",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-01.md",
+     "content_hash": "0c5af08f5f9a6571631a246988d5c61810cf2660a74e6540a4e578a5c2075bbb",
+     "characters": 4205,
+     "image_count": 3
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-02",
+     "module_key": "chapter-02",
+     "position": 3,
+     "number": "2",
+     "title": "Variáveis, tipos, texto e entrada de dados",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-02.md",
+     "content_hash": "2230c760c9d32841da443f17977f30e767f3acb214848ca824d6457b830e679b",
+     "characters": 4982,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-03",
+     "module_key": "chapter-03",
+     "position": 4,
+     "number": "3",
+     "title": "Condicionais",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-03.md",
+     "content_hash": "eb713e82ac1953d4147fbc83212a45a008740aca7aa161c3cafffa3a0c7796c2",
+     "characters": 3728,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-04",
+     "module_key": "chapter-04",
+     "position": 5,
+     "number": "4",
+     "title": "Estruturas de repetição",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-04.md",
+     "content_hash": "52691dc04e932e940aa611ef89179cf9b844f8565be05b8beaaff7c018cb3a4e",
+     "characters": 3831,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-05",
+     "module_key": "chapter-05",
+     "position": 6,
+     "number": "5",
+     "title": "Métodos",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-05.md",
+     "content_hash": "6fb4b676f675842ce892ba40e29075d778293ba1569d94c59ffa92e13e7fbffe",
+     "characters": 4360,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-06",
+     "module_key": "chapter-06",
+     "position": 7,
+     "number": "6",
+     "title": "Arrays",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-06.md",
+     "content_hash": "290347e13b18d0f6a79cc715bc1257c381852abf44d790fc9b66b3a676227add",
+     "characters": 3756,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-07",
+     "module_key": "chapter-07",
+     "position": 8,
+     "number": "7",
+     "title": "Listas e coleções",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-07.md",
+     "content_hash": "fd78d458e9dd4f6058814281e7d8c8826a26b7b85694f02e2f9a1782edc83e2a",
+     "characters": 3800,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-08",
+     "module_key": "chapter-08",
+     "position": 9,
+     "number": "8",
+     "title": "Classes e objetos",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-08.md",
+     "content_hash": "9b3b6ec3f7718d3cf5290dcefa520dccabd116c5715e298d5762f288c0e6bc98",
+     "characters": 4477,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-09",
+     "module_key": "chapter-09",
+     "position": 10,
+     "number": "9",
+     "title": "Tratamento de erros e arquivos",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-09.md",
+     "content_hash": "ca0654902890d0b5c075ffa6ee166725c3029660f1bed14fa22a3914044b3f32",
+     "characters": 4813,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-10",
+     "module_key": "chapter-10",
+     "position": 11,
+     "number": "10",
+     "title": "Chatbot de console",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-10.md",
+     "content_hash": "f5613cbebc6f89617a5aa24c67d548f362ea0c53279f8a4688e60a2ed0d8365f",
+     "characters": 4738,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-11",
+     "module_key": "chapter-11",
+     "position": 12,
+     "number": "11",
+     "title": "Design orientado a objetos",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-11.md",
+     "content_hash": "fdd2c271441a483f8f8caff4c48d0e8ba25b6fe0286ace74ef3919291ee37860",
+     "characters": 4432,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-12",
+     "module_key": "chapter-12",
+     "position": 13,
+     "number": "12",
+     "title": "Herança",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-12.md",
+     "content_hash": "75e9f3caf13b228f4add4eecb1d245fc15d8760bd0a932eb737770a5528e7548",
+     "characters": 3868,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-13",
+     "module_key": "chapter-13",
+     "position": 14,
+     "number": "13",
+     "title": "Interfaces e polimorfismo",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-13.md",
+     "content_hash": "547da03babedb77ed27bd0d632c5e3c7dbd66f777004ba3ab16a0dc7dc7c7c39",
+     "characters": 3746,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-14",
+     "module_key": "chapter-14",
+     "position": 15,
+     "number": "14",
+     "title": "Generics e coleções",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-14.md",
+     "content_hash": "7fd04ab2d8db010bae0e94cae89b89469cf87c17e131f03e35442774e5a07025",
+     "characters": 4712,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-15",
+     "module_key": "chapter-15",
+     "position": 16,
+     "number": "15",
+     "title": "Testes e refatoração",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-15.md",
+     "content_hash": "ae95bbfb8b2e913a7bd02fa2b80be6823731f979f8ba747bf4b21b28d502dcc9",
+     "characters": 4089,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-16",
+     "module_key": "chapter-16",
+     "position": 17,
+     "number": "16",
+     "title": "Projeto final: TutorJavaBot",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-16.md",
+     "content_hash": "9844fd4a56fefc125a2889f88ba938a76caf38e9fcd9dbd0b734007984b46693",
+     "characters": 5208,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-17",
+     "module_key": "chapter-17",
+     "position": 18,
+     "number": "17",
+     "title": "Introdução a Chatbots e o Legado de ELIZA",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-17.md",
+     "content_hash": "4ccc4402c72257151654763e32574e867f0ab9997da91c8333428491edd8a190",
+     "characters": 12110,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-18",
+     "module_key": "chapter-18",
+     "position": 19,
+     "number": "18",
+     "title": "Processamento de Texto com Expressões Regulares",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-18.md",
+     "content_hash": "f3096be0b7729e92596af60979fece527ad90bc8542acae58098f77e1cd424d7",
+     "characters": 16041,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-19",
+     "module_key": "chapter-19",
+     "position": 20,
+     "number": "19",
+     "title": "Intents e Entidades: Entendendo o Usuário",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-19.md",
+     "content_hash": "3f51dc60082e55cf80344c4cffa97a8589ed5d4e3141e62ba65cb3ecf03d4e85",
+     "characters": 23694,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-20",
+     "module_key": "chapter-20",
+     "position": 21,
+     "number": "20",
+     "title": "Chatbots com Estado: Mantendo o Contexto",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-20.md",
+     "content_hash": "449ba93ecb2c685e2cb3fcb14c28ca7e03740480874668352e9e82396f09e20a",
+     "characters": 36779,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-21",
+     "module_key": "chapter-21",
+     "position": 22,
+     "number": "21",
+     "title": "Integração com Bancos de Dados",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-21.md",
+     "content_hash": "ff675d58810b551805d6f1877ad691ef021420df04db1392100ca27ddcd3e3cb",
+     "characters": 9862,
+     "image_count": 0
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:chapter-22",
+     "module_key": "chapter-22",
+     "position": 23,
+     "number": "22",
+     "title": "Projeto Final: Chatbot Avançado",
+     "content_file": "introducao-a-programacao-em-java/pt/chapter-22.md",
+     "content_hash": "629ee32100e6e16adf53c1b6554b1246fbee3e8a650c37dfca05e8540c336a08",
+     "characters": 32204,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:answer-key",
+     "module_key": "answer-key",
+     "position": 24,
+     "number": "",
+     "title": "Respostas e pistas",
+     "content_file": "introducao-a-programacao-em-java/pt/answer-key.md",
+     "content_hash": "dbc26ee44afd8717c0d4e5caea7a88d4bd129bb52c337f52a6623267b6919466",
+     "characters": 4544,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:pt:authors",
+     "module_key": "authors",
+     "position": 25,
+     "number": "",
+     "title": "Sobre os autores",
+     "content_file": "introducao-a-programacao-em-java/pt/authors.md",
+     "content_hash": "d8e118c3d746b7bfef74b0b7e6d723cd605ee2f5679f1c2efa69d52c8724c284",
+     "characters": 2236,
+     "image_count": 1
+    }
+   ],
+   "cover": "assets/introducao-a-programacao-em-java/cover.png"
+  },
+  {
+   "course_key": "introducao-a-programacao-em-java",
+   "language": "en",
+   "title": "Introduction to Programming in Java",
+   "subtitle": "Learning with Chatbots",
+   "description": "Learn Java 21, object-oriented programming, and natural language processing while building the TutorJavaBot chatbot.",
+   "authors": [
+    "Giseldo Neo",
+    "Alana Neo"
+   ],
+   "code_url": "https://github.com/giseldo/livro-java",
+   "links": [],
+   "module_count": 25,
+   "characters": 211776,
+   "modules": [
+    {
+     "id": "introducao-a-programacao-em-java:en:overview",
+     "module_key": "overview",
+     "position": 1,
+     "number": "",
+     "title": "Overview",
+     "content_file": "introducao-a-programacao-em-java/en/overview.md",
+     "content_hash": "0ca82b200f85d36d7a02eff52d41952c561f126efb98ca066eac87151ce7ee11",
+     "characters": 3049,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-01",
+     "module_key": "chapter-01",
+     "position": 2,
+     "number": "1",
+     "title": "Getting Started with Java",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-01.md",
+     "content_hash": "1987d3d3343190e4dbba7b54467c572a69904b470b9a23ca8763b96b5faf8fb1",
+     "characters": 4141,
+     "image_count": 3
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-02",
+     "module_key": "chapter-02",
+     "position": 3,
+     "number": "2",
+     "title": "Variables, Types, Text, and Input",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-02.md",
+     "content_hash": "473d126b989dc2a1b5dbdc2ce3bb50d1779b13d01fbfddb2665b103b2baff688",
+     "characters": 4770,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-03",
+     "module_key": "chapter-03",
+     "position": 4,
+     "number": "3",
+     "title": "Conditionals",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-03.md",
+     "content_hash": "a4ffa2ae1f3e42130249ed4ee24943510e1e65e79451e997b337062206231af8",
+     "characters": 3578,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-04",
+     "module_key": "chapter-04",
+     "position": 5,
+     "number": "4",
+     "title": "Loops",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-04.md",
+     "content_hash": "73053f645db22755c04bab434e9fff3339bac24e080266278a3b5f627b93d263",
+     "characters": 3793,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-05",
+     "module_key": "chapter-05",
+     "position": 6,
+     "number": "5",
+     "title": "Methods",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-05.md",
+     "content_hash": "dbbc3ddb3d1d19ca529b09f5ffed83f9533d83b370e407a6029d61fff9b93f16",
+     "characters": 4344,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-06",
+     "module_key": "chapter-06",
+     "position": 7,
+     "number": "6",
+     "title": "Arrays",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-06.md",
+     "content_hash": "ce4a6c32cd3e8011962b712ac8e94b5111f69195d1b99d640ba684395c60844b",
+     "characters": 3709,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-07",
+     "module_key": "chapter-07",
+     "position": 8,
+     "number": "7",
+     "title": "Lists and Collections",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-07.md",
+     "content_hash": "0161ded5643dc021e8d823da40bbb020e848a8a91f519852b14c146734fdebe8",
+     "characters": 3666,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-08",
+     "module_key": "chapter-08",
+     "position": 9,
+     "number": "8",
+     "title": "Classes and Objects",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-08.md",
+     "content_hash": "4ef4baa890574c4bbaa4a646ab47dc52073b213fe274ddd2da34b0324378e52b",
+     "characters": 4507,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-09",
+     "module_key": "chapter-09",
+     "position": 10,
+     "number": "9",
+     "title": "Error Handling and Files",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-09.md",
+     "content_hash": "7d6b7bd66bb79b78f4f7cc8463937b0b6d05434fd4f0eb2237a088646184123f",
+     "characters": 4712,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-10",
+     "module_key": "chapter-10",
+     "position": 11,
+     "number": "10",
+     "title": "Console Chatbot",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-10.md",
+     "content_hash": "bf58977b80286f6edebedaf3f427d323c53e5ee02694664be8834f5f4c942b1d",
+     "characters": 4680,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-11",
+     "module_key": "chapter-11",
+     "position": 12,
+     "number": "11",
+     "title": "Object-Oriented Design",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-11.md",
+     "content_hash": "35d2be4c60c36893dd26fb377fd5c159d58ca260faf421412a2cbc0c3ad277bc",
+     "characters": 4539,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-12",
+     "module_key": "chapter-12",
+     "position": 13,
+     "number": "12",
+     "title": "Inheritance",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-12.md",
+     "content_hash": "75ab3f55c925683e5feade732ccbc74e8a5930f41dee52b7342a662c61f2be82",
+     "characters": 3841,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-13",
+     "module_key": "chapter-13",
+     "position": 14,
+     "number": "13",
+     "title": "Interfaces and Polymorphism",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-13.md",
+     "content_hash": "0f30379b63ded5ecb7d712b9d25d7269979f54349606d2e4386e23b6b10d1a22",
+     "characters": 3610,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-14",
+     "module_key": "chapter-14",
+     "position": 15,
+     "number": "14",
+     "title": "Generics and Collections",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-14.md",
+     "content_hash": "c1e8221e828247af5b415cd1ce9711b563d7912a7f930628a9a7f394766bf566",
+     "characters": 4651,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-15",
+     "module_key": "chapter-15",
+     "position": 16,
+     "number": "15",
+     "title": "Testing and Refactoring",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-15.md",
+     "content_hash": "9a87cc67ce523a0f39e53c3caefc1a1ef499e7a08f76a885ff88abc9e6411544",
+     "characters": 3990,
+     "image_count": 2
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-16",
+     "module_key": "chapter-16",
+     "position": 17,
+     "number": "16",
+     "title": "Final Project: TutorJavaBot",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-16.md",
+     "content_hash": "263b9065c9eba65d937f65f54b1dc4aa3d1d2be61b10b5561f6fce1ff4b9daf3",
+     "characters": 5270,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-17",
+     "module_key": "chapter-17",
+     "position": 18,
+     "number": "17",
+     "title": "Introduction to Chatbots and the Legacy of ELIZA",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-17.md",
+     "content_hash": "5dc3f311752eebd16665b8ad80d4c31a5d3235f22594be9a339a9470b214036a",
+     "characters": 12338,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-18",
+     "module_key": "chapter-18",
+     "position": 19,
+     "number": "18",
+     "title": "Text Processing with Regular Expressions",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-18.md",
+     "content_hash": "b2f8b3ba49c8f4c2a23d0a4d9c596e7ab52c68a35ac2a804c760d6223969167a",
+     "characters": 15817,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-19",
+     "module_key": "chapter-19",
+     "position": 20,
+     "number": "19",
+     "title": "Intents and Entities: Understanding the User",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-19.md",
+     "content_hash": "b228c994323769ec284b2e769218d1c830bef91f0063f4ff75b98d8e5e651f71",
+     "characters": 23554,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-20",
+     "module_key": "chapter-20",
+     "position": 21,
+     "number": "20",
+     "title": "Stateful Chatbots: Maintaining Context",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-20.md",
+     "content_hash": "16a70450e806e4477b0d36372a52aa1bc72df2ba1e96f414171bc8b8dcfeb36f",
+     "characters": 36058,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-21",
+     "module_key": "chapter-21",
+     "position": 22,
+     "number": "21",
+     "title": "Database Integration",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-21.md",
+     "content_hash": "c6a205315ed67ab95cf63238642b7ed2bfa39119c911bbd0d08492f92230508f",
+     "characters": 10979,
+     "image_count": 0
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:chapter-22",
+     "module_key": "chapter-22",
+     "position": 23,
+     "number": "22",
+     "title": "Final Project: Advanced Chatbot",
+     "content_file": "introducao-a-programacao-em-java/en/chapter-22.md",
+     "content_hash": "df4bb16239764d0320298fbd5d9da84e7378c950a9ecfe0a3f7715d8a8dc410e",
+     "characters": 35178,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:answer-key",
+     "module_key": "answer-key",
+     "position": 24,
+     "number": "",
+     "title": "Answers and Hints",
+     "content_file": "introducao-a-programacao-em-java/en/answer-key.md",
+     "content_hash": "aafef7ad0acd3fa7575bbd4e0713472589d92821cca9c5e7761c7a7e2c3f995d",
+     "characters": 4624,
+     "image_count": 1
+    },
+    {
+     "id": "introducao-a-programacao-em-java:en:authors",
+     "module_key": "authors",
+     "position": 25,
+     "number": "",
+     "title": "About the Authors",
+     "content_file": "introducao-a-programacao-em-java/en/authors.md",
+     "content_hash": "2b7e399b8f5bc798631431ea7ba4e4102e13e751aa92cf244cb44111ed232ae3",
+     "characters": 2378,
+     "image_count": 1
+    }
+   ],
+   "cover": "assets/introducao-a-programacao-em-java/cover.png"
   }
  ]
 }

@@ -3,7 +3,7 @@
 
 Uso:  npm run import:book -- [livro] [pasta]
 
-  livro  chatbots, agentes, modelos, discreta, regressao, fundamentos ou flutter; sem ele, importa todos
+  livro  chatbots, agentes, modelos, discreta, regressao, fundamentos, flutter ou java; sem ele, importa todos
   pasta  pasta do livro; por padrão, a pasta de origem configurada em BOOKS
 
 A pasta do livro é apenas lida. Requer pandoc; o desenho em TikZ também requer
@@ -22,6 +22,7 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 SITE = Path(__file__).resolve().parents[1]
 # Nomes de endereço iguais nas duas edições, para o botão de idioma.
@@ -31,6 +32,7 @@ ROLES = {
     "agradecimentos": "acknowledgments", "acknowledgments": "acknowledgments",
     "acknowledgements": "acknowledgments", "cap:gabarito": "answer-key",
     "references-web": "references",
+    "answer-key": "answer-key", "authors": "authors",
     "comandos-uteis": "comandos-uteis", "respostas-sugeridas": "respostas-sugeridas", "glossario": "glossario",
     "proximos-passos": "proximos-passos",
     "informações-adicionais": "additional-information",
@@ -177,7 +179,7 @@ def load_regressao(root, language):
     return text, answers
 
 
-def load_quarto(root, language, directory="sections"):
+def load_quarto(root, language, directory="sections", prepare=None):
     """Junta os capítulos Quarto, na ordem do _quarto.yml, em um só Markdown. Não há gabarito."""
     base = root if language == "pt" else root / "en"
     order = re.findall(rf"(?m)^[ \t]*-[ \t]+({directory}/[^\n]+?\.qmd)[ \t]*$", (base / "_quarto.yml").read_text(encoding="utf-8"))
@@ -187,6 +189,8 @@ def load_quarto(root, language, directory="sections"):
     chapters = []
     for name in order:
         text = (base / name).read_text(encoding="utf-8")
+        if prepare:
+            text = prepare(name, text)
         # As imagens são relativas ao capítulo; passam a ser relativas à pasta do livro.
         text = re.sub(r"(?m)(!\[[^\]]*\]\()(?!https?:|/)(?:\./)?", rf"\1{prefix}/", text)
         # Quarto: a legenda da figura está em fig-cap; os blocos de código trazem {linguagem}.
@@ -237,6 +241,64 @@ def load_flutter(root, language):
 
     text = f"# Boas-vindas {{#overview .unnumbered}}\n\n{overview.strip()}\n\n{text}"
     return re.sub(r"\]\((?:capitulos/)?([\w-]+)\.qmd\)", book_link, text), {}
+
+
+def load_java(root, language):
+    base = root if language == "pt" else root / "en"
+
+    def chapter(name, source):
+        _, front, body = source.split("---", 2)
+        title = re.search(r'(?m)^title: "([^"]+)"', front)[1]
+        subtitle = re.search(r'(?m)^subtitle: "([^"]+)"', front)
+        appendix = {
+            "respostas": "answer-key", "answers": "answer-key",
+            "xx-sobre": "authors", "about-the-authors": "authors",
+        }.get(Path(name).stem)
+        marker = f" {{#{appendix} .unnumbered}}" if appendix else ""
+        introduction = f"*{subtitle[1]}*\n\n" if subtitle else ""
+        return f"# {title}{marker}\n\n{introduction}{body.strip()}\n"
+
+    text, _ = load_quarto(root, language, "chapters", chapter)
+    if language == "pt":
+        def fallback_figure(match):
+            target = match[1]
+            if not any((root / f"{target}{suffix}").is_file() for suffix in ("", ".png", ".jpg", ".svg")):
+                if (root / "en" / f"{target}.svg").is_file():
+                    return f"](en/{target})"
+            return match[0]
+
+        text = re.sub(r"\]\(chapters/\.\./(assets/illustrations/[^)]+)\)", fallback_figure, text)
+    overview = (base / "index.qmd").read_text(encoding="utf-8").split("---", 2)[-1]
+    overview = re.sub(r"(?m)^\[[^\n]*\]\([^\n]*\.(?:pdf|epub)\)[ \t]*$", "", overview)
+    if language == "en":
+        overview = overview.replace("](assets/illustrations/", "](en/assets/illustrations/")
+    heading = "Apresentação" if language == "pt" else "Overview"
+    text = f"# {heading} {{#overview .unnumbered}}\n\n{overview.strip()}\n\n{text}"
+
+    asset_path = f"assets/introducao-a-programacao-em-java/{language}"
+    assets = SITE / "public" / asset_path
+    assets.mkdir(parents=True, exist_ok=True)
+    examples = base / "examples" / "src"
+    sources = sorted(examples.rglob("*.java"))
+    with ZipFile(assets / "exemplos-java.zip", "w") as archive:
+        for source in sources:
+            relative = source.relative_to(examples).as_posix()
+            archive.writestr(ZipInfo(relative), source.read_bytes(), compress_type=ZIP_DEFLATED)
+
+    def example_link(match):
+        relative = match[1]
+        if not relative:
+            return f"]({asset_path}/exemplos-java.zip)"
+        source = examples / relative
+        target = assets / "exemplos" / relative
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source, target)
+        return f"]({asset_path}/exemplos/{relative})"
+
+    text = re.sub(r"\]\((?:\.\./)?examples/src/([\w./-]*\.java)?\)", example_link, text)
+    stats = "ESTATISTICAS_LIVRO.md" if language == "pt" else "BOOK_STATISTICS.md"
+    shutil.copyfile(base / stats, assets / stats)
+    return text.replace(f"]({stats})", f"]({asset_path}/{stats})"), {}
 
 
 BOOKS = {
@@ -364,6 +426,23 @@ BOOKS = {
                 "title": "Flutter Básico",
                 "subtitle": "Do primeiro widget ao primeiro aplicativo",
                 "description": "Aprenda Dart e Flutter, construa interfaces e desenvolva um aplicativo de tarefas com armazenamento local.",
+            },
+        },
+    },
+    "java": {
+        "key": "introducao-a-programacao-em-java", "folder": "livro-java", "load": load_java, "format": "markdown",
+        "code_url": "https://github.com/giseldo/livro-java",
+        "cover": {"pt": "capa.png", "en": "capa.png"},
+        "editions": {
+            "pt": {
+                "title": "Introdução à Programação em Java",
+                "subtitle": "Aprendendo com chatbots",
+                "description": "Aprenda Java 21, orientação a objetos e processamento de linguagem natural enquanto desenvolve o chatbot TutorJavaBot.",
+            },
+            "en": {
+                "title": "Introduction to Programming in Java",
+                "subtitle": "Learning with Chatbots",
+                "description": "Learn Java 21, object-oriented programming, and natural language processing while building the TutorJavaBot chatbot.",
             },
         },
     },
