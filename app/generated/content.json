@@ -3025,6 +3025,167 @@
     }
    ],
    "cover": "assets/introducao-a-javascript/cover.png"
+  },
+  {
+   "course_key": "processamento-de-linguagem-natural",
+   "language": "pt",
+   "title": "Processamento de Linguagem Natural",
+   "subtitle": "Vetorização de Texto com Python",
+   "description": "Pré-processamento, Bag of Words, TF-IDF e embeddings, com exemplos de classificação e análise de texto em Python.",
+   "authors": [
+    "Giseldo Neo",
+    "Alana Neo"
+   ],
+   "code_url": "https://github.com/giseldo/Livro-Giseldo---Processamento-de-Liguagem-Natural",
+   "links": [],
+   "module_count": 13,
+   "characters": 52396,
+   "modules": [
+    {
+     "id": "processamento-de-linguagem-natural:pt:additional-information",
+     "module_key": "additional-information",
+     "position": 1,
+     "number": "",
+     "title": "Informações Adicionais",
+     "content_file": "processamento-de-linguagem-natural/pt/additional-information.md",
+     "content_hash": "b68cb025a73d38908d58fc0edc94eee7a35791c136e384a591d8e7c65c0cc7ae",
+     "characters": 304,
+     "image_count": 0
+    },
+    {
+     "id": "processamento-de-linguagem-natural:pt:preface",
+     "module_key": "preface",
+     "position": 2,
+     "number": "",
+     "title": "Prefácio",
+     "content_file": "processamento-de-linguagem-natural/pt/preface.md",
+     "content_hash": "52703232a40a70ab54792f42c9af7b7064038ded4c4740a94b2124020e7428ca",
+     "characters": 405,
+     "image_count": 0
+    },
+    {
+     "id": "processamento-de-linguagem-natural:pt:chapter-01",
+     "module_key": "chapter-01",
+     "position": 3,
+     "number": "1",
+     "title": "Introdução à Vetorização de Texto",
+     "content_file": "processamento-de-linguagem-natural/pt/chapter-01.md",
+     "content_hash": "a823e543a3f3acabb54ed9c537eea61ca824387005d88a2639f3dddc8107c471",
+     "characters": 5743,
+     "image_count": 0
+    },
+    {
+     "id": "processamento-de-linguagem-natural:pt:chapter-02",
+     "module_key": "chapter-02",
+     "position": 4,
+     "number": "2",
+     "title": "Preparação do Ambiente",
+     "content_file": "processamento-de-linguagem-natural/pt/chapter-02.md",
+     "content_hash": "af0860e0e56102368277a6082d3d5312bf63af00157c542d6e725a7aa99c0baf",
+     "characters": 3479,
+     "image_count": 0
+    },
+    {
+     "id": "processamento-de-linguagem-natural:pt:chapter-03",
+     "module_key": "chapter-03",
+     "position": 5,
+     "number": "3",
+     "title": "Pré-processamento de Texto",
+     "content_file": "processamento-de-linguagem-natural/pt/chapter-03.md",
+     "content_hash": "2c381699b37e3676785b69176428da5b4a8d7e510ad1740feeede68c06bb0095",
+     "characters": 4322,
+     "image_count": 0
+    },
+    {
+     "id": "processamento-de-linguagem-natural:pt:chapter-04",
+     "module_key": "chapter-04",
+     "position": 6,
+     "number": "4",
+     "title": "Vetorização de Texto",
+     "content_file": "processamento-de-linguagem-natural/pt/chapter-04.md",
+     "content_hash": "0d9c80479a904d09c16f1d38c7edc628bfdd3f6bb2b730bc932cfc4317aa0f94",
+     "characters": 8092,
+     "image_count": 0
+    },
+    {
+     "id": "processamento-de-linguagem-natural:pt:chapter-05",
+     "module_key": "chapter-05",
+     "position": 7,
+     "number": "5",
+     "title": "Modelos Avançados de Vetorização",
+     "content_file": "processamento-de-linguagem-natural/pt/chapter-05.md",
+     "content_hash": "015c03069eb0f7a1f9217457f25258be213912c7ed3d6b577e18e49f007a7a16",
+     "characters": 6877,
+     "image_count": 2
+    },
+    {
+     "id": "processamento-de-linguagem-natural:pt:chapter-06",
+     "module_key": "chapter-06",
+     "position": 8,
+     "number": "6",
+     "title": "Aplicações Práticas",
+     "content_file": "processamento-de-linguagem-natural/pt/chapter-06.md",
+     "content_hash": "af980d3eea9d6f24b10100ef83eba222e49265e6662e5c9e08c733ea02a0212a",
+     "characters": 8305,
+     "image_count": 0
+    },
+    {
+     "id": "processamento-de-linguagem-natural:pt:chapter-07",
+     "module_key": "chapter-07",
+     "position": 9,
+     "number": "7",
+     "title": "Estudo de Caso",
+     "content_file": "processamento-de-linguagem-natural/pt/chapter-07.md",
+     "content_hash": "6c3fdf719405c889a5b5ab13b40fdfb1d7cd8a19dbfacabae5618ea811fbf8d8",
+     "characters": 6200,
+     "image_count": 0
+    },
+    {
+     "id": "processamento-de-linguagem-natural:pt:chapter-08",
+     "module_key": "chapter-08",
+     "position": 10,
+     "number": "8",
+     "title": "Próximos Passos",
+     "content_file": "processamento-de-linguagem-natural/pt/chapter-08.md",
+     "content_hash": "5e24cf63ae62498acdf51981679b5a1bfa8b5fb6364a0e487e3cff5f03fc8264",
+     "characters": 2803,
+     "image_count": 0
+    },
+    {
+     "id": "processamento-de-linguagem-natural:pt:answer-key",
+     "module_key": "answer-key",
+     "position": 11,
+     "number": "",
+     "title": "Gabarito das questões",
+     "content_file": "processamento-de-linguagem-natural/pt/answer-key.md",
+     "content_hash": "9e37625ceca0b59ca654840af617fae9abd4fdbe580b911dbae55737d47c85fc",
+     "characters": 285,
+     "image_count": 0
+    },
+    {
+     "id": "processamento-de-linguagem-natural:pt:authors",
+     "module_key": "authors",
+     "position": 12,
+     "number": "",
+     "title": "Sobre os autores",
+     "content_file": "processamento-de-linguagem-natural/pt/authors.md",
+     "content_hash": "e30cad607b28e888b96c87c40f3ae92fbdda8c693fd40dd137964bb47d18c5ed",
+     "characters": 1347,
+     "image_count": 0
+    },
+    {
+     "id": "processamento-de-linguagem-natural:pt:references",
+     "module_key": "references",
+     "position": 13,
+     "number": "",
+     "title": "Referências",
+     "content_file": "processamento-de-linguagem-natural/pt/references.md",
+     "content_hash": "7351a3f1518dfa251cf0abd8a3805a9fec8f1c398e650406c2fe37b9b4b69a99",
+     "characters": 4234,
+     "image_count": 0
+    }
+   ],
+   "cover": "assets/processamento-de-linguagem-natural/cover.png"
   }
  ]
 }

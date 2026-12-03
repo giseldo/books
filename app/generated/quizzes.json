@@ -991,6 +991,83 @@
    "revision": "0d33bb00f5fa",
    "unscored": [],
    "open": []
+  },
+  {
+   "courseKey": "processamento-de-linguagem-natural",
+   "moduleKey": "chapter-01",
+   "language": "pt",
+   "file": "processamento-de-linguagem-natural/pt/chapter-01.json",
+   "count": 5,
+   "hash": "d45f9856fd4c1a3ba8be971004cfa6a77eee826cc49da23a1f8044945fff8cb9",
+   "revision": "539c72ee1c28",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "processamento-de-linguagem-natural",
+   "moduleKey": "chapter-02",
+   "language": "pt",
+   "file": "processamento-de-linguagem-natural/pt/chapter-02.json",
+   "count": 5,
+   "hash": "0ac2e010b0bf33d635ade60505c7ddd93d10a2a6544a217eff9aefcd22e55d1e",
+   "revision": "54ad7a89205f",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "processamento-de-linguagem-natural",
+   "moduleKey": "chapter-03",
+   "language": "pt",
+   "file": "processamento-de-linguagem-natural/pt/chapter-03.json",
+   "count": 5,
+   "hash": "5ede427dad5fed8c2bb028403f46f9c1dff966bf02b1f7df4b7649d9f7456884",
+   "revision": "828d762d3998",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "processamento-de-linguagem-natural",
+   "moduleKey": "chapter-04",
+   "language": "pt",
+   "file": "processamento-de-linguagem-natural/pt/chapter-04.json",
+   "count": 5,
+   "hash": "55a7fcca8ab123b98280fe82d5e0b0d59721ad0f2683c00df8310cafc04fb2f2",
+   "revision": "66f7da1c3801",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "processamento-de-linguagem-natural",
+   "moduleKey": "chapter-05",
+   "language": "pt",
+   "file": "processamento-de-linguagem-natural/pt/chapter-05.json",
+   "count": 5,
+   "hash": "7a54c1f248cfacfbb9892c4009e942bf2705d38e42e55a376e8e3fce985bae51",
+   "revision": "c108330c3e3f",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "processamento-de-linguagem-natural",
+   "moduleKey": "chapter-06",
+   "language": "pt",
+   "file": "processamento-de-linguagem-natural/pt/chapter-06.json",
+   "count": 5,
+   "hash": "e421df30bd9f4f8753b6eab93d28c377f800d61d7110314e4183e8241abb5db9",
+   "revision": "42a9a3671819",
+   "unscored": [],
+   "open": []
+  },
+  {
+   "courseKey": "processamento-de-linguagem-natural",
+   "moduleKey": "chapter-07",
+   "language": "pt",
+   "file": "processamento-de-linguagem-natural/pt/chapter-07.json",
+   "count": 5,
+   "hash": "9f36e65822af5d37d7a0c37c2b1edc0188aad6b237d3f6cdc1b379c8d03af861",
+   "revision": "ce45bce6bc63",
+   "unscored": [],
+   "open": []
   }
  ]
 }

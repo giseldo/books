@@ -3,7 +3,7 @@
 
 Uso:  npm run import:book -- [livro] [pasta]
 
-  livro  chatbots, agentes, modelos, discreta, regressao, fundamentos, flutter, java ou javascript; sem ele, importa todos
+  livro  chatbots, agentes, modelos, discreta, regressao, fundamentos, flutter, java, javascript ou pln; sem ele, importa todos
   pasta  pasta do livro; por padrão, a pasta de origem configurada em BOOKS
 
 A pasta do livro é apenas lida. Requer pandoc; o desenho em TikZ também requer
@@ -315,6 +315,21 @@ def load_javascript(root, language):
     return f"{overview.strip()}\n\n{text}", {}
 
 
+def load_pln(root, language):
+    text = (root / "vetorizacao.tex").read_text(encoding="utf-8")
+    answers = {}
+    for chapter, row in re.findall(r"(?m)^Cap (\d+):([^\n]+)", text):
+        pairs = re.findall(r"(\d+)\s+([A-E])\b", row)
+        if not pairs or [int(number) for number, _ in pairs] != list(range(1, len(pairs) + 1)):
+            raise RuntimeError(f"[{language}] respostas fora de ordem no capítulo {chapter}")
+        answers[chapter] = [letter for _, letter in pairs]
+    if not answers:
+        raise RuntimeError(f"[{language}] gabarito de vetorização não encontrado")
+    text = text.replace(r"\chapter*{Gabarito das questões}", r"\chapter*{Gabarito das questões}\label{cap:gabarito}")
+    # O original alterna o singular e o plural para as mesmas listas de múltipla escolha.
+    return text.replace(r"\section*{Exercício}", r"\section*{Exercícios}"), answers
+
+
 BOOKS = {
     "chatbots": {
         "key": "construindo-chatbots", "folder": "Construindo Chatbots", "load": load_chatbots,
@@ -470,6 +485,20 @@ BOOKS = {
                 "title": "Introdução a JavaScript",
                 "subtitle": "Uma abordagem autorregulada",
                 "description": "Aprenda JavaScript no navegador e no Node.js, pratique com exercícios e construa uma aplicação de tarefas.",
+            },
+        },
+    },
+    "pln": {
+        "key": "processamento-de-linguagem-natural", "folder": "Processamento de Liguagem Natural", "load": load_pln,
+        "code_url": "https://github.com/giseldo/Livro-Giseldo---Processamento-de-Liguagem-Natural",
+        "answer_sheet": True,
+        "bib": {"pt": "ref.bib"},
+        "cover": {"pt": "fig/capas/capa.png"},
+        "editions": {
+            "pt": {
+                "title": "Processamento de Linguagem Natural",
+                "subtitle": "Vetorização de Texto com Python",
+                "description": "Pré-processamento, Bag of Words, TF-IDF e embeddings, com exemplos de classificação e análise de texto em Python.",
             },
         },
     },

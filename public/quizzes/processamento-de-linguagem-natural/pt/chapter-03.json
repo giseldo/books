@@ -1,0 +1,127 @@
+{
+ "courseKey": "processamento-de-linguagem-natural",
+ "moduleKey": "chapter-03",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual é o objetivo principal do pré-processamento de texto?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Melhorar a legibilidade do texto."
+    },
+    {
+     "value": "B",
+     "text": "Transformar o texto em uma forma que possa ser processada por algoritmos de aprendizado de máquina."
+    },
+    {
+     "value": "C",
+     "text": "Corrigir erros ortográficos no texto."
+    },
+    {
+     "value": "D",
+     "text": "Aumentar o tamanho do corpus de dados."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Qual das seguintes etapas faz parte do pré-processamento de texto?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Tokenização."
+    },
+    {
+     "value": "B",
+     "text": "Treinamento do modelo."
+    },
+    {
+     "value": "C",
+     "text": "Avaliação do desempenho do modelo."
+    },
+    {
+     "value": "D",
+     "text": "Geração de dados sintéticos."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "3",
+   "prompt": "O que é tokenização no contexto do pré-processamento de texto?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "O processo de corrigir erros ortográficos em um texto."
+    },
+    {
+     "value": "B",
+     "text": "O processo de dividir um texto em palavras, frases ou outros elementos significativos."
+    },
+    {
+     "value": "C",
+     "text": "O processo de remover palavras irrelevantes de um texto."
+    },
+    {
+     "value": "D",
+     "text": "O processo de transformar texto em vetores numéricos."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "4",
+   "prompt": "Qual técnica de pré-processamento reduz palavras às suas formas base ou raízes",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Tokenização."
+    },
+    {
+     "value": "B",
+     "text": "Lematização e Stemming."
+    },
+    {
+     "value": "C",
+     "text": "Vetorização."
+    },
+    {
+     "value": "D",
+     "text": "Filtragem de stopwords."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "Qual biblioteca Python é comumente usada para realizar a tokenização e outras tarefas de pré-processamento de texto?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "NumPy."
+    },
+    {
+     "value": "B",
+     "text": "Pandas."
+    },
+    {
+     "value": "C",
+     "text": "NLTK."
+    },
+    {
+     "value": "D",
+     "text": "Matplotlib."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

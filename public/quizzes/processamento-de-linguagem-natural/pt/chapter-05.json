@@ -1,0 +1,127 @@
+{
+ "courseKey": "processamento-de-linguagem-natural",
+ "moduleKey": "chapter-05",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual é a principal vantagem dos embeddings contextuais, como BERT, em comparação com embeddings tradicionais Word2Vec?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Embeddings contextuais capturam o significado das palavras com base em seu contexto específico."
+    },
+    {
+     "value": "B",
+     "text": "Embeddings contextuais são sempre mais rápidos de treinar."
+    },
+    {
+     "value": "C",
+     "text": "Embeddings contextuais geram representações esparsas das palavras."
+    },
+    {
+     "value": "D",
+     "text": "Embeddings contextuais são menos precisos do que os embeddings tradicionais."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "2",
+   "prompt": "O que a técnica de PCA (Análise de Componentes Principais) realiza em dados de alta dimensionalidade?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Aumenta o número de dimensões nos dados."
+    },
+    {
+     "value": "B",
+     "text": "Reduz a dimensionalidade dos dados mantendo a maior variabilidade possível."
+    },
+    {
+     "value": "C",
+     "text": "Gera novas características que não são correlacionadas."
+    },
+    {
+     "value": "D",
+     "text": "Elimina completamente a variabilidade dos dados."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Qual é a função principal da técnica t-SNE?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Agrupar dados de alta dimensionalidade."
+    },
+    {
+     "value": "B",
+     "text": "Visualizar dados de alta dimensionalidade em espaços de menor dimensão."
+    },
+    {
+     "value": "C",
+     "text": "Normalizar dados textuais."
+    },
+    {
+     "value": "D",
+     "text": "Criar novas features a partir dos dados originais."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "4",
+   "prompt": "Por que técnicas de redução de dimensionalidade, como PCA, são úteis em vetorização de texto?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Elas aumentam a precisão dos modelos de aprendizado de máquina."
+    },
+    {
+     "value": "B",
+     "text": "Elas eliminam a necessidade de embeddings contextuais."
+    },
+    {
+     "value": "C",
+     "text": "Elas reduzem a quantidade de dados de entrada para tornar o processamento mais eficiente e visualizável."
+    },
+    {
+     "value": "D",
+     "text": "Elas criam novas features para melhorar o desempenho de modelos de deep learning."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "5",
+   "prompt": "Em qual cenário a redução de dimensionalidade é particularmente útil?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Quando se deseja aumentar a complexidade do modelo."
+    },
+    {
+     "value": "B",
+     "text": "Quando os dados têm poucas features e baixa variabilidade."
+    },
+    {
+     "value": "C",
+     "text": "Quando os dados têm muitas dimensões e se deseja melhorar a visualização ou performance do modelo."
+    },
+    {
+     "value": "D",
+     "text": "Quando se deseja eliminar o ruído dos dados, independentemente da dimensionalidade."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

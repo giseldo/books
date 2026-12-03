@@ -1,0 +1,127 @@
+{
+ "courseKey": "processamento-de-linguagem-natural",
+ "moduleKey": "chapter-01",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "O que é vetorização de texto?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Processo de transformar números em texto."
+    },
+    {
+     "value": "B",
+     "text": "Processo de transformar texto em uma representação numérica."
+    },
+    {
+     "value": "C",
+     "text": "Técnica de compressão de arquivos de texto."
+    },
+    {
+     "value": "D",
+     "text": "Método para gerar texto automaticamente."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Qual das seguintes opções é uma aplicação da vetorização de texto?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Envio de textos pela internet."
+    },
+    {
+     "value": "B",
+     "text": "Compressão de arquivos de texto."
+    },
+    {
+     "value": "C",
+     "text": "Classificação de texto."
+    },
+    {
+     "value": "D",
+     "text": "Edição de documentos de texto."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "Por que a vetorização de texto é importante no aprendizado de máquina?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Porque algoritmos de aprendizado de máquina funcionam diretamente com texto bruto."
+    },
+    {
+     "value": "B",
+     "text": "Porque algoritmos de aprendizado de máquina requerem dados numéricos para processamento."
+    },
+    {
+     "value": "C",
+     "text": "Porque a vetorização é a única maneira de analisar grandes volumes de texto."
+    },
+    {
+     "value": "D",
+     "text": "Porque a vetorização simplifica a criação de modelos visuais."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "4",
+   "prompt": "Qual é uma das principais razões para utilizar a vetorização de texto em projetos de aprendizado de máquina?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Para melhorar a legibilidade dos textos."
+    },
+    {
+     "value": "B",
+     "text": "Para permitir que algoritmos de aprendizado de máquina processem dados textuais, que precisam ser convertidos em números."
+    },
+    {
+     "value": "C",
+     "text": "Para aumentar o tamanho do corpus de texto."
+    },
+    {
+     "value": "D",
+     "text": "Para corrigir erros ortográficos automaticamente."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "Qual das seguintes etapas não faz parte do pré-processamento de texto?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Limpeza de texto."
+    },
+    {
+     "value": "B",
+     "text": "Tokenização."
+    },
+    {
+     "value": "C",
+     "text": "Treinamento de modelo."
+    },
+    {
+     "value": "D",
+     "text": "Remoção de stopwords."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

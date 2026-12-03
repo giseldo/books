@@ -1,0 +1,127 @@
+{
+ "courseKey": "processamento-de-linguagem-natural",
+ "moduleKey": "chapter-06",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual é o principal objetivo da classificação de texto?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Gerar texto automaticamente."
+    },
+    {
+     "value": "B",
+     "text": "Classificar textos em categorias predefinidas."
+    },
+    {
+     "value": "C",
+     "text": "Traduzir textos entre diferentes idiomas."
+    },
+    {
+     "value": "D",
+     "text": "Aumentar o tamanho do corpus de dados textuais."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Qual técnica de vetorização é comumente usada em combinação para classificação de texto?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Dinâmica de Sistemas."
+    },
+    {
+     "value": "B",
+     "text": "TF-IDF ou BoW."
+    },
+    {
+     "value": "C",
+     "text": "Redes de Petri."
+    },
+    {
+     "value": "D",
+     "text": "Automação."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "O que o algoritmo de k-means clustering faz em um conjunto de documentos?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Agrupa documentos semelhantes em clusters."
+    },
+    {
+     "value": "B",
+     "text": "Classifica documentos em categorias predefinidas."
+    },
+    {
+     "value": "C",
+     "text": "Reduz a dimensionalidade dos vetores de documentos."
+    },
+    {
+     "value": "D",
+     "text": "Gera novos documentos a partir de um conjunto de treinamento."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "id": "4",
+   "prompt": "Qual técnica é utilizada para identificar os principais tópicos em um conjunto de documentos?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Classificação de texto."
+    },
+    {
+     "value": "B",
+     "text": "Redução de dimensionalidade."
+    },
+    {
+     "value": "C",
+     "text": "Modelagem de tópicos com LDA."
+    },
+    {
+     "value": "D",
+     "text": "Tokenização."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "5",
+   "prompt": "Em um modelo de classificação de sentimentos, qual é o propósito de utilizar TF-IDF na vetorização de texto?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Melhorar a visualização dos dados."
+    },
+    {
+     "value": "B",
+     "text": "Reduzir o número de palavras no texto."
+    },
+    {
+     "value": "C",
+     "text": "Ponderar a importância das palavras com base na frequência no documento e no corpus."
+    },
+    {
+     "value": "D",
+     "text": "Gerar novos tópicos a partir dos documentos."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

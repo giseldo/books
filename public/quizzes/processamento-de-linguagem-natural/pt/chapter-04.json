@@ -1,0 +1,127 @@
+{
+ "courseKey": "processamento-de-linguagem-natural",
+ "moduleKey": "chapter-04",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual é a principal característica do modelo Bag of Words (BoW)?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Considera a ordem das palavras no texto."
+    },
+    {
+     "value": "B",
+     "text": "Ignora a ordem das palavras, mas mantém a contagem de frequência das palavras."
+    },
+    {
+     "value": "C",
+     "text": "Gera representações vetoriais densas das palavras."
+    },
+    {
+     "value": "D",
+     "text": "Utiliza embeddings contextuais para representar palavras."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "O que o termo TF-IDF representa?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Transform Frequency-Inverse Document Frequency."
+    },
+    {
+     "value": "B",
+     "text": "Term Frequency-Inverse Document Frequency."
+    },
+    {
+     "value": "C",
+     "text": "Term Frequency-Indexed Document Frequency."
+    },
+    {
+     "value": "D",
+     "text": "Transform Frequency-Indexed Document Frequency."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "3",
+   "prompt": "Qual é uma vantagem dos Word Embeddings em relação ao modelo Bag of Words?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Word Embeddings capturam a ordem das palavras no texto."
+    },
+    {
+     "value": "B",
+     "text": "Word Embeddings geram vetores esparsos de alta dimensionalidade."
+    },
+    {
+     "value": "C",
+     "text": "Word Embeddings capturam relações semânticas entre palavras."
+    },
+    {
+     "value": "D",
+     "text": "Word Embeddings ignoram a frequência das palavras no texto."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "Qual biblioteca Python tem uma implementação do TF-IDF?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "NumPy."
+    },
+    {
+     "value": "B",
+     "text": "Pandas."
+    },
+    {
+     "value": "C",
+     "text": "Scikit-learn."
+    },
+    {
+     "value": "D",
+     "text": "RE."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "5",
+   "prompt": "Qual técnica é utilizada para criar representações vetoriais densas que capturam o significado semântico das palavras?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Bag of Words."
+    },
+    {
+     "value": "B",
+     "text": "TF-IDF."
+    },
+    {
+     "value": "C",
+     "text": "Word Embeddings."
+    },
+    {
+     "value": "D",
+     "text": "N-grams."
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

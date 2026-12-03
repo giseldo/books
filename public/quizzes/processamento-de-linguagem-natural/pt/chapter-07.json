@@ -1,0 +1,127 @@
+{
+ "courseKey": "processamento-de-linguagem-natural",
+ "moduleKey": "chapter-07",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual é o principal objetivo da análise de sentimentos?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Aumentar o número de visualizações."
+    },
+    {
+     "value": "B",
+     "text": "Identificar e classificar sentimentos expressos no texto."
+    },
+    {
+     "value": "C",
+     "text": "Melhorar a qualidade dos produtos."
+    },
+    {
+     "value": "D",
+     "text": "Reduzir o tempo de leitura dos reviews."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Qual é o principal desafio ao realizar análise de sentimentos?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "A falta de técnicas de vetorização adequadas."
+    },
+    {
+     "value": "B",
+     "text": "O número limitado de palavras únicas nos reviews."
+    },
+    {
+     "value": "C",
+     "text": "A ambiguidade no sentimento expresso em algumas frases."
+    },
+    {
+     "value": "D",
+     "text": "A necessidade de grandes volumes de dados de treinamento."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "Qual é o principal desafio ao processar tweets em comparação com outros tipos de textos?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Tweets são sempre escritos de forma gramaticalmente correta."
+    },
+    {
+     "value": "B",
+     "text": "Tweets têm comprimento fixo e linguagem informal, o que pode dificultar a análise."
+    },
+    {
+     "value": "C",
+     "text": "Tweets não contêm informações úteis para análise de sentimentos."
+    },
+    {
+     "value": "D",
+     "text": "Tweets são muito longos e detalhados, o que dificulta a análise."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "4",
+   "prompt": "Qual técnica é utilizada para identificar os principais temas em um conjunto de artigos de notícias?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Classificação de Sentimentos."
+    },
+    {
+     "value": "B",
+     "text": "Análise de Regressão."
+    },
+    {
+     "value": "C",
+     "text": "Modelagem de Tópicos com LDA."
+    },
+    {
+     "value": "D",
+     "text": "Clustering com k-means."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "5",
+   "prompt": "Qual é uma aplicação comum da modelagem de tópicos em notícias?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Traduzir notícias para diferentes idiomas."
+    },
+    {
+     "value": "B",
+     "text": "Identificar e agrupar artigos com temas semelhantes."
+    },
+    {
+     "value": "C",
+     "text": "Prever o futuro de tendências de notícias."
+    },
+    {
+     "value": "D",
+     "text": "Criar resumos automáticos de notícias."
+    }
+   ],
+   "correct": "B"
+  }
+ ]
+}

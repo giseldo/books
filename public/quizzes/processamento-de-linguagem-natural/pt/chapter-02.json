@@ -1,0 +1,127 @@
+{
+ "courseKey": "processamento-de-linguagem-natural",
+ "moduleKey": "chapter-02",
+ "language": "pt",
+ "questions": [
+  {
+   "id": "1",
+   "prompt": "Qual é o objetivo principal da preparação do ambiente para vetorização de texto em Python?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Instalar editores de texto avançados."
+    },
+    {
+     "value": "B",
+     "text": "Configurar o ambiente de desenvolvimento com Python e bibliotecas necessárias."
+    },
+    {
+     "value": "C",
+     "text": "Criar um ambiente gráfico para visualização de dados."
+    },
+    {
+     "value": "D",
+     "text": "Desenvolver interfaces de usuário."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "2",
+   "prompt": "Qual é o objetivo da biblioteca Scikit-learn?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Visualizar gráficos e imagens."
+    },
+    {
+     "value": "B",
+     "text": "Manipular dados em planilhas."
+    },
+    {
+     "value": "C",
+     "text": "Fornecer ferramentas para aprendizado de máquina, incluindo vetorização de texto."
+    },
+    {
+     "value": "D",
+     "text": "Realizar cálculos matemáticos avançados."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "3",
+   "prompt": "Para que serve a biblioteca NLTK em um projeto de vetorização de texto?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Para visualização de gráficos."
+    },
+    {
+     "value": "B",
+     "text": "Para manipulação de grandes volumes de dados numéricos."
+    },
+    {
+     "value": "C",
+     "text": "Para processamento e análise de texto natural."
+    },
+    {
+     "value": "D",
+     "text": "Para criação de modelos de aprendizado profundo."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "id": "4",
+   "prompt": "Qual ferramenta permite a criação de documentos interativos combinando código, texto e visualizações?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "Ganymed."
+    },
+    {
+     "value": "B",
+     "text": "Jupyter Notebook."
+    },
+    {
+     "value": "C",
+     "text": "Ms Paint."
+    },
+    {
+     "value": "D",
+     "text": "SQL Server."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "id": "5",
+   "prompt": "Qual comando é utilizado para instalar a biblioteca Scikit-learn usando pip?",
+   "type": "single",
+   "options": [
+    {
+     "value": "A",
+     "text": "pip install numpy"
+    },
+    {
+     "value": "B",
+     "text": "pip install pandas"
+    },
+    {
+     "value": "C",
+     "text": "pip install scikit-learn"
+    },
+    {
+     "value": "D",
+     "text": "pip install matplotlib"
+    }
+   ],
+   "correct": "C"
+  }
+ ]
+}

@@ -14,6 +14,7 @@ Livros publicados:
 - **Flutter Básico**, em português.
 - **Introdução à Programação em Java / Introduction to Programming in Java**
 - **Introdução a JavaScript**, em português.
+- **Processamento de Linguagem Natural: Vetorização de Texto com Python**, em português.
 
 ## Desenvolvimento
 
@@ -49,6 +50,7 @@ livro e importe novamente. Depois, faça o commit do resultado.
   Flutter Básico: `index.qmd` e os capítulos e apêndices de `_quarto.yml`, com exercícios e respostas sugeridas no texto.
   Java: `index.qmd` e os capítulos Quarto de `_quarto.yml`, com respostas no apêndice e exemplos Java para baixar.
   JavaScript: `index.qmd` e os capítulos Quarto de `_quarto.yml`, com exercícios e exemplos no texto.
+  Processamento de Linguagem Natural: `vetorizacao.tex` e `ref.bib`, com gabarito lido da lista de respostas.
 - Exercícios: cada seção `\section{Exercícios}` (ou `Exercises`) vira um quiz.
 - Gabarito: uma linha de comentário como `% B` logo depois das alternativas.
   Sem ela, a questão aparece sem correção. Questões sem alternativas são dissertativas.
