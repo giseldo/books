@@ -3,7 +3,7 @@
 
 Uso:  npm run import:book -- [livro] [pasta]
 
-  livro  chatbots, agentes, modelos, discreta, regressao, fundamentos, flutter, java, javascript ou pln; sem ele, importa todos
+  livro  chatbots, agentes, modelos, discreta, regressao, fundamentos, flutter, java, javascript, pln ou arvore; sem ele, importa todos
   pasta  pasta do livro; por padrão, a pasta de origem configurada em BOOKS
 
 A pasta do livro é apenas lida. Requer pandoc; o desenho em TikZ também requer
@@ -250,11 +250,12 @@ def quarto_chapter_heading(name, source):
     if not source.startswith("---\n"):
         return source
     _, front, body = source.split("---", 2)
-    title = re.search(r'(?m)^title: "([^"]+)"', front)[1]
+    title = re.search(r"(?m)^title:[ \t]*(\S[^\n]*)", front)[1].strip().removeprefix('"').removesuffix('"')
     subtitle = re.search(r'(?m)^subtitle: "([^"]+)"', front)
     appendix = {
         "respostas": "answer-key", "answers": "answer-key",
         "xx-sobre": "authors", "about-the-authors": "authors",
+        "12-glossario": "glossario", "13-sobre": "authors",
     }.get(Path(name).stem)
     marker = f" {{#{appendix} .unnumbered}}" if appendix else ""
     introduction = f"*{subtitle[1]}*\n\n" if subtitle else ""
@@ -328,6 +329,44 @@ def load_pln(root, language):
     text = text.replace(r"\chapter*{Gabarito das questões}", r"\chapter*{Gabarito das questões}\label{cap:gabarito}")
     # O original alterna o singular e o plural para as mesmas listas de múltipla escolha.
     return text.replace(r"\section*{Exercício}", r"\section*{Exercícios}"), answers
+
+
+def load_arvore(root, language):
+    asset_path = "assets/arvore-de-decisao"
+    assets = SITE / "public" / asset_path
+    assets.mkdir(parents=True, exist_ok=True)
+
+    def chapter(name, source):
+        text = quarto_chapter_heading(name, source)
+        text = re.sub(r"(?m)^<!-- !\[[^\n]*\]\(fig/autores/[^\n]* -->[ \t]*$", "", text)
+        stem = Path(name).stem
+        frozen = root / "_freeze" / "section" / stem / "figure-html"
+        plots = iter(sorted(frozen.glob("cell-*-output-*.png")))
+
+        def add_plot(match):
+            if not re.search(r"(?m)^(?:plt\.show|disp\.plot)\(", match[0]):
+                return match[0]
+            plot = next(plots, None)
+            if plot is None:
+                return match[0]
+            return f"{match[0]}\n\n![Saída gráfica do exemplo]({plot.relative_to(root).as_posix()})"
+
+        return re.sub(r"(?ms)^```\{python\}[ \t]*\n.*?^```[ \t]*$", add_plot, text)
+
+    text, _ = load_quarto(root, language, "section", chapter, root_relative_images=True)
+    overview = (root / "index.qmd").read_text(encoding="utf-8-sig")
+    overview = re.sub(r"(?m)^# Árvore de decisão com Python[ \t]*$", "", overview)
+
+    def download(match):
+        source = root / "docs" / match[2]
+        if not source.is_file():
+            return ""
+        filename = f"arvore-de-decisao{source.suffix}"
+        shutil.copyfile(source, assets / filename)
+        return f"{match[1]}]({asset_path}/{filename})"
+
+    overview = re.sub(r"(?m)^(- [^\n]*\[[^\n]*?)\]\(([^)\n]+\.(?:epub|pdf))\)[ \t]*$", download, overview)
+    return f"# Apresentação {{#overview .unnumbered}}\n\n{overview.strip()}\n\n{text}", {}
 
 
 BOOKS = {
@@ -499,6 +538,18 @@ BOOKS = {
                 "title": "Processamento de Linguagem Natural",
                 "subtitle": "Vetorização de Texto com Python",
                 "description": "Pré-processamento, Bag of Words, TF-IDF e embeddings, com exemplos de classificação e análise de texto em Python.",
+            },
+        },
+    },
+    "arvore": {
+        "key": "arvore-de-decisao", "folder": "livro-arvore-de-decisao", "load": load_arvore, "format": "markdown",
+        "code_url": "https://github.com/giseldo/livro-arvore-de-decisao",
+        "cover": {"pt": "capa.png"},
+        "editions": {
+            "pt": {
+                "title": "Árvore de Decisão",
+                "subtitle": "Teoria e Prática com Python",
+                "description": "Aprenda a treinar, avaliar, podar e interpretar árvores de decisão para classificação e regressão com Python.",
             },
         },
     },

@@ -3186,6 +3186,178 @@
     }
    ],
    "cover": "assets/processamento-de-linguagem-natural/cover.png"
+  },
+  {
+   "course_key": "arvore-de-decisao",
+   "language": "pt",
+   "title": "Árvore de Decisão",
+   "subtitle": "Teoria e Prática com Python",
+   "description": "Aprenda a treinar, avaliar, podar e interpretar árvores de decisão para classificação e regressão com Python.",
+   "authors": [
+    "Giseldo Neo",
+    "Alana Neo"
+   ],
+   "code_url": "https://github.com/giseldo/livro-arvore-de-decisao",
+   "links": [],
+   "module_count": 14,
+   "characters": 96235,
+   "modules": [
+    {
+     "id": "arvore-de-decisao:pt:overview",
+     "module_key": "overview",
+     "position": 1,
+     "number": "",
+     "title": "Apresentação",
+     "content_file": "arvore-de-decisao/pt/overview.md",
+     "content_hash": "03ddc7d9d2c4b0d9b232b561050b071466a73a2b0f06eaa0b467071c566f60b4",
+     "characters": 5753,
+     "image_count": 0
+    },
+    {
+     "id": "arvore-de-decisao:pt:chapter-01",
+     "module_key": "chapter-01",
+     "position": 2,
+     "number": "1",
+     "title": "Fundamentos de Árvore de Decisão",
+     "content_file": "arvore-de-decisao/pt/chapter-01.md",
+     "content_hash": "28b7a96f3246f19c624d056d10fc26d5a8dd3cc8c9a1daa99d14fd82c0e5712d",
+     "characters": 10409,
+     "image_count": 2
+    },
+    {
+     "id": "arvore-de-decisao:pt:chapter-02",
+     "module_key": "chapter-02",
+     "position": 3,
+     "number": "2",
+     "title": "Critérios de Divisão",
+     "content_file": "arvore-de-decisao/pt/chapter-02.md",
+     "content_hash": "c1061b55bcc1e6c3998a3d06aa2f953fc2ea2caf7073c9fa2db3f7be31eea495",
+     "characters": 10950,
+     "image_count": 0
+    },
+    {
+     "id": "arvore-de-decisao:pt:chapter-03",
+     "module_key": "chapter-03",
+     "position": 4,
+     "number": "3",
+     "title": "Primeiro Modelo em Python",
+     "content_file": "arvore-de-decisao/pt/chapter-03.md",
+     "content_hash": "5e9ca3e94d63d98bcecdb1fe3d3b831e3edade871a920d0082d5dded68571f3d",
+     "characters": 6693,
+     "image_count": 1
+    },
+    {
+     "id": "arvore-de-decisao:pt:chapter-04",
+     "module_key": "chapter-04",
+     "position": 5,
+     "number": "4",
+     "title": "Avaliação e Ajuste",
+     "content_file": "arvore-de-decisao/pt/chapter-04.md",
+     "content_hash": "d1a716ec312104a8e8caada6367b0f0b6f88b6ff369ae9600e48b2557d386d56",
+     "characters": 8837,
+     "image_count": 1
+    },
+    {
+     "id": "arvore-de-decisao:pt:chapter-05",
+     "module_key": "chapter-05",
+     "position": 6,
+     "number": "5",
+     "title": "Poda e Overfitting",
+     "content_file": "arvore-de-decisao/pt/chapter-05.md",
+     "content_hash": "f26e9fb65d0382ba974f7a1fa0ee5930166b93730aab2464b643825af97bb2b8",
+     "characters": 6311,
+     "image_count": 0
+    },
+    {
+     "id": "arvore-de-decisao:pt:chapter-06",
+     "module_key": "chapter-06",
+     "position": 7,
+     "number": "6",
+     "title": "Classificação e Regressão",
+     "content_file": "arvore-de-decisao/pt/chapter-06.md",
+     "content_hash": "ed3c861ceae96882a2a5a286d94f4c34cab70c9c1327e2b74c1f1c8f85be6577",
+     "characters": 5665,
+     "image_count": 0
+    },
+    {
+     "id": "arvore-de-decisao:pt:chapter-07",
+     "module_key": "chapter-07",
+     "position": 8,
+     "number": "7",
+     "title": "Estudo de Caso Completo",
+     "content_file": "arvore-de-decisao/pt/chapter-07.md",
+     "content_hash": "275a117575e74cd9eec6b5a9a28985c317a06693e5e793b9e6860d64886516f5",
+     "characters": 6888,
+     "image_count": 1
+    },
+    {
+     "id": "arvore-de-decisao:pt:chapter-08",
+     "module_key": "chapter-08",
+     "position": 9,
+     "number": "8",
+     "title": "Exercícios Práticos",
+     "content_file": "arvore-de-decisao/pt/chapter-08.md",
+     "content_hash": "0606bb5fb57a52def09195eaf8e7ccd874226ccaaade4487fd85431004e623ec",
+     "characters": 6654,
+     "image_count": 0
+    },
+    {
+     "id": "arvore-de-decisao:pt:chapter-09",
+     "module_key": "chapter-09",
+     "position": 10,
+     "number": "9",
+     "title": "ID3, C4.5 e CART",
+     "content_file": "arvore-de-decisao/pt/chapter-09.md",
+     "content_hash": "4d0e73c04fd25c69efadf88c57625f10492d42799aa8f82811b48fb96b67c796",
+     "characters": 8564,
+     "image_count": 0
+    },
+    {
+     "id": "arvore-de-decisao:pt:chapter-10",
+     "module_key": "chapter-10",
+     "position": 11,
+     "number": "10",
+     "title": "Interpretação de Regras e Importância de Atributos",
+     "content_file": "arvore-de-decisao/pt/chapter-10.md",
+     "content_hash": "83b301446c173aa261b0dfefdf0082d22fd97ce43462dee9ed39ff37f291720b",
+     "characters": 7290,
+     "image_count": 0
+    },
+    {
+     "id": "arvore-de-decisao:pt:chapter-11",
+     "module_key": "chapter-11",
+     "position": 12,
+     "number": "11",
+     "title": "Árvore de Decisão versus Random Forest e Ensembles",
+     "content_file": "arvore-de-decisao/pt/chapter-11.md",
+     "content_hash": "e3e8838e3abfdc1d678f5cb4cad64d2b58546fd21ecc44e91f17b4ab39990272",
+     "characters": 6160,
+     "image_count": 0
+    },
+    {
+     "id": "arvore-de-decisao:pt:glossario",
+     "module_key": "glossario",
+     "position": 13,
+     "number": "",
+     "title": "Glossário Técnico",
+     "content_file": "arvore-de-decisao/pt/glossario.md",
+     "content_hash": "19c6209b1bf860ef917f512bdeb3d31e44682e5e01f640380484e5df70f07b52",
+     "characters": 3543,
+     "image_count": 0
+    },
+    {
+     "id": "arvore-de-decisao:pt:authors",
+     "module_key": "authors",
+     "position": 14,
+     "number": "",
+     "title": "Sobre os autores",
+     "content_file": "arvore-de-decisao/pt/authors.md",
+     "content_hash": "15cefee8ad57d97829b4c5204bae550a079b3e9a98aad1a9ab1b8ae4b5789813",
+     "characters": 2518,
+     "image_count": 0
+    }
+   ],
+   "cover": "assets/arvore-de-decisao/cover.png"
   }
  ]
 }
