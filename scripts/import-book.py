@@ -3,7 +3,7 @@
 
 Uso:  npm run import:book -- [livro] [pasta]
 
-  livro  chatbots, agentes, modelos, discreta ou regressao; sem ele, importa todos
+  livro  chatbots, agentes, modelos, discreta, regressao ou fundamentos; sem ele, importa todos
   pasta  pasta do livro; por padrão, a pasta de origem configurada em BOOKS
 
 A pasta do livro é apenas lida. Requer pandoc; o desenho em TikZ também requer
@@ -175,10 +175,10 @@ def load_regressao(root, language):
     return text, answers
 
 
-def load_modelos(root, language):
+def load_quarto(root, language):
     """Junta os capítulos Quarto, na ordem do _quarto.yml, em um só Markdown. Não há gabarito."""
     base = root if language == "pt" else root / "en"
-    order = re.findall(r"(?m)^\s*-\s+(sections/[\w.-]+\.qmd)\s*$", (base / "_quarto.yml").read_text(encoding="utf-8"))
+    order = re.findall(r"(?m)^[ \t]*-[ \t]+(sections/[^\n]+?\.qmd)[ \t]*$", (base / "_quarto.yml").read_text(encoding="utf-8"))
     if not order:
         raise RuntimeError(f"[{language}] nenhum capítulo em {base / '_quarto.yml'}")
     prefix = "sections" if language == "pt" else "en/sections"
@@ -199,6 +199,20 @@ def load_modelos(root, language):
         text = re.sub(r"(?<![$\w])\$ +(\\[^$\n]*?)\$", r"$\1$", text)
         chapters.append(text.strip())
     return "\n\n".join(chapters) + "\n", {}
+
+
+def load_fundamentos(root, language):
+    text, _ = load_quarto(root, language)
+    base = root if language == "pt" else root / "en"
+    overview = (base / "index.qmd").read_text(encoding="utf-8").split("---", 2)[-1]
+    overview = re.sub(r"(?m)^\[[^\n]*\]\([^\n]*\.pdf\)[ \t]*$", "", overview)
+    heading = "Apresentação" if language == "pt" else "Overview"
+    text = re.sub(r"(?m)^# O que é um problema de aprendizado\?$",
+                  "## O que é um problema de aprendizado?", text)
+    text = re.sub(r"(?ms)^\$\$(?:[ \t]+\{#(eq-[\w-]+)\})?[ \t]*\n(.*?)^\$\$(?:[ \t]+\{#(eq-[\w-]+)\})?[ \t]*$",
+                  lambda m: f"$$\n{m[2]}\\label{{{m[1] or m[3]}}}\n$$" if m[1] or m[3] else m[0], text)
+    text = re.sub(r"(?<![\w@])@(eq-[\w-]+)", lambda m: f"[{m[1]}](#{m[1]})", text)
+    return f"# {heading} {{#overview .unnumbered}}\n\n{overview.strip()}\n\n{text}", {}
 
 
 BOOKS = {
@@ -242,7 +256,7 @@ BOOKS = {
         },
     },
     "modelos": {
-        "key": "modelos-de-linguagem", "folder": "Modelos de linguagem", "load": load_modelos, "format": "markdown",
+        "key": "modelos-de-linguagem", "folder": "Modelos de linguagem", "load": load_quarto, "format": "markdown",
         "code_url": "",
         "cover": {"pt": "capa.png", "en": "en/capa.png"},
         "editions": {
@@ -294,6 +308,25 @@ BOOKS = {
                 "title": "Linear Regression with Python",
                 "subtitle": "An Introduction to Machine Learning",
                 "description": "Fundamentals, implementation and diagnosis of linear regression models, with examples in Python and scikit-learn.",
+            },
+        },
+    },
+    "fundamentos": {
+        "key": "fundamentos-de-matematica", "folder": "Fundamentos de Matemática para Aprendizagem de Máquina",
+        "load": load_fundamentos, "format": "markdown",
+        "authors": ["Giseldo Neo", "Enno Nagel"],
+        "code_url": "",
+        "cover": {"pt": "capa.png", "en": "en/capa.png"},
+        "editions": {
+            "pt": {
+                "title": "Fundamentos de Matemática para Aprendizagem de Máquina",
+                "subtitle": "Fundamentos Matemáticos para LLMs",
+                "description": "Conceitos de aprendizagem, generalização, hipóteses e transformações lineares, redes neurais e redes recorrentes.",
+            },
+            "en": {
+                "title": "Mathematical Foundations for Machine Learning",
+                "subtitle": "Mathematical Foundations for LLMs",
+                "description": "Learning, generalization, linear hypotheses and transformations, neural networks, and recurrent networks.",
             },
         },
     },
@@ -722,10 +755,11 @@ class Edition:
                 attributes, text, (url, title) = content
                 pairs = dict(attributes[2])
                 text = self.inlines(text, current)
-                if "reference" in pairs:
-                    label = self.labels.get(pairs["reference"])
+                reference = pairs.get("reference") or (url[1:] if url.startswith("#eq-") else None)
+                if reference:
+                    label = self.labels.get(reference)
                     if not label:
-                        warnings.append(f"[{self.language}] referência sem destino: {pairs['reference']} ({current})")
+                        warnings.append(f"[{self.language}] referência sem destino: {reference} ({current})")
                         result.extend(text)
                         continue
                     number, module, anchor = label

@@ -1818,6 +1818,218 @@
     }
    ],
    "cover": "assets/regressao-linear-com-python/cover-en.png"
+  },
+  {
+   "course_key": "fundamentos-de-matematica",
+   "language": "pt",
+   "title": "Fundamentos de Matemática para Aprendizagem de Máquina",
+   "subtitle": "Fundamentos Matemáticos para LLMs",
+   "description": "Conceitos de aprendizagem, generalização, hipóteses e transformações lineares, redes neurais e redes recorrentes.",
+   "authors": [
+    "Giseldo Neo",
+    "Enno Nagel"
+   ],
+   "code_url": "",
+   "links": [],
+   "module_count": 8,
+   "characters": 487640,
+   "modules": [
+    {
+     "id": "fundamentos-de-matematica:pt:overview",
+     "module_key": "overview",
+     "position": 1,
+     "number": "",
+     "title": "Apresentação",
+     "content_file": "fundamentos-de-matematica/pt/overview.md",
+     "content_hash": "f4916dc4241adb8a4ddd871559e39a026cd6558f3320be34b0a041774b99a849",
+     "characters": 348,
+     "image_count": 0
+    },
+    {
+     "id": "fundamentos-de-matematica:pt:chapter-01",
+     "module_key": "chapter-01",
+     "position": 2,
+     "number": "1",
+     "title": "Conceitos básicos",
+     "content_file": "fundamentos-de-matematica/pt/chapter-01.md",
+     "content_hash": "aab87c53909da282a98493b6481eeaf42f9090b968fef7b977181da062e17dc9",
+     "characters": 100001,
+     "image_count": 15
+    },
+    {
+     "id": "fundamentos-de-matematica:pt:chapter-02",
+     "module_key": "chapter-02",
+     "position": 3,
+     "number": "2",
+     "title": "O que é aprendizado?",
+     "content_file": "fundamentos-de-matematica/pt/chapter-02.md",
+     "content_hash": "34f686eccf39b0321555745a79e33458603cecbeb184ebb40646f1545c7a25a0",
+     "characters": 45169,
+     "image_count": 3
+    },
+    {
+     "id": "fundamentos-de-matematica:pt:chapter-03",
+     "module_key": "chapter-03",
+     "position": 4,
+     "number": "3",
+     "title": "Quão bem aprendemos?",
+     "content_file": "fundamentos-de-matematica/pt/chapter-03.md",
+     "content_hash": "6b3a97439685d72cb8020503fa04e0331db1b0a5a10439b2824f0239474359e3",
+     "characters": 53458,
+     "image_count": 5
+    },
+    {
+     "id": "fundamentos-de-matematica:pt:chapter-04",
+     "module_key": "chapter-04",
+     "position": 5,
+     "number": "4",
+     "title": "Hipóteses Lineares",
+     "content_file": "fundamentos-de-matematica/pt/chapter-04.md",
+     "content_hash": "979a69715c8e3430b2145551ef2d972d1046dc80606ce8391ab63d7be9974338",
+     "characters": 165993,
+     "image_count": 15
+    },
+    {
+     "id": "fundamentos-de-matematica:pt:chapter-05",
+     "module_key": "chapter-05",
+     "position": 6,
+     "number": "5",
+     "title": "Transformação Linear",
+     "content_file": "fundamentos-de-matematica/pt/chapter-05.md",
+     "content_hash": "bc18910b55cb5d1e41fc8272d72781d9bfeccdb058166ed227f5006af6c34dc7",
+     "characters": 39668,
+     "image_count": 4
+    },
+    {
+     "id": "fundamentos-de-matematica:pt:chapter-06",
+     "module_key": "chapter-06",
+     "position": 7,
+     "number": "6",
+     "title": "Redes Neurais",
+     "content_file": "fundamentos-de-matematica/pt/chapter-06.md",
+     "content_hash": "f7cc049c6ab962c2a5249ed9ca5279d23e87606e9236eb4f53947ea563b7203e",
+     "characters": 63749,
+     "image_count": 8
+    },
+    {
+     "id": "fundamentos-de-matematica:pt:chapter-07",
+     "module_key": "chapter-07",
+     "position": 8,
+     "number": "7",
+     "title": "Redes Recorrentes",
+     "content_file": "fundamentos-de-matematica/pt/chapter-07.md",
+     "content_hash": "71428d56dec2fabe4671c65cb46d57591b778171ac3939534a5562460c9d4ed3",
+     "characters": 19254,
+     "image_count": 2
+    }
+   ],
+   "cover": "assets/fundamentos-de-matematica/cover.png"
+  },
+  {
+   "course_key": "fundamentos-de-matematica",
+   "language": "en",
+   "title": "Mathematical Foundations for Machine Learning",
+   "subtitle": "Mathematical Foundations for LLMs",
+   "description": "Learning, generalization, linear hypotheses and transformations, neural networks, and recurrent networks.",
+   "authors": [
+    "Giseldo Neo",
+    "Enno Nagel"
+   ],
+   "code_url": "",
+   "links": [],
+   "module_count": 8,
+   "characters": 471327,
+   "modules": [
+    {
+     "id": "fundamentos-de-matematica:en:overview",
+     "module_key": "overview",
+     "position": 1,
+     "number": "",
+     "title": "Overview",
+     "content_file": "fundamentos-de-matematica/en/overview.md",
+     "content_hash": "4309249b038e7b4964e2c30629d75546430d7a93e649306e1615f704d63f88ad",
+     "characters": 301,
+     "image_count": 0
+    },
+    {
+     "id": "fundamentos-de-matematica:en:chapter-01",
+     "module_key": "chapter-01",
+     "position": 2,
+     "number": "1",
+     "title": "Basic Concepts",
+     "content_file": "fundamentos-de-matematica/en/chapter-01.md",
+     "content_hash": "32fdf2e5bf88f32bdafd772d76902df16543e41ef64420c70a08d1dc175fed6a",
+     "characters": 95936,
+     "image_count": 15
+    },
+    {
+     "id": "fundamentos-de-matematica:en:chapter-02",
+     "module_key": "chapter-02",
+     "position": 3,
+     "number": "2",
+     "title": "What Is Learning?",
+     "content_file": "fundamentos-de-matematica/en/chapter-02.md",
+     "content_hash": "8049537370720ec84b94947a889c6aa13b66b0050d629062eb5d052eea38cefd",
+     "characters": 44054,
+     "image_count": 3
+    },
+    {
+     "id": "fundamentos-de-matematica:en:chapter-03",
+     "module_key": "chapter-03",
+     "position": 4,
+     "number": "3",
+     "title": "How Well Do We Learn?",
+     "content_file": "fundamentos-de-matematica/en/chapter-03.md",
+     "content_hash": "0530e29b3ce6264518b5c95b2fccf612d001a7970c66e3ba23609a930a3600f4",
+     "characters": 51781,
+     "image_count": 5
+    },
+    {
+     "id": "fundamentos-de-matematica:en:chapter-04",
+     "module_key": "chapter-04",
+     "position": 5,
+     "number": "4",
+     "title": "Linear Hypotheses",
+     "content_file": "fundamentos-de-matematica/en/chapter-04.md",
+     "content_hash": "dc09dacdd0aedd9bb51120cf0c9725a601bc8cb08629ec34e0400a6166abc008",
+     "characters": 161362,
+     "image_count": 15
+    },
+    {
+     "id": "fundamentos-de-matematica:en:chapter-05",
+     "module_key": "chapter-05",
+     "position": 6,
+     "number": "5",
+     "title": "Linear Transformations",
+     "content_file": "fundamentos-de-matematica/en/chapter-05.md",
+     "content_hash": "cbc9248d8b3bba086066fa34761a5384febf4cdfba3b4bd92475072a4e17ae40",
+     "characters": 38761,
+     "image_count": 4
+    },
+    {
+     "id": "fundamentos-de-matematica:en:chapter-06",
+     "module_key": "chapter-06",
+     "position": 7,
+     "number": "6",
+     "title": "Neural Networks",
+     "content_file": "fundamentos-de-matematica/en/chapter-06.md",
+     "content_hash": "894227791882547e7ffe15b6a24f958f1a779576dae14dc166479c35c2232754",
+     "characters": 60815,
+     "image_count": 8
+    },
+    {
+     "id": "fundamentos-de-matematica:en:chapter-07",
+     "module_key": "chapter-07",
+     "position": 8,
+     "number": "7",
+     "title": "Recurrent Networks",
+     "content_file": "fundamentos-de-matematica/en/chapter-07.md",
+     "content_hash": "19433323003af67612f7fe595b333b1df5afd68cf3a25003869e52ea202f3806",
+     "characters": 18317,
+     "image_count": 2
+    }
+   ],
+   "cover": "assets/fundamentos-de-matematica/cover-en.png"
   }
  ]
 }
